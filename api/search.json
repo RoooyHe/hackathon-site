@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-09-11T19:45:58+08:00",
- "total": 623,
+ "updated_at": "2026-09-11T19:47:47+08:00",
+ "total": 653,
  "source": "https://atomgit.com/MIZONGClass/hackathon-com",
  "results": [
   {
@@ -15192,6 +15192,673 @@
    ],
    "domains": [
     "区块链/Web3"
+   ]
+  },
+  {
+   "id": "hk-20260911-638",
+   "name": "Hack The Grid — Level 2",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/lukso-hack-the-grid-2",
+   "deadline": null,
+   "start": null,
+   "end": "2025-03-14T00:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "42000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Build next-gen mini dApps\n\n**Hack The Grid** is a 4-Level builder program by&#xa0;[LUKSO](https://x.com/lukso_io), des",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-639",
+   "name": "[Road to Seoul] Founder's Table",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/road-to-seoul",
+   "deadline": null,
+   "start": null,
+   "end": "2025-03-31T22:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "10000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Overview\n\n![youtube](https://www.youtube.com/watch?v=FjMxbwmZ-Wg?si=LVkh4gNiNOmORjyC)\n\nRoad to Global Stage is a **Web",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-640",
+   "name": "AI-Agents Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/aixblock-aiagent-hackathon",
+   "deadline": null,
+   "start": null,
+   "end": "2025-03-01T16:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "3000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# &#x1f4cc; Overview\n\nAIxBlock is launching the AIxBlock AI-Agents Hackathon, a 10-day competition designed to foster in",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型"
+   ]
+  },
+  {
+   "id": "hk-20260911-641",
+   "name": "Next Top AI Agent",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/nexttopaiagent",
+   "deadline": null,
+   "start": null,
+   "end": "2025-05-01T00:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "500000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# The World&#x2019;s Largest Virtual AI Startup Competition featuring a &#x24;500K+ Prize Pool Kicks off March 3rd \nGDA ",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型",
+    "企业/商业"
+   ]
+  },
+  {
+   "id": "hk-20260911-642",
+   "name": "NERD Network: ETHDenver",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/nerd-network-denver",
+   "deadline": null,
+   "start": null,
+   "end": "2025-03-02T21:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "0 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Overview\n\nThe NERD Network is a novel hackathon initiative by DeSciWorld, powered by the Proof of Knowledge protocol.\n",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-643",
+   "name": "ETHBratislava Hackathon Vol.2",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/ethbratislava",
+   "deadline": null,
+   "start": null,
+   "end": "2025-05-24T23:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "4500 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Join us at ETHBratislava and shape the future of Ethereum! &#x1f525;\n\n- Register here on&#xa0;**DoraHacks**&#xa0;AND fil",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3"
+   ]
+  },
+  {
+   "id": "hk-20260911-644",
+   "name": "HackPue",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/hackpue",
+   "deadline": null,
+   "start": null,
+   "end": "2025-06-19T06:30:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "0 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Hack Puebla is a programming and entrepreneurship competition where students, professionals, and technology enthusiasts ",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-645",
+   "name": "Polkadot Philippines Hackathon 2025",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/polkadot-philippine-2025",
+   "deadline": null,
+   "start": null,
+   "end": "2025-03-23T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "10000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Introduction\n\nAre you a developer or builder passionate about pushing the boundaries of blockchain technology? Join us",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3"
+   ]
+  },
+  {
+   "id": "hk-20260911-646",
+   "name": "Core Nexus",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/core-nexus25",
+   "deadline": null,
+   "start": null,
+   "end": "2025-04-21T01:30:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "10000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# **Core-Nexus: Central India&apos;s Biggest Hackathon**\n\n### **Powered by Web3Spell | &#x24;10000+ Prize Pool | 36 Hour",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-647",
+   "name": "Hack4Bihar",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/hack4bihar",
+   "deadline": null,
+   "start": null,
+   "end": "2025-07-16T02:30:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "100000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "**Hack4Bihar 2025 - Empowering Innovation, Celebrating Talent**\n\nHack4Bihar is a state-focused hackathon aimed at empowe",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-648",
+   "name": "HackUEM 3.0",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/hackuem3",
+   "deadline": null,
+   "start": null,
+   "end": "2025-03-12T11:30:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "1000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# &#x1f680; Participate in HackUEM 3.0! &#x1f680;\n\nJoin us for an exhilarating hackathon organized by UEM Jaipur ACM Stu",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-649",
+   "name": "Verifiable AI, save the world with cheqd",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/cheqd-verifiable-ai",
+   "deadline": null,
+   "start": null,
+   "end": "2025-05-17T05:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "50000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Welcome to the AI TruthRise Hackathon: Shaping the Future of Trust in AI #\n\nArtificial Intelligence is no longer just ",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型"
+   ]
+  },
+  {
+   "id": "hk-20260911-650",
+   "name": "InFroniX",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/infronix",
+   "deadline": null,
+   "start": null,
+   "end": "2025-02-17T00:30:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "1500 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# &#x1f680; Get Ready for InFroniX! &#x1f680;\n\nBYLD, IEEE, and Electroholics are bringing you **InFroniX**, an exciting ",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-651",
+   "name": "Hackers' Playground",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/hackersplayground",
+   "deadline": null,
+   "start": null,
+   "end": "2025-02-26T02:29:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "1000000 INR",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "## ABOUT HACKERS&#x2019; PLAYGROUND\n\nGet ready for an exhilarating, non-stop coding adventure at\nHackers&#x2019; Playgro",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型"
+   ]
+  },
+  {
+   "id": "hk-20260911-652",
+   "name": "ElleHacks 2025",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/ellehacks2025",
+   "deadline": null,
+   "start": null,
+   "end": "2025-02-16T21:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "10000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "ElleHacks is Canada&#x2019;s largest hackathons targeting women and non-binary students, and it is dedicated to fosterin",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-653",
+   "name": "Vyper/Polygon AI Agent Workshop",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/vyper-polygon-agent-workshop",
+   "deadline": null,
+   "start": null,
+   "end": "2025-03-09T20:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "1000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Introduction\n\nJoin us for an exciting hackathon exploring the intersection of Vyper, AI agents, and blockchain technol",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型",
+    "区块链/Web3"
+   ]
+  },
+  {
+   "id": "hk-20260911-654",
+   "name": "CodeForge'25",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/codeforge",
+   "deadline": null,
+   "start": null,
+   "end": "2025-04-12T14:30:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "300 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# &#x1f680; CodeForge&apos;25 &#x2013; The Ultimate 12-Hour Hackathon!  \n\n&#x1f525; **Code. Compete. Conquer.**  \n\nGet r",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-655",
+   "name": "STACSHack 11",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/stacshack",
+   "deadline": null,
+   "start": null,
+   "end": "2025-03-16T18:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "0 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Introduction\n\nJoin us for the 11th iteration of STACSHack! The theme this year is a surprise, you&apos;ll have to come",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-656",
+   "name": "CrossFi Hack Africa",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/crossfi-hack-africa",
+   "deadline": null,
+   "start": null,
+   "end": "2025-02-25T19:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "3000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# CrossFi Hack Africa Hackathon\n\nThe **CrossFi Hack Africa** Hackathon is an exciting, inclusive event designed to spark",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-657",
+   "name": "BSA - EPFL | Privacy and Verifiability Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/bsa-privacy-verifiability",
+   "deadline": null,
+   "start": null,
+   "end": "2025-03-09T19:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "15000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Introduction\n\n&#x1f680; **Hackathon: Privacy and Verifiability in Blockchain** &#x1f512;\nGet ready for an epic 36-hour",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "安全"
+   ]
+  },
+  {
+   "id": "hk-20260911-658",
+   "name": "LegalHack 2025 - Powered by Constellation, ICP, Story, & The Blockchain Legal Institute",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/legal-hack",
+   "deadline": null,
+   "start": null,
+   "end": "2025-11-06T12:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "32000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# **The Legal Tech Hackathon Invites You To Build!**\n\n## Join in the worlds first legal hackathon and win bounties and s",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3"
+   ]
+  },
+  {
+   "id": "hk-20260911-659",
+   "name": "ETHKyiv Impulse: AI Agents Reloaded",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/ethkyivimpulse4",
+   "deadline": null,
+   "start": null,
+   "end": "2025-02-02T23:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "24000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# &#x200b;&#x429;&#x43e; &#x432;&#x437;&#x44f;&#x442;&#x438; &#x437; &#x441;&#x43e;&#x431;&#x43e;&#x44e;\n\n- **&#x41d;&#x",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型"
+   ]
+  },
+  {
+   "id": "hk-20260911-660",
+   "name": "AI MegaWave Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/multiversx-ai-megawave",
+   "deadline": null,
+   "start": null,
+   "end": "2025-03-11T05:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "150000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Introduction\n\nAI isn&apos;t just evolving, it&apos;s taking over. In software, blockchain, and everyday life, AI isn&#",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型",
+    "区块链/Web3"
+   ]
+  },
+  {
+   "id": "hk-20260911-661",
+   "name": "Hack4bihar - Delhi Hacking Tour",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/delhihackingtour",
+   "deadline": null,
+   "start": null,
+   "end": "2025-02-27T14:13:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "1000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "**Delhi Hacking Tour &#x2013; Hack4Bihar**\n\n**Date:** 6th March 2025\n\n**Venue:** **Microsoft Office Gurgaon**\n\n**Virtual",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-662",
+   "name": "SynapHack 2.0",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/synaphack",
+   "deadline": null,
+   "start": null,
+   "end": "2025-03-15T02:30:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "500 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# SynapHack 2.0  \n\nSynapHack 2.0 is an online hackathon organized by Galgotias University, focusing on solving global ch",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "教育/学生"
+   ]
+  },
+  {
+   "id": "hk-20260911-663",
+   "name": "Hack The League 4: Build Beyond (COMING SOON)",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/htl4-build-beyond",
+   "deadline": null,
+   "start": null,
+   "end": "2025-10-31T02:29:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "2000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "## &#x1f3c6; Hack The League (COMING SOON)\n\n**Hack The League (HTL)** is a collaborative vision for Web3 and Web3AI dApp",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3"
+   ]
+  },
+  {
+   "id": "hk-20260911-664",
+   "name": "Eolas x Algo: Agent Skills Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/agent-skills-hackathon",
+   "deadline": null,
+   "start": null,
+   "end": "2025-03-17T19:30:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "20000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# **Eolas x Algo: Agent Skills Hackathon**\n\n### **Welcome to the Future of Agent Innovation**\n\nThe&#xa0;**Eolas x Algo: ",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-665",
+   "name": "ETHBucharest 2025",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/ethbucharest2025",
+   "deadline": null,
+   "start": null,
+   "end": "2025-04-05T16:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "40850 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Are you ready for the second edition of ETHBucharest Hackathon!? \n\nThis years event is going to be hosted at the same ",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-666",
+   "name": "Core Global Gaming Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/core-gaming-hackathon",
+   "deadline": null,
+   "start": null,
+   "end": "2025-03-18T07:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "380000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Game On: Build on Bitcoin, Build on Core \n\nGet ready to take your gaming ideas to new heights at the Core Foundation&#",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "游戏",
+    "区块链/Web3"
+   ]
+  },
+  {
+   "id": "hk-20260911-667",
+   "name": "(IRL) Flare x Google Verifiable AI Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/flare-google-hackathon-irl",
+   "deadline": null,
+   "start": null,
+   "end": "2025-03-10T05:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "60000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Hacker Support\n\nJoin the [Telegram group](https://t.me/+MFXS08OL6Do3ZWFk) for platform support from DoraHacks. Any que",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型"
    ]
   }
  ]
