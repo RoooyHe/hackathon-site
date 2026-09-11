@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-09-11T19:21:39+08:00",
+ "updated_at": "2026-09-11T19:23:24+08:00",
  "total": 323,
  "source": "https://atomgit.com/MIZONGClass/hackathon-com",
  "results": [
@@ -465,7 +465,9 @@
     "台北",
     "线上"
    ],
-   "domains": []
+   "domains": [
+    "AI/大模型"
+   ]
   },
   {
    "id": "hk-20260910-021",
@@ -2113,7 +2115,10 @@
     "海外",
     "Unstop"
    ],
-   "domains": []
+   "domains": [
+    "AI/大模型",
+    "社会公益"
+   ]
   },
   {
    "id": "hk-20260910-089",
@@ -2285,7 +2290,9 @@
     "海外",
     "Unstop"
    ],
-   "domains": []
+   "domains": [
+    "AI/大模型"
+   ]
   },
   {
    "id": "hk-20260910-097",
@@ -2327,7 +2334,9 @@
     "海外",
     "Unstop"
    ],
-   "domains": []
+   "domains": [
+    "企业/商业"
+   ]
   },
   {
    "id": "hk-20260910-099",
@@ -3161,7 +3170,9 @@
     "海外",
     "Devpost"
    ],
-   "domains": []
+   "domains": [
+    "教育/学生"
+   ]
   },
   {
    "id": "hk-20260910-138",
@@ -5036,7 +5047,9 @@
     "海外",
     "Devpost"
    ],
-   "domains": []
+   "domains": [
+    "教育/学生"
+   ]
   },
   {
    "id": "hk-20260910-205",
@@ -5226,7 +5239,9 @@
     "海外",
     "Devpost"
    ],
-   "domains": []
+   "domains": [
+    "教育/学生"
+   ]
   },
   {
    "id": "hk-20260910-212",
@@ -5468,7 +5483,9 @@
     "海外",
     "Devpost"
    ],
-   "domains": []
+   "domains": [
+    "教育/学生"
+   ]
   },
   {
    "id": "hk-20260910-221",
@@ -5822,7 +5839,9 @@
     "海外",
     "Devpost"
    ],
-   "domains": []
+   "domains": [
+    "教育/学生"
+   ]
   },
   {
    "id": "hk-20260910-234",
@@ -5960,7 +5979,9 @@
     "海外",
     "Devpost"
    ],
-   "domains": []
+   "domains": [
+    "教育/学生"
+   ]
   },
   {
    "id": "hk-20260910-239",
@@ -6434,7 +6455,9 @@
     "海外",
     "Devpost"
    ],
-   "domains": []
+   "domains": [
+    "教育/学生"
+   ]
   },
   {
    "id": "hk-20260910-256",
@@ -6651,7 +6674,9 @@
     "海外",
     "Devpost"
    ],
-   "domains": []
+   "domains": [
+    "教育/学生"
+   ]
   },
   {
    "id": "hk-20260910-264",
@@ -6788,7 +6813,9 @@
     "海外",
     "Devpost"
    ],
-   "domains": []
+   "domains": [
+    "教育/学生"
+   ]
   },
   {
    "id": "hk-20260910-269",
@@ -6977,7 +7004,9 @@
     "海外",
     "Devpost"
    ],
-   "domains": []
+   "domains": [
+    "教育/学生"
+   ]
   },
   {
    "id": "hk-20260910-276",
@@ -7853,7 +7882,9 @@
     "创业",
     "一人公司"
    ],
-   "domains": []
+   "domains": [
+    "AI/大模型"
+   ]
   },
   {
    "id": "hk-20260910-310",
@@ -8064,7 +8095,9 @@
     "海外",
     "Unstop"
    ],
-   "domains": []
+   "domains": [
+    "社会公益"
+   ]
   },
   {
    "id": "hk-20260911-319",
@@ -8313,7 +8346,9 @@
    "tracks": "DeFi,",
    "answer": "Event Contracts Hackathon，5000 USD，2026-09-12T02:00:00+08:00，线上/线下（DoraHacks 官方 API）",
    "tags": "DeF",
-   "domains": []
+   "domains": [
+    "Web/开发者工具"
+   ]
   },
   {
    "id": "hk-20260911-329",
@@ -8335,7 +8370,10 @@
    "tracks": "Al,Tr",
    "answer": "WEEX AI Wars II: Rise of Intelligence，200000 USD，2026-10-12T23:59:00+08:00，线上/线下（DoraHacks 官方 API）",
    "tags": "WEE",
-   "domains": []
+   "domains": [
+    "AI/大模型",
+    "Web/开发者工具"
+   ]
   },
   {
    "id": "hk-20260911-330",
@@ -8357,7 +8395,9 @@
    "tracks": "Block",
    "answer": "KeeperHub - The Agent Economy Hackathon，5000 USD，2026-09-18T18:00:00+08:00，线上/线下（DoraHacks 官方 API）",
    "tags": "Kee",
-   "domains": []
+   "domains": [
+    "Web/开发者工具"
+   ]
   },
   {
    "id": "hk-20260911-331",
@@ -8429,7 +8469,9 @@
    "tracks": "Gamin",
    "answer": "Chain Jam Vol. 1，1000 USD，2026-09-21T04:58:00+08:00，线上/线下（DoraHacks 官方 API）",
    "tags": "Cha",
-   "domains": []
+   "domains": [
+    "Web/开发者工具"
+   ]
   },
   {
    "id": "hk-20260911-334",
@@ -8451,7 +8493,9 @@
    "tracks": "API,C",
    "answer": "Build with CMC: API Hackathon，0 USD，2026-10-01T08:00:00+08:00，线上/线下（DoraHacks 官方 API）",
    "tags": "Coi",
-   "domains": []
+   "domains": [
+    "Web/开发者工具"
+   ]
   },
   {
    "id": "hk-20260911-335",
@@ -8473,7 +8517,9 @@
    "tracks": "Ether",
    "answer": "Decentraland Friendzone Mobile Buildathon，8000 USD，2026-09-12T08:00:00+08:00，线上/线下（DoraHacks 官方 API）",
    "tags": "God",
-   "domains": []
+   "domains": [
+    "Web/开发者工具"
+   ]
   },
   {
    "id": "hk-20260911-336",
@@ -8495,7 +8541,10 @@
    "tracks": "AI,AI",
    "answer": "Anna AI App Builder Program，6000 USD，2026-09-30T23:59:00+08:00，线上/线下（DoraHacks 官方 API）",
    "tags": "Ann",
-   "domains": []
+   "domains": [
+    "AI/大模型",
+    "Web/开发者工具"
+   ]
   },
   {
    "id": "hk-20260911-337",
@@ -8517,7 +8566,10 @@
    "tracks": "Artif",
    "answer": "Evorozen Apex: NextGen AI Buildathon，0 USD，2026-09-21T14:45:00+08:00，线上/线下（DoraHacks 官方 API）",
    "tags": "Evo",
-   "domains": []
+   "domains": [
+    "AI/大模型",
+    "Web/开发者工具"
+   ]
   }
  ]
 }
