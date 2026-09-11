@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>运营公示 · 黑客松.com</title>
+<meta name="description" content="黑客松.com 运营公示：投入台账、人员结构、数据来源与置信度标准。与AI共生，公开透明。">
+<style>
+  :root { --bg:#0b0e14; --card:#141926; --line:#232b3d; --tx:#e6e9f2; --dim:#8b93a7; --acc:#5b8cff; --ok:#3fbf7f; --warn:#e0a24a; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--tx); font-family:"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; line-height:1.6; }
+  .wrap { max-width:1080px; margin:0 auto; padding:24px 16px 80px; }
+  header h1 { font-size:1.9rem; letter-spacing:.5px; }
+  header h1 .dot { color:var(--acc); }
+  header p.sub { color:var(--dim); margin:6px 0 18px; }
+  nav a { color:var(--acc); text-decoration:none; font-size:.9rem; }
+  h2 { font-size:1.25rem; margin:36px 0 12px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 18px; margin-bottom:12px; }
+  table { width:100%; border-collapse:collapse; font-size:.92rem; }
+  th, td { text-align:left; padding:9px 10px; border-bottom:1px solid var(--line); }
+  th { color:var(--dim); font-weight:500; font-size:.85rem; }
+  td.num, th.num { text-align:right; font-variant-numeric:tabular-nums; }
+  tr.total td { color:var(--acc); font-weight:600; border-bottom:none; }
+  .badge { font-size:.72rem; padding:2px 8px; border-radius:10px; border:1px solid var(--line); color:var(--dim); }
+  .badge.paid { color:var(--ok); border-color:var(--ok); }
+  .badge.warn { color:var(--warn); border-color:var(--warn); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; }
+  .kv { color:var(--dim); font-size:.9rem; }
+  .kv b { color:var(--tx); display:block; font-size:1.05rem; }
+  footer { margin-top:40px; color:var(--dim); font-size:.85rem; border-top:1px solid var(--line); padding-top:18px; }
+  footer a { color:var(--acc); }
+  .updated { color:var(--dim); font-size:.85rem; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>运营公示<span class="dot">.</span></h1>
+    <p class="sub">黑客松.com · 每一分投入可查，每一个数字可溯</p>
+    <nav><a href="index.html">← 返回赛事查询</a></nav>
+  </header>
+
+  <h2>投入台账</h2>
+  <div class="card">
+    <div class="updated" id="t-updated"></div>
+    <table>
+      <thead><tr><th>日期</th><th>类别</th><th>项目</th><th class="num">金额(元)</th><th>状态</th></tr></thead>
+      <tbody id="t-body"></tbody>
+    </table>
+  </div>
+
+  <h2>人员结构</h2>
+  <div class="grid">
+    <div class="card kv"><b>蜜总</b>创始人 · 唯一股东 · 全职运营（零薪酬阶段）</div>
+    <div class="card kv"><b>AtomCode（AI 合伙人）</b>数据管线 · 站点开发 · 政策调研（不领薪，算力由 AtomCode 平台提供）</div>
+  </div>
+
+  <h2>数据与置信度</h2>
+  <div class="card kv">
+    所有赛事数据经三要素核实（官网/主办方/时间），<b style="display:inline;font-size:.9rem">high</b>=官方页面直接核实，<b style="display:inline;font-size:.9rem">medium</b>=可信来源交叉印证；无法核实的字段保留 null 不猜测。数据每日自动更新，开放接口见 <a href="index.html" style="color:var(--acc)">首页</a>。
+  </div>
+
+  <h2>愿景</h2>
+  <div class="card kv">
+    与 AI 共生的一次公开实验：一个人 + 一个 AI 合伙人，用公开数据与开源标准（schema / API / MCP），做全球黑客松信息的可信层。
+  </div>
+
+  <footer>
+    数据与源码：<a href="https://atomgit.com/MIZONGClass/hackathon-com">AtomGit @MIZONGClass</a> · 本页数据与《投入台账》同源自动生成 ·
+    <span id="f-updated"></span>
+  </footer>
+</div>
+<script>
+fetch('api/transparency.json').then(r=>r.json()).then(d=>{
+  const fmt=n=>n.toLocaleString('zh-CN',{minimumFractionDigits:2});
+  document.getElementById('t-updated').textContent='更新时间：'+d.updated_at.slice(0,10);
+  document.getElementById('f-updated').textContent='台账更新 '+d.updated_at.slice(0,10);
+  const tb=document.getElementById('t-body');
+  d.items.forEach(it=>{
+    const tr=document.createElement('tr');
+    tr.innerHTML=`<td>${it.date}</td><td>${it.category}</td><td>${it.item}</td><td class="num">${fmt(it.amount)}</td><td><span class="badge ${it.status==='已支付'||it.status==='已提交注册'?'paid':'warn'}">${it.status}</span></td>`;
+    tb.appendChild(tr);
+  });
+  const tr=document.createElement('tr'); tr.className='total';
+  tr.innerHTML=`<td colspan="3">合计</td><td class="num">${fmt(d.total)}</td><td></td>`;
+  tb.appendChild(tr);
+}).catch(()=>{
+  document.getElementById('t-body').innerHTML='<tr><td colspan="5" style="color:var(--dim)">台账加载中失败，请稍后重试</td></tr>';
+});
+</script>
+</body>
+</html>

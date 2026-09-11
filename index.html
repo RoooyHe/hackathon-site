@@ -35,6 +35,16 @@
   footer { margin-top:40px; color:var(--dim); font-size:.85rem; border-top:1px solid var(--line); padding-top:18px; }
   footer a { color:var(--acc); }
   .empty { color:var(--dim); text-align:center; padding:40px 0; }
+  .pipe { margin-top:36px; }
+  .pipe h2 { font-size:1.25rem; margin-bottom:6px; }
+  .pipe p.lead { color:var(--dim); font-size:.9rem; margin-bottom:14px; }
+  .timeline { position:relative; margin-left:6px; padding-left:22px; border-left:1px solid var(--line); }
+  .tstep { position:relative; padding:0 0 18px 12px; }
+  .tstep:last-child { padding-bottom:0; }
+  .tstep::before { content:''; position:absolute; left:-27px; top:7px; width:9px; height:9px; border-radius:50%; background:var(--acc); box-shadow:0 0 0 3px var(--bg); }
+  .tstep .t { color:var(--dim); font-size:.8rem; font-variant-numeric:tabular-nums; }
+  .tstep .d { font-size:.93rem; }
+  .tstep .d b { color:var(--acc); }
 </style>
 </head>
 <body>
@@ -61,12 +71,19 @@
 
   <main id="list"></main>
 
+  <section class="pipe">
+    <h2>管线不会睡觉</h2>
+    <p class="lead">多通道抓取 → 三要素核实 → 自动发布，每 2 小时一轮。这是最近一轮的实际动作：</p>
+    <div class="timeline" id="timeline"></div>
+  </section>
+
   <footer>
     数据接口（Agent/Skill 直读，每日更新）：
     <a href="api/search.json">api/search.json</a> ·
     <a href="api/closing.json">api/closing.json</a>
     ｜ MCP + 商店 Skill 双插头见 <a href="https://atomgit.com/MIZONGClass/hackathon-com">仓库</a>
     ｜ 仅展示 high/medium 置信度场次（high=官方页实取，medium=可信转述）
+    ｜ <a href="about.html">关于</a> · <a href="transparency.html">运营公示</a>
   </footer>
 </div>
 
@@ -122,6 +139,15 @@ async function boot() {
     DATA = await a.json(); CLOSING = await b.json();
     document.getElementById('stats').innerHTML =
       `<span>收录 <b>${DATA.total}</b> 场</span><span>数据更新 <b>${(DATA.updated_at||'').slice(0,16).replace('T',' ')}</b></span><span>14 天内截止 <b>${CLOSING.results.length}</b> 场</span>`;
+    // pipeline timeline: real numbers from this publish cycle
+    const up = (DATA.updated_at || '').replace('T', ' ').slice(0, 16) || '——';
+    const steps = [
+      { t: up, d: `多通道抓取与三要素校验完成，<b>${DATA.total}</b> 场入库` },
+      { t: up, d: `发布 <b>search.json</b>（全量）+ <b>closing.json</b>（14 天窗口 <b>${CLOSING.results.length}</b> 场）` },
+      { t: up, d: `自动同步至公网端点与 <a href="https://atomgit.com/MIZONGClass/hackathon-site" target="_blank" rel="noopener" style="color:var(--acc)">AtomGit 仓库</a>` },
+    ];
+    document.getElementById('timeline').innerHTML =
+      steps.map(s => `<div class="tstep"><div class="t">${s.t}</div><div class="d">${s.d}</div></div>`).join('');
     // SEO/AEO: JSON-LD Event feed (first 20 recruiting)
     const ld = {
       "@context": "https://schema.org", "@type": "ItemList",

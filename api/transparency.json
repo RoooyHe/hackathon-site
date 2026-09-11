@@ -1,0 +1,28 @@
+{
+ "updated_at": "2026-09-11T13:19:28+08:00",
+ "source": "知识库/S4-资产/投入台账.csv",
+ "items": [
+  {
+   "date": "2026-09-09",
+   "category": "域名",
+   "item": "防御性域名批量注册",
+   "amount": 1398.0,
+   "status": "已支付"
+  },
+  {
+   "date": "2026-09-09",
+   "category": "域名",
+   "item": "黑客松.cn与ai黑客松.cn",
+   "amount": 0.0,
+   "status": "审核失败"
+  },
+  {
+   "date": "2026-09-11",
+   "category": "商标",
+   "item": "AIHACKATHON商标注册申请",
+   "amount": 2100.0,
+   "status": "已提交注册"
+  }
+ ],
+ "total": 3498.0
+}
