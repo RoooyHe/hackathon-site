@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-09-11T19:37:24+08:00",
- "total": 473,
+ "updated_at": "2026-09-11T19:39:02+08:00",
+ "total": 503,
  "source": "https://atomgit.com/MIZONGClass/hackathon-com",
  "results": [
   {
@@ -11871,6 +11871,673 @@
    "confidence": "high",
    "tracks": [],
    "answer": "&#x1f5d3; **Fechas**\n\n- **Ideat&#xf3;n Online:** 26 &#x2013; 29 de septiembre\n- **Demo + Premiaci&#xf3;n:** 6 de Octubre",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-488",
+   "name": "DEGA Hackathon - AI for DAO Treasury Management Hackathon on Midnight",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/ai-treasury-management",
+   "deadline": null,
+   "start": null,
+   "end": "2025-09-30T01:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "8000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# **DEGA Hackathon &#x2013; AI for DAO Treasury Management on Midnight**\n\n### **Hackathon Introduction**\n\nThe **DEGA Hac",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型",
+    "区块链/Web3"
+   ]
+  },
+  {
+   "id": "hk-20260911-489",
+   "name": "Solaris 2025",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/solaris2025",
+   "deadline": null,
+   "start": null,
+   "end": "2025-10-12T05:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "0 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Introduction\n\nWelcome to Solaris, a premier virtual hackathon for high schoolers taking place online on October 10-11,",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-490",
+   "name": "NullShot Hacks",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/nullshothacks",
+   "deadline": null,
+   "start": null,
+   "end": "2025-12-05T23:19:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "30000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# **NullShot Hacks: Season 0**\n\n*Exploring the new frontier of AI and Blockchain*\n\nThis hackathon is a collaborative ini",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型",
+    "区块链/Web3"
+   ]
+  },
+  {
+   "id": "hk-20260911-491",
+   "name": "Avalanche GameLoop: High Score!",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/gameloop1",
+   "deadline": null,
+   "start": null,
+   "end": "2025-10-09T15:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "30000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Our first game jam earlier this year showed us what happens when you bring talented people together and give them a litt",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-492",
+   "name": "Tarunya",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/dsdl-tarunya",
+   "deadline": null,
+   "start": null,
+   "end": "2025-11-01T14:30:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "700 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Introduction\n\n24-Hour AI Hackathon @ KIET An overnight challenge where passion meets purpose. Hosted by DSDL Club, KIE",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型"
+   ]
+  },
+  {
+   "id": "hk-20260911-493",
+   "name": "CochaBlock Challenge: Destino Devconnect ARG",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/cochablockdestinodevconnect",
+   "deadline": null,
+   "start": null,
+   "end": "2025-09-21T22:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "550 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "**[https://devconnect.org/destino/cochablock-challenge-destino-devconnect-006Vj00000IDblmIAD](https://devconnect.org/des",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-494",
+   "name": "Algorand Hackathon: AI Meets Blockchain @w3.hub",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/ai-meets-blockchain",
+   "deadline": null,
+   "start": null,
+   "end": "2025-09-04T20:45:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "5000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "&#x200b;Organized by the **Algorand Foundation**, **AI Agents Berlin** and **42 Berlin Blockchain** this two-day hackath",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型",
+    "区块链/Web3"
+   ]
+  },
+  {
+   "id": "hk-20260911-495",
+   "name": "OnchAIn Island 🏝️",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/onchain-island",
+   "deadline": null,
+   "start": null,
+   "end": "2025-09-01T15:28:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "50000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Onchain Island \n\n4-day hacker house\n\nOnchain Island is an unparalleled . experience from set\n\nAug 28 - 31,\n\nAndaman &amp",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-496",
+   "name": "Stacks Vibe Coding Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/stacks-vibe-coding",
+   "deadline": null,
+   "start": null,
+   "end": "2025-10-19T11:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "25000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Introduction\n\nVibe Coding is heating up. Some people have been vibe coding before it was cool enough to have its own n",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型"
+   ]
+  },
+  {
+   "id": "hk-20260911-497",
+   "name": "ICP - WCHL25 - Regional Round",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/wchl25-regional-round",
+   "deadline": null,
+   "start": null,
+   "end": "2025-09-23T07:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "300000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# **&#x1f3c6; WCHL Regional Round 2025**  \n\n***Hack the Future, Build Your Legacy on ICP.***\n\n&#x1f525; Welcome to WCHL ",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-498",
+   "name": "TechTO x Penseum Toronto Student Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/techto",
+   "deadline": null,
+   "start": null,
+   "end": "2025-08-28T09:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "0 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Welcome to TechTo x Penseum Hacks, a&#xa0;**12-hour in-person**&#xa0;Hackathon taking place, Saturday, September 27th, f",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "教育/学生"
+   ]
+  },
+  {
+   "id": "hk-20260911-499",
+   "name": "Midnight Buenos Aires Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/midnighthackathon",
+   "deadline": null,
+   "start": null,
+   "end": "2025-08-25T05:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "10000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Midnight Buenos Aires Hackathon，10000 USD，结束 2025-08-25T05:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-500",
+   "name": "$30,000 VeChain Global Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/vechain-builders",
+   "deadline": null,
+   "start": null,
+   "end": "2025-10-06T06:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "30000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Introduction\n\n**VeChain&apos;s Global Hackathon** focuses on leveraging AI-powered applications, x-2-earn incentives, ",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型"
+   ]
+  },
+  {
+   "id": "hk-20260911-501",
+   "name": "The DeFiTimeZ Multichain Mayhem – Code across chains, break all limits",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/defitimez",
+   "deadline": null,
+   "start": null,
+   "end": "2025-10-01T03:10:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "0 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "**Welcome to The DeFiTimeZ Multichain Mayhem: Build Across Chains, Break All Limits**\n\nThis isn&#x2019;t just another ha",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-502",
+   "name": "Build On Stellar National Bounty",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/buildonstellarhack",
+   "deadline": null,
+   "start": null,
+   "end": "2025-08-27T14:30:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "1000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# **Build on Stellar National Bounty &#x2013; 2025**\n\nAs part of&#xa0;**Code for Bharat: Season 2**, the&#xa0;**Tech Mas",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-503",
+   "name": "Aleph Hackathon - The biggest hackathon in LATAM",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/aleph-hackathon",
+   "deadline": null,
+   "start": null,
+   "end": "2025-08-31T21:15:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "50000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# About Aleph Hackathon\n\nAleph Hackathon is an intensive competition that drives the development of innovative tech proj",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-504",
+   "name": "Controversial Climate Code- C3",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/c3",
+   "deadline": null,
+   "start": null,
+   "end": "2025-11-10T07:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "0 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Introduction\n\nA multi phase hackathon that allows for iterating on ideas. Ideas and projects created are related to cl",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "社会公益"
+   ]
+  },
+  {
+   "id": "hk-20260911-505",
+   "name": "Seedify Vibecoins",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/seedifyvibecoins",
+   "deadline": null,
+   "start": null,
+   "end": "2025-12-15T00:36:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "75000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# &#x270d;&#xfe0f; About\n\nMission: Fund and accelerate Vibe Coding apps leveraging Blockchain technology and AI.\nFor: so",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型",
+    "区块链/Web3"
+   ]
+  },
+  {
+   "id": "hk-20260911-506",
+   "name": "DoraHacks Internal Hackathon: BUIDL AI 4.0 Test Sprint",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/dora-test",
+   "deadline": null,
+   "start": null,
+   "end": "2025-10-10T00:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "0 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "DoraHacks Internal Hackathon: BUIDL AI 4.0 Test Sprint，0 USD，结束 2025-10-10T00:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-507",
+   "name": "Stellar GIVE Hackathon Argentina 2025",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/give-hackathon-argentina",
+   "deadline": null,
+   "start": null,
+   "end": "2025-08-14T17:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "5000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "## **&#x1f4a1; Descripci&#xf3;n**\n\nDurante la Semana GIVE Argentina 2025 de la Stellar Development Foundation, Buenos Ai",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型"
+   ]
+  },
+  {
+   "id": "hk-20260911-508",
+   "name": "Vibe code your dream app and add Civic Auth",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/vibe-code-auth",
+   "deadline": null,
+   "start": null,
+   "end": "2025-08-23T14:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "600 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "You&#x2019;ve got a great idea. You don&#x2019;t need a full dev team to bring it to life, you just need the right tools",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "社会公益"
+   ]
+  },
+  {
+   "id": "hk-20260911-509",
+   "name": "DomainFi Challenge",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/domainfi-challenge",
+   "deadline": null,
+   "start": null,
+   "end": "2025-10-04T08:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "1000000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Introduction\n\nBuild innovative dApps on [Doma Protocol](https://doma.xyz/) to revolutionize DomainFi&#x2014;the fusion",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-510",
+   "name": "Stellar Hacks: KALE x Reflector",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/stellar-hacks-kale-reflector",
+   "deadline": null,
+   "start": null,
+   "end": "2025-09-08T19:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "12000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# **Compose the Future on Stellar**\n\nThe best smart contract platforms aren&apos;t just built&#x2014;they&apos;re built ",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3"
+   ]
+  },
+  {
+   "id": "hk-20260911-511",
+   "name": "DuckChain x AWS Hack: AI Unchained",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/ai-unchained",
+   "deadline": null,
+   "start": null,
+   "end": "2025-09-01T21:30:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "1110000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Welcome to DuckChain x AWS Hack: AI Unchained\n\nWelcome to the global online hackathon at the frontier of AI Agents and",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型"
+   ]
+  },
+  {
+   "id": "hk-20260911-512",
+   "name": "DoraHacks at SmallSat 2025",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/smallsat2025",
+   "deadline": null,
+   "start": null,
+   "end": "2025-08-14T05:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "0 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# SmallSat 2025 Hackathon\n\nWelcome to **the SmallSat2025 Hackathon**, organized by DoraHacks and offered onsite at the r",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-513",
+   "name": "Stacks Builders Competition",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/stackschallenge",
+   "deadline": null,
+   "start": null,
+   "end": "2025-09-05T07:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "3000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Stacks Builders Competition\n\nWelcome to the first, **Stacks Builders Challenge.** This is an online, 1-month builder c",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-514",
+   "name": "제 1회 대한민국 스테이블코인 해커톤 (Korea Stablecoin Hackathon)",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/korea-stablecoin-hackathon",
+   "deadline": null,
+   "start": null,
+   "end": "2025-08-27T22:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "75000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# &#xd574;&#xcee4;&#xd1a4; &#xcee4;&#xbba4;&#xb2c8;&#xd2f0; &#xc548;&#xb0b4;\n\n[Kaia &#xd55c;&#xad6d; &#xac1c;&#xbc1c;&#x",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-515",
+   "name": "ICP - WCHL25 - National Round",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/wchl25-national-round",
+   "deadline": null,
+   "start": null,
+   "end": "2025-08-27T07:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "300000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# **&#x1f3c6; WCHL National Round 2025**  \n\n***Hack the Future, Build Your Legacy on ICP.***\n\n&#x1f525; Welcome to WCHL ",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-516",
+   "name": "2025 supOS Global Hackathon-🛠️ Open Works: Next-Gen Factory Challenge",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/supos",
+   "deadline": null,
+   "start": null,
+   "end": "2025-10-31T00:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "11000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "&#x1f449; Check out the full details here: [https://supos.ai/hackathon](https://supos.ai/hackathon)\n\n&#x1f4ac; Intereste",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型"
+   ]
+  },
+  {
+   "id": "hk-20260911-517",
+   "name": "VietNam Build Week",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/vnbw",
+   "deadline": null,
+   "start": null,
+   "end": "2025-08-10T15:43:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "6000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Introduction\n\nVietnam&#x202f;Build&#x202f;Week 2025 (also known as ETHVietnam 2025) is Vietnam&#x2019;s largest multi&",
    "tags": [
     "海外",
     "DoraHacks"
