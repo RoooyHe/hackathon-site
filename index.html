@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
@@ -6,6 +6,7 @@
 <title>黑客松.com · 全球 AI 黑客松赛事库</title>
 <meta name="description" content="每日自动更新的全球黑客松赛事库：AI、Agent、云厂商、高校赛，按截止时间排序，附一句话答案。Agent/MCP/Skill 直读数据接口开放。">
 <script type="application/ld+json" id="event-jsonld"></script>
+<script src="api/data.js"></script>
 <style>
   /* ---- design tokens：改这里即可全局换肤 ---- */
   :root {
@@ -313,6 +314,15 @@ async function boot() {
   try {
     const [a, b] = await Promise.all([fetch('api/search.json'), fetch('api/closing.json')]);
     DATA = await a.json(); CLOSING = await b.json();
+  } catch (e) {
+    // file:// 或网络失败时回退到 script 预载数据（发布时生成，双击打开也能看）
+    if (window.HKD_DATA) { DATA = window.HKD_DATA.search; CLOSING = window.HKD_DATA.closing; }
+    else {
+      document.getElementById('list').innerHTML =
+        '<div class="empty">数据加载失败，请稍后重试（数据每 2 小时自动更新）</div>';
+      return;
+    }
+  }
     document.getElementById('stats').innerHTML =
       `<div class="stat"><b>${DATA.total}</b><span>收录赛事</span></div>` +
       `<div class="stat"><b class="hot">${CLOSING.results.length}</b><span>14 天内截止</span></div>` +
@@ -342,14 +352,6 @@ async function boot() {
     document.getElementById('event-jsonld').textContent = JSON.stringify(ld);
     buildChips();
     render();
-  } catch (e) {
-    const local = location.protocol === 'file:';
-    document.getElementById('list').innerHTML = local
-      ? `<div class="empty">本地预览需先起一个小服务（浏览器安全限制，非故障）：<br>
-         <code style="font-family:var(--mono);color:var(--acc)">cd /d D:\黑客松.com\site &amp;&amp; python -m http.server 8080</code><br>
-         然后访问 <b style="color:var(--acc)">http://localhost:8080</b> —— 线上版无此问题</div>`
-      : '<div class="empty">数据加载失败，请稍后重试（数据每 2 小时自动更新）</div>';
-  }
 }
 boot();
 </script>
