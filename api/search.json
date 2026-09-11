@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-09-11T18:43:00+08:00",
- "total": 312,
+ "updated_at": "2026-09-11T18:53:50+08:00",
+ "total": 313,
  "source": "https://atomgit.com/MIZONGClass/hackathon-com",
  "results": [
   {
@@ -8261,6 +8261,35 @@
    "domains": [
     "艺术/创意",
     "硬件/具身"
+   ]
+  },
+  {
+   "id": "hk-20260911-327",
+   "name": "2026 第四届全国人工智能应用场景创新挑战赛（CICAS·场景驱动·数智强国）",
+   "organizer": "中国人工智能学会",
+   "url": "https://www.cicas.cn",
+   "deadline": "2026-06-30T23:59:59+08:00",
+   "start": null,
+   "end": null,
+   "mode": "hybrid",
+   "city": "全国（总决赛：苏州）",
+   "prize": null,
+   "lifecycle": "ongoing",
+   "confidence": "high",
+   "tracks": [
+    "开放场景",
+    "产业命题"
+   ],
+   "answer": "中国人工智能学会主办的全国性AI应用场景创新挑战赛：开放场景+产业命题两类模式，四组别（高校种子/企业初创/企业成长/OPC个人），网络选拔→行业晋级→全国总决赛（2026年12月，苏州），2026-06-30 报名截止",
+   "tags": [
+    "国内",
+    "学会赛",
+    "OPC",
+    "AI应用",
+    "高规格"
+   ],
+   "domains": [
+    "教育/学生"
    ]
   }
  ]
