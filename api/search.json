@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-09-11T20:10:15+08:00",
- "total": 981,
+ "updated_at": "2026-09-11T20:14:20+08:00",
+ "total": 1055,
  "source": "https://atomgit.com/MIZONGClass/hackathon-com",
  "results": [
   {
@@ -23266,6 +23266,1777 @@
     "DoraHacks"
    ],
    "domains": []
+  },
+  {
+   "id": "hk-20260911-996",
+   "name": "Ethereum Uruguay 2026 Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/urugwei-2026",
+   "deadline": null,
+   "start": "2026-06-22T11:00:00+08:00",
+   "end": "2026-07-26T01:30:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "1500 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Block",
+   "answer": "Ethereum Uruguay 2026 Hackathon，1500 USD，结束 2026-07-26T01:30:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-997",
+   "name": "AWS Activate Program for Web3 Startups",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/aws-activate",
+   "deadline": null,
+   "start": "2026-02-27T20:00:00+08:00",
+   "end": "2026-07-01T20:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "0 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Cloud",
+   "answer": "AWS Activate Program for Web3 Startups，0 USD，结束 2026-07-01T20:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-998",
+   "name": "Solana LATAM Hackathon | WayLearn",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/solana-waylearn-2026",
+   "deadline": null,
+   "start": "2026-03-20T14:00:00+08:00",
+   "end": "2026-03-24T14:30:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "5000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "WayLe",
+   "answer": "Solana LATAM Hackathon | WayLearn，5000 USD，结束 2026-03-24T14:30:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-999",
+   "name": "Hack with YO: Designing Smart DeFi Savings",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/yo",
+   "deadline": null,
+   "start": "2026-02-27T04:00:00+08:00",
+   "end": "2026-03-20T03:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "3000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "DeFi,",
+   "answer": "Hack with YO: Designing Smart DeFi Savings，3000 USD，结束 2026-03-20T03:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1000",
+   "name": "BUIDL BATTLE #2 | The Bitcoin Builders Tournament",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/buidlbattle2",
+   "deadline": null,
+   "start": "2026-03-02T17:00:00+08:00",
+   "end": "2026-03-21T07:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "20000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "stack",
+   "answer": "BUIDL BATTLE #2 | The Bitcoin Builders Tournament，20000 USD，结束 2026-03-21T07:59:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1001",
+   "name": "The Self-Driving Yield Engine Composable Yield Infrastructure for the Next Generation of DeFi",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/riquid-hackathon",
+   "deadline": null,
+   "start": "2026-02-01T02:30:00+08:00",
+   "end": "2026-03-01T02:30:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "75000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Block",
+   "answer": "The Self-Driving Yield Engine Composable Yield Infrastructure for the Next Generation of DeFi，75000 USD，结束 2026-03-01T02:30:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1002",
+   "name": "Fortify Labs Web3 Startup Studio by TZ APAC | Application Round | Tezos",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/tezosfortifylabs",
+   "deadline": null,
+   "start": "2026-01-13T18:05:00+08:00",
+   "end": "2026-02-15T18:05:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "175000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "block",
+   "answer": "Fortify Labs Web3 Startup Studio by TZ APAC | Application Round | Tezos，175000 USD，结束 2026-02-15T18:05:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "企业/商业",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1003",
+   "name": "RE{DEFINE} HACKATHON | Starknet",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/redefine",
+   "deadline": null,
+   "start": "2026-02-01T12:00:00+08:00",
+   "end": "2026-03-11T18:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "21500 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Bitco",
+   "answer": "RE{DEFINE} HACKATHON | Starknet，21500 USD，结束 2026-03-11T18:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1004",
+   "name": "StableHacks: Building Institutional Stablecoin Infrastructure on Solana.",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/stablehacks",
+   "deadline": null,
+   "start": "2026-01-26T16:15:00+08:00",
+   "end": "2026-03-30T05:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "220000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Stabl",
+   "answer": "StableHacks: Building Institutional Stablecoin Infrastructure on Solana.，220000 USD，结束 2026-03-30T05:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1005",
+   "name": "Verified Wallet Bug Bounty",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/verifiednetwork",
+   "deadline": null,
+   "start": "2025-12-12T17:00:00+08:00",
+   "end": "2026-01-15T07:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "5000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Finte",
+   "answer": "Verified Wallet Bug Bounty，5000 USD，结束 2026-01-15T07:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1006",
+   "name": "Stacks Builders Competition: Embedded Wallet + sBTC on Turnkey",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/embedded-wallet",
+   "deadline": null,
+   "start": "2025-10-06T20:00:00+08:00",
+   "end": "2025-10-14T12:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "2000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Stack",
+   "answer": "Stacks Builders Competition: Embedded Wallet + sBTC on Turnkey，2000 USD，结束 2025-10-14T12:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "硬件/具身",
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1007",
+   "name": "WristKey Global Halloween Hack-O-Thon part 2: Solana Alpha Wallet",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/wgshalloween",
+   "deadline": null,
+   "start": "2025-09-28T06:06:00+08:00",
+   "end": "2025-11-01T11:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "0 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Block",
+   "answer": "WristKey Global Halloween Hack-O-Thon part 2: Solana Alpha Wallet，0 USD，结束 2025-11-01T11:59:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1008",
+   "name": "Vibe Code Web3Conf 2025 - Virtual Round",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/vibecode-web3conf-2025",
+   "deadline": null,
+   "start": "2025-09-07T03:30:00+08:00",
+   "end": "2025-09-22T02:30:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "2300 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "AI,We",
+   "answer": "Vibe Code Web3Conf 2025 - Virtual Round，2300 USD，结束 2025-09-22T02:30:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1009",
+   "name": "BITCOIN ZAMBIA BITCOIN HACKATHON",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/bitcoinafrica",
+   "deadline": null,
+   "start": "2025-09-06T14:00:00+08:00",
+   "end": "2025-10-26T05:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "0 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Bitco",
+   "answer": "BITCOIN ZAMBIA BITCOIN HACKATHON，0 USD，结束 2025-10-26T05:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1010",
+   "name": "TON x 42 Berlin: Build the Future of Web3",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/ton42berlin2025",
+   "deadline": null,
+   "start": "2025-11-05T16:29:00+08:00",
+   "end": "2025-11-07T00:20:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "1500 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Block",
+   "answer": "TON x 42 Berlin: Build the Future of Web3，1500 USD，结束 2025-11-07T00:20:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1011",
+   "name": "Kwala Hacker House: Next-Generation Web3 Gaming & NFT Innovation",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/buildwithkwala",
+   "deadline": null,
+   "start": "2025-09-06T11:30:00+08:00",
+   "end": "2025-11-07T14:30:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "1500 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "block",
+   "answer": "Kwala Hacker House: Next-Generation Web3 Gaming & NFT Innovation，1500 USD，结束 2025-11-07T14:30:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "游戏",
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1012",
+   "name": "Somnia DeFi Mini Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/defi-mini-hackathon",
+   "deadline": null,
+   "start": "2025-08-13T13:30:00+08:00",
+   "end": "2025-09-19T23:30:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "15000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Somni",
+   "answer": "Somnia DeFi Mini Hackathon，15000 USD，结束 2025-09-19T23:30:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1013",
+   "name": "Ethereum Mexico 2025",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/ethmx2025",
+   "deadline": null,
+   "start": "2025-10-31T21:00:00+08:00",
+   "end": "2025-11-02T22:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "15000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Block",
+   "answer": "Ethereum Mexico 2025，15000 USD，结束 2025-11-02T22:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1014",
+   "name": "Nostr Wallet Connect Hackathon Grant",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/nwc",
+   "deadline": null,
+   "start": "2025-07-02T06:33:00+08:00",
+   "end": "2025-07-08T06:34:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "10000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Bitco",
+   "answer": "Nostr Wallet Connect Hackathon Grant，10000 USD，结束 2025-07-08T06:34:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1015",
+   "name": "OKX Solana Accelerate Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/okx-solana-accelerate",
+   "deadline": null,
+   "start": "2025-05-05T23:00:00+08:00",
+   "end": "2025-05-27T23:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "30000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Solan",
+   "answer": "OKX Solana Accelerate Hackathon，30000 USD，结束 2025-05-27T23:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1016",
+   "name": "From Campus to Code: Internet Computer TS Certification + Hackathon for Future Web3 Leaders",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/icp",
+   "deadline": null,
+   "start": "2025-05-14T08:00:00+08:00",
+   "end": "2025-05-27T14:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "3000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Block",
+   "answer": "From Campus to Code: Internet Computer TS Certification + Hackathon for Future Web3 Leaders，3000 USD，结束 2025-05-27T14:59:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "教育/学生",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1017",
+   "name": "Web3 BUIDL-a-thon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/web3-buidl-a-thon",
+   "deadline": null,
+   "start": "2025-04-05T12:30:00+08:00",
+   "end": "2025-04-06T17:30:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "585 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Block",
+   "answer": "Web3 BUIDL-a-thon，585 USD，结束 2025-04-06T17:30:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1018",
+   "name": "Crypto Dapp Grant Program",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/cryptodapp",
+   "deadline": null,
+   "start": "2025-03-15T01:00:00+08:00",
+   "end": "2025-12-31T01:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "1250000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Block",
+   "answer": "Crypto Dapp Grant Program，1250000 USD，结束 2025-12-31T01:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1019",
+   "name": "Ink!ubator 2.0 Hackathon: ink! Smart Contracts",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/inkubator",
+   "deadline": null,
+   "start": "2025-03-13T14:00:00+08:00",
+   "end": "2025-09-13T14:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "0 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Polka",
+   "answer": "Ink!ubator 2.0 Hackathon: ink! Smart Contracts，0 USD，结束 2025-09-13T14:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1020",
+   "name": "With Vitalik Buterin: Quantifying Contributions of Open Source Projects to the Ethereum Universe",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/deepfunding",
+   "deadline": null,
+   "start": "2025-03-07T08:00:00+08:00",
+   "end": "2025-05-07T08:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "50000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Block",
+   "answer": "With Vitalik Buterin: Quantifying Contributions of Open Source Projects to the Ethereum Universe，50000 USD，结束 2025-05-07T08:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1021",
+   "name": "Venn Network: Wallet Security Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/vennwalletsecurity",
+   "deadline": null,
+   "start": "2025-03-18T22:00:00+08:00",
+   "end": "2025-04-09T17:21:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "6000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Secur",
+   "answer": "Venn Network: Wallet Security Hackathon，6000 USD，结束 2025-04-09T17:21:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "安全",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1022",
+   "name": "BUIDL BATTLE | The Bitcoin Builders Tournament",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/buidlbattle",
+   "deadline": null,
+   "start": "2025-03-04T01:00:00+08:00",
+   "end": "2025-03-18T00:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "90000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Block",
+   "answer": "BUIDL BATTLE | The Bitcoin Builders Tournament，90000 USD，结束 2025-03-18T00:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1023",
+   "name": "The Gated NFTs World Cup",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/nft-cup",
+   "deadline": null,
+   "start": "2025-01-11T08:34:00+08:00",
+   "end": "2025-08-16T11:12:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "0 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "NFTs,",
+   "answer": "The Gated NFTs World Cup，0 USD，结束 2025-08-16T11:12:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1024",
+   "name": "Token Recommendation on Base",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/pond-base",
+   "deadline": null,
+   "start": "2024-12-26T10:15:00+08:00",
+   "end": "2025-02-13T10:15:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "7000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Crypt",
+   "answer": "Token Recommendation on Base，7000 USD，结束 2025-02-13T10:15:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1025",
+   "name": "Wallet Risk Scoring on Base",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/pondbase",
+   "deadline": null,
+   "start": "2024-12-22T10:11:00+08:00",
+   "end": "2025-02-06T10:11:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "7000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Crypt",
+   "answer": "Wallet Risk Scoring on Base，7000 USD，结束 2025-02-06T10:11:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1026",
+   "name": "Scribble DAO Writeathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/scribbledaowriteathon",
+   "deadline": null,
+   "start": "2024-12-18T17:30:00+08:00",
+   "end": "2025-01-06T02:30:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "100 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Crypt",
+   "answer": "Scribble DAO Writeathon，100 USD，结束 2025-01-06T02:30:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1027",
+   "name": "bitsCrunch Hackathon: Unlocking the Future with Web3 Data",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/bitscrunch-data",
+   "deadline": null,
+   "start": "2024-12-20T11:00:00+08:00",
+   "end": "2025-02-02T02:30:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "10000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Block",
+   "answer": "bitsCrunch Hackathon: Unlocking the Future with Web3 Data，10000 USD，结束 2025-02-02T02:30:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1028",
+   "name": "Winter Wallet Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/hhcw",
+   "deadline": null,
+   "start": "2025-01-15T22:00:00+08:00",
+   "end": "2025-02-01T12:25:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "0 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Block",
+   "answer": "Winter Wallet Hackathon，0 USD，结束 2025-02-01T12:25:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1029",
+   "name": "Web3Conf India'24- IRL Hacker House",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/web3confgoa",
+   "deadline": null,
+   "start": "2024-12-11T10:30:00+08:00",
+   "end": "2024-12-11T14:40:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "10000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Block",
+   "answer": "Web3Conf India'24- IRL Hacker House，10000 USD，结束 2024-12-11T14:40:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1030",
+   "name": "Bitcoin Ordinals India Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/bitcoinordinalsindia",
+   "deadline": null,
+   "start": "2024-11-26T11:30:00+08:00",
+   "end": "2024-12-09T19:30:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "500000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Bitco",
+   "answer": "Bitcoin Ordinals India Hackathon，500000 USD，结束 2024-12-09T19:30:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1031",
+   "name": "Bitcoin Virtual Hackaton Stacks & Internet Computer",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/bitcoin-virtual-hackaton",
+   "deadline": null,
+   "start": "2024-10-04T17:29:00+08:00",
+   "end": "2024-10-21T12:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "25000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Bitco",
+   "answer": "Bitcoin Virtual Hackaton Stacks & Internet Computer，25000 USD，结束 2024-10-21T12:59:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1032",
+   "name": "Solana Radar Indonesia Hackathon 2024",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/solanaradarhackathonid",
+   "deadline": null,
+   "start": "2024-09-12T19:00:00+08:00",
+   "end": "2024-10-12T19:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "2000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "DePIN",
+   "answer": "Solana Radar Indonesia Hackathon 2024，2000 USD，结束 2024-10-12T19:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1033",
+   "name": "Solana Consumer Hack 18",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/solana-consumer-hack-18",
+   "deadline": null,
+   "start": "2024-08-29T18:11:00+08:00",
+   "end": "2024-09-29T14:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "17000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Block",
+   "answer": "Solana Consumer Hack 18，17000 USD，结束 2024-09-29T14:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1034",
+   "name": "Privacy4Web3 Hackathon: 2nd edition",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/p4w3",
+   "deadline": null,
+   "start": "2024-09-10T02:00:00+08:00",
+   "end": "2024-11-04T07:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "130000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "block",
+   "answer": "Privacy4Web3 Hackathon: 2nd edition，130000 USD，结束 2024-11-04T07:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1035",
+   "name": "Solana Consumer Hack 15",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/solana-consumer-hack-15",
+   "deadline": null,
+   "start": "2024-06-15T01:00:00+08:00",
+   "end": "2024-08-16T14:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "17000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Block",
+   "answer": "Solana Consumer Hack 15，17000 USD，结束 2024-08-16T14:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1036",
+   "name": "Bitget x Solana Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/bitget-solana-hackathon",
+   "deadline": null,
+   "start": "2024-08-15T01:00:00+08:00",
+   "end": "2024-09-07T07:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "30000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Block",
+   "answer": "Bitget x Solana Hackathon，30000 USD，结束 2024-09-07T07:59:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1037",
+   "name": "Reactive Hackathon - Hacking the Next Generation of Smart Contracts",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/reactive-hackathon",
+   "deadline": null,
+   "start": "2024-09-09T22:00:00+08:00",
+   "end": "2024-11-04T22:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "50000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Block",
+   "answer": "Reactive Hackathon - Hacking the Next Generation of Smart Contracts，50000 USD，结束 2024-11-04T22:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1038",
+   "name": "Be part of the first web3 hackathon with MPESA, Polygon, Privado ID and Impact Plus!",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/mpesa",
+   "deadline": null,
+   "start": "2024-09-07T15:00:00+08:00",
+   "end": "2024-09-08T16:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "10000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Block",
+   "answer": "Be part of the first web3 hackathon with MPESA, Polygon, Privado ID and Impact Plus!，10000 USD，结束 2024-09-08T16:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "社会公益",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1039",
+   "name": "FPTU Solana Bootcamp 2024",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/solana-bootcamp-at-fptu",
+   "deadline": null,
+   "start": "2024-07-14T14:09:00+08:00",
+   "end": "2024-07-30T00:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "2500 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Block",
+   "answer": "FPTU Solana Bootcamp 2024，2500 USD，结束 2024-07-30T00:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1040",
+   "name": "Solana Consumer Hack 16",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/consumer-hack-16",
+   "deadline": null,
+   "start": "2024-07-06T09:00:00+08:00",
+   "end": "2024-07-07T18:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "17000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Block",
+   "answer": "Solana Consumer Hack 16，17000 USD，结束 2024-07-07T18:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1041",
+   "name": "SeeDAO Summer Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/seedao",
+   "deadline": null,
+   "start": "2024-06-26T21:44:00+08:00",
+   "end": "2024-07-29T21:44:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "6000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Block",
+   "answer": "SeeDAO Summer Hackathon，6000 USD，结束 2024-07-29T21:44:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1042",
+   "name": "Hack Web3Conf India '24",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/hack-web3conf-24",
+   "deadline": null,
+   "start": "2024-07-08T02:30:00+08:00",
+   "end": "2024-11-30T02:29:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "10000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Web3C",
+   "answer": "Hack Web3Conf India '24，10000 USD，结束 2024-11-30T02:29:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1043",
+   "name": "ICP Ideathon: Accelerating WEB3 Stratup Ideas",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/icp-ideathon",
+   "deadline": null,
+   "start": "2024-04-25T23:28:00+08:00",
+   "end": "2024-05-13T08:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "5000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Block",
+   "answer": "ICP Ideathon: Accelerating WEB3 Stratup Ideas，5000 USD，结束 2024-05-13T08:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1044",
+   "name": "[HCM] FPT Polytechnic's Build with Solana Internship Program - Season 2",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/solana-fpt-internship-hcm-season2",
+   "deadline": null,
+   "start": "2024-01-04T01:00:00+08:00",
+   "end": "2024-04-26T12:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "15000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "block",
+   "answer": "[HCM] FPT Polytechnic's Build with Solana Internship Program - Season 2，15000 USD，结束 2024-04-26T12:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1045",
+   "name": "Hack AVS-Empower the EigenLayer Restaking Ecosystem",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/hack-avs",
+   "deadline": null,
+   "start": "2024-04-23T00:00:00+08:00",
+   "end": "2024-07-21T07:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "49500 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "zk,De",
+   "answer": "Hack AVS-Empower the EigenLayer Restaking Ecosystem，49500 USD，结束 2024-07-21T07:59:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1046",
+   "name": "Solana Consumer Hack 13",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/consumer-hack-13",
+   "deadline": null,
+   "start": "2024-03-23T10:30:00+08:00",
+   "end": "2024-03-24T18:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "18000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Block",
+   "answer": "Solana Consumer Hack 13，18000 USD，结束 2024-03-24T18:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1047",
+   "name": "Technex Web3.0",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/technex-blockchain",
+   "deadline": null,
+   "start": "2024-03-16T13:30:00+08:00",
+   "end": "2024-03-25T02:29:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "0 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Web3.",
+   "answer": "Technex Web3.0，0 USD，结束 2024-03-25T02:29:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1048",
+   "name": "SpiderHack by Botanix: the first EVM Hackathon on Bitcoin",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/spiderhack",
+   "deadline": null,
+   "start": "2024-02-05T07:01:00+08:00",
+   "end": "2024-04-01T05:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "50000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Block",
+   "answer": "SpiderHack by Botanix: the first EVM Hackathon on Bitcoin，50000 USD，结束 2024-04-01T05:59:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1049",
+   "name": "FPT Polytechnic's Build with Solana Internship Program - Season 1",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/solana-fpt-internship-season1",
+   "deadline": null,
+   "start": "2023-09-05T10:32:00+08:00",
+   "end": "2023-12-25T10:49:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "15600 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Block",
+   "answer": "FPT Polytechnic's Build with Solana Internship Program - Season 1，15600 USD，结束 2023-12-25T10:49:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1050",
+   "name": "Winter Ideathon | Web3 Space",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/web3space-winter-ideathon",
+   "deadline": null,
+   "start": "2023-12-05T01:24:00+08:00",
+   "end": "2023-12-14T00:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "22000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Block",
+   "answer": "Winter Ideathon | Web3 Space，22000 USD，结束 2023-12-14T00:59:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1051",
+   "name": "Solana Speedrun 2",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/solanaspeedrun",
+   "deadline": null,
+   "start": "2023-12-12T08:00:00+08:00",
+   "end": "2023-12-18T07:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "30000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Gamin",
+   "answer": "Solana Speedrun 2，30000 USD，结束 2023-12-18T07:59:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1052",
+   "name": "PREDA Scale-out Smart Contracts Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/predalang",
+   "deadline": null,
+   "start": "2023-11-18T10:00:00+08:00",
+   "end": "2024-01-26T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "10000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Block",
+   "answer": "PREDA Scale-out Smart Contracts Hackathon，10000 USD，结束 2024-01-26T23:59:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1053",
+   "name": "Sui x Web3lab Mini Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/sui-web3lab-minihackathon",
+   "deadline": null,
+   "start": "2023-10-25T01:00:00+08:00",
+   "end": "2023-11-19T01:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "2000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Block",
+   "answer": "Sui x Web3lab Mini Hackathon，2000 USD，结束 2023-11-19T01:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1054",
+   "name": "Hack Refi COP28 Web3 ReFi Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/hackrefi",
+   "deadline": null,
+   "start": "2023-10-20T17:25:00+08:00",
+   "end": "2023-11-20T18:25:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "48750 $CODEX",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Regen",
+   "answer": "Hack Refi COP28 Web3 ReFi Hackathon，48750 $CODEX，结束 2023-11-20T18:25:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1055",
+   "name": "Exzo Network DeFi Superdrive Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/exzo-network-defi-superdrive",
+   "deadline": null,
+   "start": "2023-09-14T01:00:00+08:00",
+   "end": "2023-12-01T02:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "130000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Block",
+   "answer": "Exzo Network DeFi Superdrive Hackathon，130000 USD，结束 2023-12-01T02:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1056",
+   "name": "Solana Hyperdrive Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/hyperdrive",
+   "deadline": null,
+   "start": "2023-09-06T08:00:00+08:00",
+   "end": "2023-10-24T02:30:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "50000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Solana Hyperdrive Hackathon，50000 USD，结束 2023-10-24T02:30:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1057",
+   "name": "ABGA & KLAYTN & ISKRA & CESS Web3 Gaming Hackathon 2023",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/2023-web3-gaming",
+   "deadline": null,
+   "start": "2023-07-17T16:00:00+08:00",
+   "end": "2023-08-20T12:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "80000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Block",
+   "answer": "ABGA & KLAYTN & ISKRA & CESS Web3 Gaming Hackathon 2023，80000 USD，结束 2023-08-20T12:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "游戏",
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1058",
+   "name": "Solana Weekend Hacks",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/weekendhacks",
+   "deadline": null,
+   "start": "2023-06-24T16:00:00+08:00",
+   "end": "2023-06-26T01:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "2000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Block",
+   "answer": "Solana Weekend Hacks，2000 USD，结束 2023-06-26T01:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1059",
+   "name": "Solana Consumer Hack 01",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/solana-comsumer-hack-01",
+   "deadline": null,
+   "start": "2023-05-20T10:00:00+08:00",
+   "end": "2023-05-21T19:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "2000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "block",
+   "answer": "Solana Consumer Hack 01，2000 USD，结束 2023-05-21T19:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1060",
+   "name": "0x, AWS, Family, Polygon | Decreasing Frictions in DeFi",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/decreasing-frictions-in-defi",
+   "deadline": null,
+   "start": "2023-06-02T12:00:00+08:00",
+   "end": "2023-07-03T14:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "30000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "web3,",
+   "answer": "0x, AWS, Family, Polygon | Decreasing Frictions in DeFi，30000 USD，结束 2023-07-03T14:59:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1061",
+   "name": "Store it on Web3",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/coldstackaccelerator",
+   "deadline": null,
+   "start": "2023-05-10T17:03:00+08:00",
+   "end": "2023-07-04T20:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "5000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Block",
+   "answer": "Store it on Web3，5000 USD，结束 2023-07-04T20:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1062",
+   "name": "Undefined Hacker House",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/undefined",
+   "deadline": null,
+   "start": "2023-05-25T12:00:00+08:00",
+   "end": "2023-05-28T12:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "10000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Block",
+   "answer": "Undefined Hacker House，10000 USD，结束 2023-05-28T12:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1063",
+   "name": "NFT NYC GAMES JAM",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/NYGAMESJAM",
+   "deadline": null,
+   "start": "2023-04-10T21:00:00+08:00",
+   "end": "2023-04-19T12:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "20000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Block",
+   "answer": "NFT NYC GAMES JAM，20000 USD，结束 2023-04-19T12:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1064",
+   "name": "Blockbooster Web3.0 Hackathon @HKU April 7–9, 2023",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/blockbooster",
+   "deadline": null,
+   "start": "2023-04-07T09:00:00+08:00",
+   "end": "2023-04-09T21:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "50000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Block",
+   "answer": "Blockbooster Web3.0 Hackathon @HKU April 7–9, 2023，50000 USD，结束 2023-04-09T21:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1065",
+   "name": "Connected 2023: A Web3 Social Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/connected2023",
+   "deadline": null,
+   "start": "2023-02-07T23:00:00+08:00",
+   "end": "2023-02-21T12:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "50000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "Web3 ",
+   "answer": "Connected 2023: A Web3 Social Hackathon，50000 USD，结束 2023-02-21T12:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1066",
+   "name": "Moloch DAO Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/moloch-dao-hackathon",
+   "deadline": null,
+   "start": "2022-10-18T23:00:00+08:00",
+   "end": "2022-12-13T23:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "1000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": "DAO",
+   "answer": "Moloch DAO Hackathon，1000 USD，结束 2022-12-13T23:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1067",
+   "name": "Dora Grant DAO",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/dora-grant-dao",
+   "deadline": null,
+   "start": "2022-09-28T17:00:00+08:00",
+   "end": "2024-07-07T23:59:59+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "50000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Dora Grant DAO，50000 USD，结束 2024-07-07T23:59:59+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1068",
+   "name": "PermaDAO Web3Infra Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/arweave2022",
+   "deadline": null,
+   "start": "2022-09-08T12:00:00+08:00",
+   "end": "2022-10-11T00:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "20000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "PermaDAO Web3Infra Hackathon，20000 USD，结束 2022-10-11T00:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-1069",
+   "name": "Web3 Hackathon&Web3 Scholarship Grant",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/web3Hackathon2022",
+   "deadline": null,
+   "start": "2022-06-28T00:00:00+08:00",
+   "end": "2022-10-01T00:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "50000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Web3 Hackathon&Web3 Scholarship Grant，50000 USD，结束 2022-10-01T00:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "Web/开发者工具"
+   ]
   }
  ]
 }
