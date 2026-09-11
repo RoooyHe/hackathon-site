@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-09-11T18:54:32+08:00",
- "total": 313,
+ "updated_at": "2026-09-11T19:21:39+08:00",
+ "total": 323,
  "source": "https://atomgit.com/MIZONGClass/hackathon-com",
  "results": [
   {
@@ -8292,6 +8292,232 @@
     "AI/大模型",
     "教育/学生"
    ]
+  },
+  {
+   "id": "hk-20260911-328",
+   "name": "Event Contracts Hackathon",
+   "organizer": {
+    "id": 3427,
+    "name": "Somnia Network",
+    "logo": "https://cdn.dorahacks.io/static/files/19db3b8e9a85b89d6fb3d75404bb4550.png"
+   },
+   "url": "https://dorahacks.io/hackathon/event-contracts",
+   "deadline": null,
+   "start": "2026-08-18T08:00:00+08:00",
+   "end": "2026-09-12T02:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "5000 USD",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": "DeFi,",
+   "answer": "Event Contracts Hackathon，5000 USD，2026-09-12T02:00:00+08:00，线上/线下（DoraHacks 官方 API）",
+   "tags": "DeF",
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-329",
+   "name": "WEEX AI Wars II: Rise of Intelligence",
+   "organizer": {
+    "id": 11727,
+    "name": "WEEX LABs",
+    "logo": "https://cdn.dorahacks.io/static/files/19a5282bb8220e75b1655f7430996eb7.png"
+   },
+   "url": "https://dorahacks.io/hackathon/weex-ai-wars2",
+   "deadline": null,
+   "start": "2026-06-30T12:00:00+08:00",
+   "end": "2026-10-12T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "200000 USD",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": "Al,Tr",
+   "answer": "WEEX AI Wars II: Rise of Intelligence，200000 USD，2026-10-12T23:59:00+08:00，线上/线下（DoraHacks 官方 API）",
+   "tags": "WEE",
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-330",
+   "name": "KeeperHub - The Agent Economy Hackathon",
+   "organizer": {
+    "id": 15657,
+    "name": "KeeperHub",
+    "logo": "https://cdn.dorahacks.io/static/files/19eac0ae4e86c7f1ab98bb74724b9b68.png"
+   },
+   "url": "https://dorahacks.io/hackathon/agent-economy",
+   "deadline": null,
+   "start": "2026-08-25T18:00:00+08:00",
+   "end": "2026-09-18T18:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "5000 USD",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": "Block",
+   "answer": "KeeperHub - The Agent Economy Hackathon，5000 USD，2026-09-18T18:00:00+08:00，线上/线下（DoraHacks 官方 API）",
+   "tags": "Kee",
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-331",
+   "name": "From Vision to Impact: Building Web3 for Social Good — Collaborate. Innovate. Build for Good 2026",
+   "organizer": {
+    "id": 16154,
+    "name": "School of Computing and Information Systems, SMU",
+    "logo": "https://cdn.dorahacks.io/static/files/1a07fd034ad120e9f84ec2642d49e449.png"
+   },
+   "url": "https://dorahacks.io/hackathon/web3-social-good-2026",
+   "deadline": null,
+   "start": "2026-08-26T08:00:00+08:00",
+   "end": "2026-10-25T08:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "0 USD",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": "Web3,",
+   "answer": "From Vision to Impact: Building Web3 for Social Good — Collaborate. Innovate. Build for Good 2026，0 USD，2026-10-25T08:00:00+08:00，线上/线下（DoraHacks 官方 API）",
+   "tags": "Blo",
+   "domains": [
+    "区块链/Web3",
+    "社会公益",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-332",
+   "name": "Beyond the Benchmark: The Binance Agentic AI Challenge",
+   "organizer": {
+    "id": 16129,
+    "name": "Binance",
+    "logo": "https://cdn.dorahacks.io/static/files/1a056e9d429cd6bfd520a7d4e1f865fb.png"
+   },
+   "url": "https://dorahacks.io/hackathon/binance",
+   "deadline": null,
+   "start": "2026-09-07T00:00:00+08:00",
+   "end": "2026-11-13T22:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "6000 USD",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": "AI Ag",
+   "answer": "Beyond the Benchmark: The Binance Agentic AI Challenge，6000 USD，2026-11-13T22:59:00+08:00，线上/线下（DoraHacks 官方 API）",
+   "tags": "Ope",
+   "domains": [
+    "AI/大模型"
+   ]
+  },
+  {
+   "id": "hk-20260911-333",
+   "name": "Chain Jam Vol. 1",
+   "organizer": {
+    "id": 16098,
+    "name": "chain",
+    "logo": "https://cdn.dorahacks.io/static/files/1a020f442a3793b396a285c469f94536.jpg"
+   },
+   "url": "https://dorahacks.io/hackathon/chain-jam-vol-1",
+   "deadline": null,
+   "start": "2026-08-21T04:58:00+08:00",
+   "end": "2026-09-21T04:58:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "1000 USD",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": "Gamin",
+   "answer": "Chain Jam Vol. 1，1000 USD，2026-09-21T04:58:00+08:00，线上/线下（DoraHacks 官方 API）",
+   "tags": "Cha",
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-334",
+   "name": "Build with CMC: API Hackathon",
+   "organizer": {
+    "id": 16095,
+    "name": "CoinMarketCap",
+    "logo": "https://cdn.dorahacks.io/static/files/1a012ded7e3410a7cb06c4f483facc16.jpg"
+   },
+   "url": "https://dorahacks.io/hackathon/coinmarketcap-api-202609",
+   "deadline": null,
+   "start": "2026-09-02T08:00:00+08:00",
+   "end": "2026-10-01T08:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "0 USD",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": "API,C",
+   "answer": "Build with CMC: API Hackathon，0 USD，2026-10-01T08:00:00+08:00，线上/线下（DoraHacks 官方 API）",
+   "tags": "Coi",
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-335",
+   "name": "Decentraland Friendzone Mobile Buildathon",
+   "organizer": {
+    "id": 4113,
+    "name": "Decentraland Regenesis Labs",
+    "logo": "https://cdn.dorahacks.io/static/files/199b6100bb805e1af3466db4b77b7cb5.png"
+   },
+   "url": "https://dorahacks.io/hackathon/friendzone",
+   "deadline": null,
+   "start": "2026-08-07T04:00:00+08:00",
+   "end": "2026-09-12T08:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "8000 USD",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": "Ether",
+   "answer": "Decentraland Friendzone Mobile Buildathon，8000 USD，2026-09-12T08:00:00+08:00，线上/线下（DoraHacks 官方 API）",
+   "tags": "God",
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-336",
+   "name": "Anna AI App Builder Program",
+   "organizer": {
+    "id": 15536,
+    "name": "Anna AI",
+    "logo": "https://cdn.dorahacks.io/static/files/19e87afe438c94a992ee95b4a58acb23.jpg"
+   },
+   "url": "https://dorahacks.io/hackathon/None",
+   "deadline": null,
+   "start": "2026-08-01T12:00:00+08:00",
+   "end": "2026-09-30T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "6000 USD",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": "AI,AI",
+   "answer": "Anna AI App Builder Program，6000 USD，2026-09-30T23:59:00+08:00，线上/线下（DoraHacks 官方 API）",
+   "tags": "Ann",
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-337",
+   "name": "Evorozen Apex: NextGen AI Buildathon",
+   "organizer": {
+    "id": 15846,
+    "name": "Evorozen",
+    "logo": "https://cdn.dorahacks.io/images/org/default-avatar.jpg"
+   },
+   "url": "https://dorahacks.io/hackathon/evorozen-apex-buildathon",
+   "deadline": null,
+   "start": "2026-07-18T11:00:00+08:00",
+   "end": "2026-09-21T14:45:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "0 USD",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": "Artif",
+   "answer": "Evorozen Apex: NextGen AI Buildathon，0 USD，2026-09-21T14:45:00+08:00，线上/线下（DoraHacks 官方 API）",
+   "tags": "Evo",
+   "domains": []
   }
  ]
 }
