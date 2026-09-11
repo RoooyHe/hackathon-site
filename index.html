@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>黑客松.com · 全球 AI 黑客松赛事库</title>
+<meta name="description" content="每日自动更新的全球黑客松赛事库：AI、Agent、云厂商、高校赛，按截止时间排序，附一句话答案。Agent/MCP/Skill 直读数据接口开放。">
+<script type="application/ld+json" id="event-jsonld"></script>
+<style>
+  :root { --bg:#0b0e14; --card:#141926; --line:#232b3d; --tx:#e6e9f2; --dim:#8b93a7; --acc:#5b8cff; --ok:#3fbf7f; --warn:#e0a24a; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--bg); color:var(--tx); font-family:"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; line-height:1.6; }
+  .wrap { max-width:1080px; margin:0 auto; padding:24px 16px 80px; }
+  header h1 { font-size:1.9rem; letter-spacing:.5px; }
+  header h1 .dot { color:var(--acc); }
+  header p.sub { color:var(--dim); margin:6px 0 18px; }
+  .stats { display:flex; gap:18px; flex-wrap:wrap; color:var(--dim); font-size:.9rem; margin-bottom:14px; }
+  .stats b { color:var(--tx); }
+  .filters { display:flex; gap:10px; flex-wrap:wrap; margin:18px 0; }
+  .filters input, .filters select { background:var(--card); border:1px solid var(--line); color:var(--tx); border-radius:8px; padding:9px 12px; font-size:.95rem; }
+  .filters input { flex:1; min-width:220px; }
+  .tabs { display:flex; gap:8px; margin-bottom:14px; }
+  .tab { padding:7px 14px; border-radius:20px; border:1px solid var(--line); background:transparent; color:var(--dim); cursor:pointer; font-size:.9rem; }
+  .tab.active { background:var(--acc); border-color:var(--acc); color:#fff; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 18px; margin-bottom:12px; }
+  .card h3 { font-size:1.05rem; margin-bottom:4px; }
+  .card h3 a { color:var(--tx); text-decoration:none; }
+  .card h3 a:hover { color:var(--acc); }
+  .meta { display:flex; gap:14px; flex-wrap:wrap; color:var(--dim); font-size:.85rem; margin:4px 0 8px; }
+  .badge { font-size:.72rem; padding:2px 8px; border-radius:10px; border:1px solid var(--line); color:var(--dim); }
+  .badge.high { color:var(--ok); border-color:var(--ok); }
+  .badge.medium { color:var(--warn); border-color:var(--warn); }
+  .badge.dl { color:#ff7d7d; border-color:#ff7d7d; }
+  .answer { font-size:.92rem; color:#c6cdda; border-left:3px solid var(--acc); padding-left:10px; margin-top:6px; }
+  footer { margin-top:40px; color:var(--dim); font-size:.85rem; border-top:1px solid var(--line); padding-top:18px; }
+  footer a { color:var(--acc); }
+  .empty { color:var(--dim); text-align:center; padding:40px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>黑客松<span class="dot">.com</span></h1>
+    <p class="sub">全球 AI 黑客松赛事库 · 每日自动更新 · Agent 知识层（数据开放）</p>
+    <div class="stats" id="stats"></div>
+  </header>
+
+  <div class="tabs">
+    <button class="tab active" data-tab="all">全部赛事</button>
+    <button class="tab" data-tab="closing">14 天内截止</button>
+  </div>
+  <div class="filters">
+    <input id="q" type="search" placeholder="搜索：AI / Agent / 腾讯云 / 新加坡 …">
+    <select id="mode">
+      <option value="any">全部形式</option>
+      <option value="online">线上</option>
+      <option value="offline">线下</option>
+      <option value="hybrid">混合</option>
+    </select>
+  </div>
+
+  <main id="list"></main>
+
+  <footer>
+    数据接口（Agent/Skill 直读，每日更新）：
+    <a href="api/search.json">api/search.json</a> ·
+    <a href="api/closing.json">api/closing.json</a>
+    ｜ MCP + 商店 Skill 双插头见 <a href="https://atomgit.com/MIZONGClass/hackathon-com">仓库</a>
+    ｜ 仅展示 high/medium 置信度场次（high=官方页实取，medium=可信转述）
+  </footer>
+</div>
+
+<script>
+let DATA = { results: [] };
+let CLOSING = { results: [] };
+let tab = 'all';
+
+const fmtDl = (iso) => {
+  if (!iso) return null;
+  try { const d = new Date(iso); if (isNaN(d)) return null;
+    const days = Math.ceil((d - Date.now()) / 86400e3);
+    return days >= 0 ? `${iso.slice(0,10)}（剩 ${days} 天）` : null; } catch { return null; }
+};
+
+function render() {
+  const q = document.getElementById('q').value.trim().toLowerCase();
+  const mode = document.getElementById('mode').value;
+  const src = tab === 'closing' ? CLOSING.results : DATA.results;
+  const rows = src.filter(r =>
+    (mode === 'any' || r.mode === mode) &&
+    (!q || [r.name, r.answer, (r.tracks||[]).join(' '), (r.tags||[]).join(' ')].join(' ').toLowerCase().includes(q))
+  );
+  const el = document.getElementById('list');
+  if (!rows.length) { el.innerHTML = '<div class="empty">没有匹配的场次——试试放宽筛选</div>'; return; }
+  el.innerHTML = rows.map(r => {
+    const dl = tab === 'closing' ? fmtDl(r.deadline) : null;
+    return `<div class="card">
+      <h3><a href="${r.url}" target="_blank" rel="noopener">${r.name}</a></h3>
+      <div class="meta">
+        <span>${r.organizer || ''}</span>
+        ${r.prize ? `<span>奖金 ${r.prize}</span>` : ''}
+        ${r.mode === 'online' ? '<span>线上</span>' : r.city ? `<span>${r.city}</span>` : ''}
+        ${r.deadline ? `<span>截止 ${r.deadline.slice(0,10)}</span>` : ''}
+        ${dl ? `<span class="badge dl">⏰ ${dl}</span>` : ''}
+        <span class="badge ${r.confidence}">${r.confidence === 'high' ? '官方实取' : '可信转述'}</span>
+      </div>
+      <div class="answer">${r.answer}</div>
+    </div>`;
+  }).join('');
+}
+
+document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => {
+  document.querySelectorAll('.tab').forEach(x => x.classList.remove('active'));
+  b.classList.add('active'); tab = b.dataset.tab; render();
+}));
+document.getElementById('q').addEventListener('input', render);
+document.getElementById('mode').addEventListener('change', render);
+
+async function boot() {
+  try {
+    const [a, b] = await Promise.all([fetch('api/search.json'), fetch('api/closing.json')]);
+    DATA = await a.json(); CLOSING = await b.json();
+    document.getElementById('stats').innerHTML =
+      `<span>收录 <b>${DATA.total}</b> 场</span><span>数据更新 <b>${(DATA.updated_at||'').slice(0,16).replace('T',' ')}</b></span><span>14 天内截止 <b>${CLOSING.results.length}</b> 场</span>`;
+    // SEO/AEO: JSON-LD Event feed (first 20 recruiting)
+    const ld = {
+      "@context": "https://schema.org", "@type": "ItemList",
+      "itemListElement": DATA.results.filter(r => r.lifecycle === 'recruiting').slice(0, 20).map((r, i) => ({
+        "@type": "ListItem", "position": i + 1,
+        "item": { "@type": "Event", "name": r.name, "url": r.url,
+          "startDate": r.start || r.deadline || undefined, "endDate": r.end || undefined,
+          "eventAttendanceMode": r.mode === 'online' ? "https://schema.org/OnlineEventAttendanceMode" : "https://schema.org/OfflineEventAttendanceMode",
+          "location": r.city ? { "@type": "Place", "name": r.city } : undefined,
+          "organizer": { "@type": "Organization", "name": r.organizer }, "description": r.answer }
+      }))
+    };
+    document.getElementById('event-jsonld').textContent = JSON.stringify(ld);
+    render();
+  } catch (e) {
+    document.getElementById('list').innerHTML = '<div class="empty">数据加载失败：请先运行 publish_site_data.py 生成 api/ 目录</div>';
+  }
+}
+boot();
+</script>
+</body>
+</html>

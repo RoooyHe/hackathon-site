@@ -1,0 +1,1591 @@
+{
+ "updated_at": "2026-09-10T21:21:41+08:00",
+ "total": 296,
+ "source": "https://atomgit.com/MIZONGClass/hackathon-com",
+ "window_days": 14,
+ "results": [
+  {
+   "id": "hk-20260910-015",
+   "name": "WaytoAGI「爆款开场计划」AI 短片大赛",
+   "organizer": "WaytoAGI（AniShort/灵蟹创作支持）",
+   "url": "https://ai-drama.waytoagi.com/contest",
+   "deadline": "2026-09-10T23:59:00+08:00",
+   "start": "2026-08-27T00:00:00+08:00",
+   "end": "2026-10-10T23:59:00+08:00",
+   "mode": "hybrid",
+   "city": "北京/成都",
+   "prize": "¥200,000",
+   "lifecycle": "recruiting",
+   "confidence": "medium",
+   "tracks": [
+    "AI 短片"
+   ],
+   "answer": "WaytoAGI AI短片大赛，主赛奖池20万，北京站报名9/10截止，线上投稿至10月10日，零基础可参加",
+   "tags": [
+    "AI",
+    "AIGC",
+    "短片",
+    "全国"
+   ]
+  },
+  {
+   "id": "hk-20260910-022",
+   "name": "Agentic Cinema（Google Cloud）",
+   "organizer": "Google Cloud（Devpost 平台）",
+   "url": "https://agentic-cinema.devpost.com",
+   "deadline": "2026-09-10T23:59:00+08:00",
+   "start": null,
+   "end": null,
+   "mode": "online",
+   "city": null,
+   "prize": "$75,000",
+   "lifecycle": "recruiting",
+   "confidence": "medium",
+   "tracks": [
+    "Agentic AI",
+    "Gemini"
+   ],
+   "answer": "Agentic Cinema（Google Cloud），奖金$75000，报名2026-09-10当天截止，线上Devpost参赛",
+   "tags": [
+    "AI",
+    "Agent",
+    "海外",
+    "线上",
+    "Google"
+   ]
+  },
+  {
+   "id": "hk-20260910-076",
+   "name": "UPAI-Hackdays",
+   "organizer": "MLH",
+   "url": "https://upai-hackdays.devpost.com/",
+   "deadline": "2026-09-10T23:59:00+08:00",
+   "start": "2026-09-07T00:00:00+08:00",
+   "end": "2026-09-10T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "$0",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Beginner Friendly",
+    "Blockchain",
+    "Open Ended"
+   ],
+   "answer": "UPAI-Hackdays，奖金 $0，截止 2026-09-10，线上可参加，43 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-298",
+   "name": "AI Content Engine Hackathon",
+   "organizer": "NA",
+   "url": "https://ai-content-engine-hacks.devpost.com/",
+   "deadline": "2026-09-10T23:59:00+08:00",
+   "start": "2026-09-01T00:00:00+08:00",
+   "end": "2026-09-10T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "$2000",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Beginner Friendly",
+    "Machine Learning/AI",
+    "Open Ended"
+   ],
+   "answer": "AI Content Engine Hackathon，奖金 $2,000，截止 2026-09-10，线上可参加，258 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-003",
+   "name": "2026 MyLevis 跨境电商 AI 智能体黑客松创新大赛",
+   "organizer": "MyLevis",
+   "url": "https://mylevis.com/contest/",
+   "deadline": "2026-09-10T24:00:00+08:00",
+   "start": "2026-08-10T00:00:00+08:00",
+   "end": "2026-10-10T23:59:00+08:00",
+   "mode": "hybrid",
+   "city": "深圳",
+   "prize": null,
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "跨境电商",
+    "AI 智能体"
+   ],
+   "answer": "MyLevis 跨境电商 AI 智能体黑客松，初赛作品提交2026-09-10今晚截止，决赛10月10日深圳线下路演",
+   "tags": [
+    "AI",
+    "Agent",
+    "跨境电商",
+    "独立开发者"
+   ]
+  },
+  {
+   "id": "hk-20260910-008",
+   "name": "NAPAI Agentic AI 校园落地创新应用竞赛 × TAAI 2026",
+   "organizer": "教育部前瞻 AI 人培计划（NAPAI），承办：国立中央大学资工系、国立台北大学资管所",
+   "url": "https://napaincu.github.io/aaic2026/",
+   "deadline": "2026-09-11T23:59:00+08:00",
+   "start": "2026-08-28T00:00:00+08:00",
+   "end": "2026-11-21T23:59:00+08:00",
+   "mode": "hybrid",
+   "city": null,
+   "prize": null,
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Agentic AI",
+    "校园/产业场景落地"
+   ],
+   "answer": "NAPAI Agentic AI 校园竞赛，报名2026-09-11截止，组队2-5人，决赛11月21日于 TAAI 2026 现场 Demo",
+   "tags": [
+    "AI",
+    "Agent",
+    "高校",
+    "Agentic"
+   ]
+  },
+  {
+   "id": "hk-20260910-068",
+   "name": "CSH Social Impact Ideathon",
+   "organizer": "CyberSyntax Hub",
+   "url": "https://csh-social-impact-ideathon.devpost.com/",
+   "deadline": "2026-09-11T23:59:00+08:00",
+   "start": "2026-08-31T00:00:00+08:00",
+   "end": "2026-09-11T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "$0",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Low/No Code",
+    "Open Ended",
+    "Social Good"
+   ],
+   "answer": "CSH Social Impact Ideathon，奖金 $0，截止 2026-09-11，线上可参加，98 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-293",
+   "name": "Hack the Track",
+   "organizer": "Hack Club 社区",
+   "url": "https://www.hackthetrack.org/",
+   "deadline": "2026-09-12T01:00:00.000+08:00",
+   "start": "2026-09-12T01:00:00.000+08:00",
+   "end": "2026-09-13T03:00:00.000+08:00",
+   "mode": "offline",
+   "city": "Prospect, Kentucky",
+   "prize": null,
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Hack the Track，结束 2026-09-13，地点：Prospect, Kentucky，面向高中生（Hack Club 社区）",
+   "tags": [
+    "海外",
+    "HackClub",
+    "学生"
+   ]
+  },
+  {
+   "id": "hk-20260910-057",
+   "name": "AnimalHack 2026",
+   "organizer": "Binnovative",
+   "url": "https://animalhack2026.devpost.com/",
+   "deadline": "2026-09-12T23:59:00+08:00",
+   "start": "2026-06-14T00:00:00+08:00",
+   "end": "2026-09-12T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "$0",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Beginner Friendly",
+    "Open Ended",
+    "Social Good"
+   ],
+   "answer": "AnimalHack 2026，奖金 $0，截止 2026-09-12，线上可参加，261 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-138",
+   "name": "Music from BeatMind",
+   "organizer": "SPA Bhopal",
+   "url": "https://music-from-beatmind.devpost.com/",
+   "deadline": "2026-09-12T23:59:00+08:00",
+   "start": "2026-08-27T00:00:00+08:00",
+   "end": "2026-09-12T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "$0",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Music/Art"
+   ],
+   "answer": "Music from BeatMind，奖金 $0，截止 2026-09-12，线上可参加，18 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-139",
+   "name": "Gen Agra",
+   "organizer": "Orange ARM",
+   "url": "https://gen-agra.devpost.com/",
+   "deadline": "2026-09-12T23:59:00+08:00",
+   "start": "2026-09-07T00:00:00+08:00",
+   "end": "2026-09-12T23:59:00+08:00",
+   "mode": "offline",
+   "city": null,
+   "prize": "₹ 0",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Education",
+    "Machine Learning/AI",
+    "Web"
+   ],
+   "answer": "Gen Agra，奖金 ₹ 0，截止 2026-09-12，地点：Agra-Delhi Highway, Keetham, Agra，14 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-198",
+   "name": "Hack CMU",
+   "organizer": "Carnegie Mellon University",
+   "url": "https://hack-cmu-2026.devpost.com/",
+   "deadline": "2026-09-12T23:59:00+08:00",
+   "start": "2026-09-11T00:00:00+08:00",
+   "end": "2026-09-12T23:59:00+08:00",
+   "mode": "offline",
+   "city": null,
+   "prize": "$0",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Beginner Friendly",
+    "Low/No Code",
+    "Machine Learning/AI"
+   ],
+   "answer": "Hack CMU，奖金 $0，截止 2026-09-12，地点：Carnegie Mellon University，17 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-217",
+   "name": "HackKentucky",
+   "organizer": "KYX",
+   "url": "https://hackkentucky.devpost.com/",
+   "deadline": "2026-09-12T23:59:00+08:00",
+   "start": "2026-09-11T00:00:00+08:00",
+   "end": "2026-09-12T23:59:00+08:00",
+   "mode": "offline",
+   "city": null,
+   "prize": "$2500",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Beginner Friendly",
+    "Open Ended",
+    "Low/No Code"
+   ],
+   "answer": "HackKentucky，奖金 $2,500，截止 2026-09-12，地点：Genuine Works - IN PERSON ONLY，9 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-274",
+   "name": "internal hackathon | Elevate Ecosystem",
+   "organizer": "uniplay",
+   "url": "https://internal-ee-hackathon.devpost.com/",
+   "deadline": "2026-09-12T23:59:00+08:00",
+   "start": "2026-09-11T00:00:00+08:00",
+   "end": "2026-09-12T23:59:00+08:00",
+   "mode": "offline",
+   "city": null,
+   "prize": "$0",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "E-commerce/Retail",
+    "Education"
+   ],
+   "answer": "internal hackathon | Elevate Ecosystem，奖金 $0，截止 2026-09-12，地点：Bengaluru, India，1 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-295",
+   "name": "Animal Hack",
+   "organizer": "Hack Club 社区",
+   "url": "https://animalhack.org",
+   "deadline": "2026-09-13T23:00:00.000+08:00",
+   "start": "2026-09-13T23:00:00.000+08:00",
+   "end": "2026-09-14T01:00:00.000+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": null,
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Animal Hack，结束 2026-09-14，线上可参加，面向高中生（Hack Club 社区）",
+   "tags": [
+    "海外",
+    "HackClub",
+    "学生"
+   ]
+  },
+  {
+   "id": "hk-20260910-013",
+   "name": "知乎黑客松 2026 · 校园新锐季",
+   "organizer": "知乎",
+   "url": "https://www.zhihu.com/hackathon/register?activity_code=zhihu_hackathon_2026_p2",
+   "deadline": "2026-09-13T23:59:00+08:00",
+   "start": "2026-09-13T00:00:00+08:00",
+   "end": "2026-09-19T23:59:00+08:00",
+   "mode": "hybrid",
+   "city": null,
+   "prize": "¥120,000",
+   "lifecycle": "recruiting",
+   "confidence": "medium",
+   "tracks": [
+    "灵魂匹配局",
+    "知识炼金场",
+    "跨次元游乐场"
+   ],
+   "answer": "知乎黑客松校园新锐季，奖池12万，报名9月13日截止，1-5人可全程线上，开放知乎真数据API",
+   "tags": [
+    "AI",
+    "高校",
+    "大厂API",
+    "线上"
+   ]
+  },
+  {
+   "id": "hk-20260910-047",
+   "name": "NextStep Hacks 2026",
+   "organizer": "HackAlphaX",
+   "url": "https://nextstep2026.devpost.com/",
+   "deadline": "2026-09-13T23:59:00+08:00",
+   "start": "2026-08-21T00:00:00+08:00",
+   "end": "2026-09-13T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "$1750",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Beginner Friendly",
+    "Machine Learning/AI",
+    "Social Good"
+   ],
+   "answer": "NextStep Hacks 2026，奖金 $1,750，截止 2026-09-13，线上可参加，662 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-071",
+   "name": "RoadStar Hackathon",
+   "organizer": "Enterprise Software Solutions",
+   "url": "https://roadstarhackathon.devpost.com/",
+   "deadline": "2026-09-13T23:59:00+08:00",
+   "start": "2026-09-05T00:00:00+08:00",
+   "end": "2026-09-13T23:59:00+08:00",
+   "mode": "offline",
+   "city": null,
+   "prize": "$CAD 2,000",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Databases",
+    "Mobile",
+    "Web"
+   ],
+   "answer": "RoadStar Hackathon，奖金 $CAD 2,000，截止 2026-09-13，地点：Waterloo, ON，77 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-073",
+   "name": "VentureFix",
+   "organizer": "PropNote AI",
+   "url": "https://venturefix.devpost.com/",
+   "deadline": "2026-09-13T23:59:00+08:00",
+   "start": "2026-08-30T00:00:00+08:00",
+   "end": "2026-09-13T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "$0",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Beginner Friendly",
+    "Low/No Code",
+    "Machine Learning/AI"
+   ],
+   "answer": "VentureFix，奖金 $0，截止 2026-09-13，线上可参加，60 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-166",
+   "name": "Shared OS Hackathon",
+   "organizer": "Systemind, Inc",
+   "url": "https://shared-os-hackathon.devpost.com/",
+   "deadline": "2026-09-13T23:59:00+08:00",
+   "start": "2026-09-11T00:00:00+08:00",
+   "end": "2026-09-13T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "$5500",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "DevOps",
+    "Machine Learning/AI",
+    "Open Ended"
+   ],
+   "answer": "Shared OS Hackathon，奖金 $5,500，截止 2026-09-13，线上可参加，59 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-200",
+   "name": "Southwest MN Hacks",
+   "organizer": "Aulden",
+   "url": "https://southwest-mn-hacks.devpost.com/",
+   "deadline": "2026-09-13T23:59:00+08:00",
+   "start": "2026-09-12T00:00:00+08:00",
+   "end": "2026-09-13T23:59:00+08:00",
+   "mode": "offline",
+   "city": null,
+   "prize": "$0",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Beginner Friendly",
+    "Machine Learning/AI",
+    "Open Ended"
+   ],
+   "answer": "Southwest MN Hacks，奖金 $0，截止 2026-09-13，地点：Upper conference center, SMSU，15 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-244",
+   "name": "Forward: AI in Business Hackathon",
+   "organizer": "Eleno",
+   "url": "https://forward.devpost.com/",
+   "deadline": "2026-09-13T23:59:00+08:00",
+   "start": "2026-09-11T00:00:00+08:00",
+   "end": "2026-09-13T23:59:00+08:00",
+   "mode": "offline",
+   "city": null,
+   "prize": "$3000",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Machine Learning/AI"
+   ],
+   "answer": "Forward: AI in Business Hackathon，奖金 $3,000，截止 2026-09-13，地点：University of Melbourne，5 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-276",
+   "name": "Battle of the Schools",
+   "organizer": "WAT.ai",
+   "url": "https://battle-of-the-schools.devpost.com/",
+   "deadline": "2026-09-13T23:59:00+08:00",
+   "start": "2026-09-12T00:00:00+08:00",
+   "end": "2026-09-13T23:59:00+08:00",
+   "mode": "offline",
+   "city": null,
+   "prize": "$CAD 10,060",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Health",
+    "Machine Learning/AI",
+    "Robotic Process Automation"
+   ],
+   "answer": "Battle of the Schools，奖金 $CAD 10,060，截止 2026-09-13，地点：Bahen Centre, University of Toronto，1 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-302",
+   "name": "HackRice 16",
+   "organizer": "Rice University",
+   "url": "https://hackrice-16.devpost.com/",
+   "deadline": "2026-09-13T23:59:00+08:00",
+   "start": "2026-09-11T00:00:00+08:00",
+   "end": "2026-09-13T23:59:00+08:00",
+   "mode": "offline",
+   "city": null,
+   "prize": "$40000",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Fintech",
+    "Health",
+    "Machine Learning/AI"
+   ],
+   "answer": "HackRice 16，奖金 $40,000，截止 2026-09-13，地点：Rice Memorial Center，2 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-093",
+   "name": "Renu Innovation Hackathon 2026",
+   "organizer": "Unstop",
+   "url": "https://unstop.com/hackathons/renu-innovation-hackathon-2026-shri-phanishwar-nath-renu-engineering-college-araria-1751477",
+   "deadline": "2026-09-14T03:07:00.000+08:00",
+   "start": "2026-09-14T03:07:00.000+08:00",
+   "end": "2026-09-14T03:07:00.000+08:00",
+   "mode": "offline",
+   "city": "offline",
+   "prize": "₹10,000",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Renu Innovation Hackathon 2026，奖金 ₹10,000，截止 2026-09-14，地点：offline",
+   "tags": [
+    "海外",
+    "Unstop"
+   ]
+  },
+  {
+   "id": "hk-20260910-106",
+   "name": "HackOphobia",
+   "organizer": "Devfolio",
+   "url": "https://hackophobia.devfolio.co/",
+   "deadline": "2026-09-14T19:15:00.000+08:00",
+   "start": "2026-09-14T12:30:00.000+08:00",
+   "end": "2026-09-14T19:15:00.000+08:00",
+   "mode": "offline",
+   "city": "Parsandan",
+   "prize": null,
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "HackOphobia，截止 2026-09-14，地点：Parsandan",
+   "tags": [
+    "海外",
+    "Devfolio"
+   ]
+  },
+  {
+   "id": "hk-20260910-023",
+   "name": "Agents for Humans（AWS）",
+   "organizer": "AWS（Devpost 平台）",
+   "url": "https://agentsforhumans.devpost.com",
+   "deadline": "2026-09-14T23:59:00+08:00",
+   "start": null,
+   "end": null,
+   "mode": "online",
+   "city": null,
+   "prize": "$40,000",
+   "lifecycle": "recruiting",
+   "confidence": "medium",
+   "tracks": [
+    "Everyday/Professional/Good Neighbor Agents"
+   ],
+   "answer": "Agents for Humans（AWS），奖金$40000，报名9月14日截止，线上参赛，参与者得$50 AWS额度",
+   "tags": [
+    "AI",
+    "Agent",
+    "海外",
+    "线上",
+    "AWS"
+   ]
+  },
+  {
+   "id": "hk-20260910-031",
+   "name": "CALL-E · 会打电话的 AI Agent",
+   "organizer": "Devpost",
+   "url": "https://call-e.devpost.com",
+   "deadline": "2026-09-14T23:59:00+08:00",
+   "start": null,
+   "end": null,
+   "mode": "online",
+   "city": null,
+   "prize": "$10,000",
+   "lifecycle": "recruiting",
+   "confidence": "medium",
+   "tracks": [
+    "Voice Agent"
+   ],
+   "answer": "CALL-E 电话 AI Agent 黑客松，奖金$10000，报名9月14日截止，线上参赛",
+   "tags": [
+    "AI",
+    "Agent",
+    "海外",
+    "线上"
+   ]
+  },
+  {
+   "id": "hk-20260910-055",
+   "name": "Hyperbloom September - AI/ML",
+   "organizer": "hyperbloom hacks",
+   "url": "https://hyperbloom-september.devpost.com/",
+   "deadline": "2026-09-14T23:59:00+08:00",
+   "start": "2026-08-25T00:00:00+08:00",
+   "end": "2026-09-14T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "$1710",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "IoT",
+    "Machine Learning/AI",
+    "Social Good"
+   ],
+   "answer": "Hyperbloom September - AI/ML，奖金 $1,710，截止 2026-09-14，线上可参加，311 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-161",
+   "name": "The CAD Challenge 2026",
+   "organizer": "The CAD Challenge",
+   "url": "https://the-cad-challenge-2026.devpost.com/",
+   "deadline": "2026-09-14T23:59:00+08:00",
+   "start": "2026-09-12T00:00:00+08:00",
+   "end": "2026-09-14T23:59:00+08:00",
+   "mode": "offline",
+   "city": null,
+   "prize": "$750",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Beginner Friendly",
+    "Design"
+   ],
+   "answer": "The CAD Challenge 2026，奖金 $750，截止 2026-09-14，地点：University of California, Berkeley，67 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-099",
+   "name": "Tejas India Hackathon 2026",
+   "organizer": "Unstop",
+   "url": "https://unstop.com/hackathons/tejas-india-hackathon-2026-government-engineering-college-gec-sheikhpura-1744276",
+   "deadline": "2026-09-15T02:30:00.000+08:00",
+   "start": "2026-09-15T02:30:00.000+08:00",
+   "end": "2026-09-15T02:30:00.000+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "₹22,000",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Tejas India Hackathon 2026，奖金 ₹22,000，截止 2026-09-15，线上可参加",
+   "tags": [
+    "海外",
+    "Unstop"
+   ]
+  },
+  {
+   "id": "hk-20260910-042",
+   "name": "AI Builders Hackathon",
+   "organizer": "OSC",
+   "url": "https://ai-builders-hackathon-2026.devpost.com/",
+   "deadline": "2026-09-15T23:59:00+08:00",
+   "start": "2026-08-21T00:00:00+08:00",
+   "end": "2026-09-15T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "$33900",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Machine Learning/AI",
+    "Open Ended",
+    "Beginner Friendly"
+   ],
+   "answer": "AI Builders Hackathon，奖金 $33,900，截止 2026-09-15，线上可参加，3019 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-026",
+   "name": "ETHOnline 2026",
+   "organizer": "ETHGlobal",
+   "url": "https://ethglobal.com/events",
+   "deadline": "2026-09-16T23:59:00+08:00",
+   "start": "2026-09-04T00:00:00+08:00",
+   "end": "2026-09-16T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "$275,000+",
+   "lifecycle": "recruiting",
+   "confidence": "medium",
+   "tracks": [
+    "Web3",
+    "以太坊生态"
+   ],
+   "answer": "ETHOnline 2026，奖池$275000+，9月4-16日异步线上赛，ETHGlobal 主办",
+   "tags": [
+    "Web3",
+    "海外",
+    "线上"
+   ]
+  },
+  {
+   "id": "hk-20260910-067",
+   "name": "GatewayGS Hackathon 2",
+   "organizer": "GatewayGS",
+   "url": "https://gatewaygs-hackathon-2.devpost.com/",
+   "deadline": "2026-09-16T23:59:00+08:00",
+   "start": "2026-09-01T00:00:00+08:00",
+   "end": "2026-09-16T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "$0",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Beginner Friendly",
+    "Machine Learning/AI",
+    "Open Ended"
+   ],
+   "answer": "GatewayGS Hackathon 2，奖金 $0，截止 2026-09-16，线上可参加，103 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-054",
+   "name": "COMPSPHERE 12",
+   "organizer": "President University",
+   "url": "https://compsphere12.devpost.com/",
+   "deadline": "2026-09-17T23:59:00+08:00",
+   "start": "2026-08-03T00:00:00+08:00",
+   "end": "2026-09-17T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "$1247",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Blockchain",
+    "Machine Learning/AI",
+    "Cybersecurity"
+   ],
+   "answer": "COMPSPHERE 12，奖金 $1,247，截止 2026-09-17，线上可参加，318 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-202",
+   "name": "TechCommons Hacks V2 - Hacks to Inspire",
+   "organizer": "TechCommons",
+   "url": "https://techcommons-hacks-v2.devpost.com/",
+   "deadline": "2026-09-17T23:59:00+08:00",
+   "start": "2026-09-10T00:00:00+08:00",
+   "end": "2026-09-17T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "$6300",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Beginner Friendly",
+    "Machine Learning/AI",
+    "Social Good"
+   ],
+   "answer": "TechCommons Hacks V2 - Hacks to Inspire，奖金 $6,300，截止 2026-09-17，线上可参加，14 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-097",
+   "name": "Vivekananda Innovation Hackathon 2026",
+   "organizer": "Unstop",
+   "url": "https://unstop.com/hackathons/vivekananda-innovation-hackathon-2026-dtu-new-delhi-1751434",
+   "deadline": "2026-09-18T02:29:00.000+08:00",
+   "start": "2026-09-18T02:29:00.000+08:00",
+   "end": "2026-09-18T02:29:00.000+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": null,
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Vivekananda Innovation Hackathon 2026，截止 2026-09-18，线上可参加",
+   "tags": [
+    "海外",
+    "Unstop"
+   ]
+  },
+  {
+   "id": "hk-20260910-110",
+   "name": "DEVHACK 2026",
+   "organizer": "Devfolio",
+   "url": "https://devhack2026.devfolio.co/",
+   "deadline": "2026-09-18T02:30:00.000+08:00",
+   "start": "2026-09-16T02:30:00.000+08:00",
+   "end": "2026-09-18T02:30:00.000+08:00",
+   "mode": "offline",
+   "city": null,
+   "prize": null,
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "DEVHACK 2026，截止 2026-09-18",
+   "tags": [
+    "海外",
+    "Devfolio"
+   ]
+  },
+  {
+   "id": "hk-20260910-051",
+   "name": "The Rice University Urban Sustainability Hackathon",
+   "organizer": "Rice University",
+   "url": "https://rice-urban-sustainability.devpost.com/",
+   "deadline": "2026-09-18T23:59:00+08:00",
+   "start": "2026-06-23T00:00:00+08:00",
+   "end": "2026-09-18T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "$17500",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Design",
+    "Social Good",
+    "Databases"
+   ],
+   "answer": "The Rice University Urban Sustainability Hackathon，奖金 $17,500，截止 2026-09-18，线上可参加，410 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-053",
+   "name": "Hack2Heal 2.0 - Global Healthcare Innovation Hackathon",
+   "organizer": "Institute of Engineering & Management",
+   "url": "https://hack2heal.devpost.com/",
+   "deadline": "2026-09-18T23:59:00+08:00",
+   "start": "2026-08-25T00:00:00+08:00",
+   "end": "2026-09-18T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "$100",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Health",
+    "Machine Learning/AI",
+    "Beginner Friendly"
+   ],
+   "answer": "Hack2Heal 2.0 - Global Healthcare Innovation Hackathon，奖金 $100，截止 2026-09-18，线上可参加，319 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-143",
+   "name": "Expo 26 Hackathon",
+   "organizer": "abbvie",
+   "url": "https://expo-26-hackathon.devpost.com/",
+   "deadline": "2026-09-18T23:59:00+08:00",
+   "start": "2026-09-09T00:00:00+08:00",
+   "end": "2026-09-18T23:59:00+08:00",
+   "mode": "offline",
+   "city": null,
+   "prize": "$0",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Health"
+   ],
+   "answer": "Expo 26 Hackathon，奖金 $0，截止 2026-09-18，地点：The Venue Hotel Jeddah，2 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-158",
+   "name": "Hack The Weather",
+   "organizer": "JHUB Africa",
+   "url": "https://hack-the-weather.devpost.com/",
+   "deadline": "2026-09-18T23:59:00+08:00",
+   "start": "2026-09-16T00:00:00+08:00",
+   "end": "2026-09-18T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "$309",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Machine Learning/AI",
+    "Open Ended",
+    "Social Good"
+   ],
+   "answer": "Hack The Weather，奖金 $309，截止 2026-09-18，线上可参加，76 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-310",
+   "name": "新时代乡村振兴 AIGC 漫剧创作大赛",
+   "organizer": "泛响数藏 × 上海崇明南海村 × 嘉兴嘉善桃喜美好村（OPC 青年社区生态）",
+   "url": "https://mp.weixin.qq.com/s/CINjEK4vNUNF5MwJbmJORw",
+   "deadline": "2026-09-18T23:59:00+08:00",
+   "start": "2026-09-08T00:00:00+08:00",
+   "end": "2026-10-11T23:59:00+08:00",
+   "mode": "hybrid",
+   "city": "上海/嘉兴",
+   "prize": null,
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "AIGC 漫剧（乡村振兴题材，3-8 分钟 MP4）"
+   ],
+   "answer": "乡村振兴 AIGC 漫剧大赛，9 月 18 日海选截止，10 月 11 日决赛公示，用 AI 工具做 3-8 分钟漫剧，长三角双村采风",
+   "tags": [
+    "AIGC",
+    "漫剧",
+    "乡村振兴",
+    "青年"
+   ]
+  },
+  {
+   "id": "hk-20260910-100",
+   "name": "CONVERGENCE 2k26: 24Hr Hardware Hackathon",
+   "organizer": "Unstop",
+   "url": "https://unstop.com/hackathons/convergence-2k26-24hr-hardware-hackathon-vallurupalli-nageswara-rao-vignana-jyothi-institute-of-engineering-t-1750727",
+   "deadline": "2026-09-19T18:30:00.000+08:00",
+   "start": "2026-09-19T18:30:00.000+08:00",
+   "end": "2026-09-19T18:30:00.000+08:00",
+   "mode": "offline",
+   "city": "offline",
+   "prize": "₹60,000",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "CONVERGENCE 2k26: 24Hr Hardware Hackathon，奖金 ₹60,000，截止 2026-09-19，地点：offline",
+   "tags": [
+    "海外",
+    "Unstop"
+   ]
+  },
+  {
+   "id": "hk-20260910-010",
+   "name": "2026 AI杭州 码动未来 · AI模型智能体创新大赛",
+   "organizer": "杭州余杭区（未科阿里中心）、msup 北京微上信息技术研究院",
+   "url": "https://aichallenge.msup.com.cn/",
+   "deadline": "2026-09-19T23:59:00+08:00",
+   "start": "2026-07-30T00:00:00+08:00",
+   "end": "2026-10-31T23:59:00+08:00",
+   "mode": "hybrid",
+   "city": "杭州",
+   "prize": "¥210,000+",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "AI+具身智能",
+    "AI+超级智能体",
+    "AI+时空智能"
+   ],
+   "answer": "AI杭州码动未来智能体大赛，奖金池21万+，初赛提交2026-09-19截止，决赛10月31日杭州路演",
+   "tags": [
+    "AI",
+    "Agent",
+    "具身智能",
+    "杭州"
+   ]
+  },
+  {
+   "id": "hk-20260910-016",
+   "name": "NVIDIA DGX Spark 黑客松（第三届 Agent Skills 开发挑战赛）",
+   "organizer": "NVIDIA",
+   "url": "https://scrm.nvidia.cn/lp/dgx-spark-hackathon-agent-skills-20260920",
+   "deadline": "2026-09-19T23:59:00+08:00",
+   "start": "2026-09-20T00:00:00+08:00",
+   "end": "2026-10-15T23:59:00+08:00",
+   "mode": "hybrid",
+   "city": "苏州",
+   "prize": null,
+   "lifecycle": "recruiting",
+   "confidence": "medium",
+   "tracks": [
+    "Agent Skills"
+   ],
+   "answer": "NVIDIA DGX Spark 黑客松，聚焦Agent Skills，报名9月19日截止（限量100席），总决赛10月15日苏州",
+   "tags": [
+    "AI",
+    "Agent",
+    "NVIDIA",
+    "苏州"
+   ]
+  },
+  {
+   "id": "hk-20260910-136",
+   "name": "第三届 NVIDIA DGX Spark 黑客松 · Agent Skills 开发挑战赛",
+   "organizer": "阶跃星辰开放平台 × NVIDIA开发者社区 × 赞奇科技 XSUPERZONE × 华硕",
+   "url": "https://mp.weixin.qq.com/s/waMn7NyyqJhhDLz1IThl6g",
+   "deadline": "2026-09-19T23:59:00+08:00",
+   "start": "2026-09-20T00:00:00+08:00",
+   "end": "2026-10-15T23:59:00+08:00",
+   "mode": "hybrid",
+   "city": "苏州",
+   "prize": null,
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Agent Skills"
+   ],
+   "answer": "NVIDIA DGX Spark 黑客松·Agent Skills 赛，9月19日截止报名，名额100席，2-5人组队，10月15日苏州总决赛",
+   "tags": [
+    "Agent",
+    "NVIDIA",
+    "高校",
+    "苏州"
+   ]
+  },
+  {
+   "id": "hk-20260910-140",
+   "name": "CAST-GNY Startup Pitch Competition 2026",
+   "organizer": "CAST-GNY",
+   "url": "https://castgnypitch2026.devpost.com/",
+   "deadline": "2026-09-19T23:59:00+08:00",
+   "start": "2026-09-01T00:00:00+08:00",
+   "end": "2026-09-19T23:59:00+08:00",
+   "mode": "offline",
+   "city": null,
+   "prize": "$0",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Beginner Friendly",
+    "Enterprise",
+    "Social Good"
+   ],
+   "answer": "CAST-GNY Startup Pitch Competition 2026，奖金 $0，截止 2026-09-19，地点：Fordham University School of Law，14 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-141",
+   "name": "DFA Design Sprint",
+   "organizer": "DFA Yale",
+   "url": "https://dfa-kickoff.devpost.com/",
+   "deadline": "2026-09-19T23:59:00+08:00",
+   "start": "2026-09-08T00:00:00+08:00",
+   "end": "2026-09-19T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "$0",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Design"
+   ],
+   "answer": "DFA Design Sprint，奖金 $0，截止 2026-09-19，线上可参加，5 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-159",
+   "name": "General Learning Hacks",
+   "organizer": "General Learning",
+   "url": "https://general-learning-hacks.devpost.com/",
+   "deadline": "2026-09-19T23:59:00+08:00",
+   "start": "2026-09-18T00:00:00+08:00",
+   "end": "2026-09-19T23:59:00+08:00",
+   "mode": "offline",
+   "city": null,
+   "prize": "$25000",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Education"
+   ],
+   "answer": "General Learning Hacks，奖金 $25,000，截止 2026-09-19，地点：3/F Lee Garden 3, Causeway Bay，76 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-180",
+   "name": "Bay Hacks",
+   "organizer": "Tampa Bay Innovation",
+   "url": "https://bayhacks-2026.devpost.com/",
+   "deadline": "2026-09-19T23:59:00+08:00",
+   "start": "2026-09-18T00:00:00+08:00",
+   "end": "2026-09-19T23:59:00+08:00",
+   "mode": "offline",
+   "city": null,
+   "prize": "$500",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Beginner Friendly",
+    "Machine Learning/AI",
+    "Health"
+   ],
+   "answer": "Bay Hacks，奖金 $500，截止 2026-09-19，地点：USF Hall of Flags，32 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-214",
+   "name": "STEMinate Wildcard Hack",
+   "organizer": "STEMinate Texas",
+   "url": "https://steminate-texas-wildcard-hack.devpost.com/",
+   "deadline": "2026-09-19T23:59:00+08:00",
+   "start": "2026-09-12T00:00:00+08:00",
+   "end": "2026-09-19T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "$0",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Beginner Friendly",
+    "Machine Learning/AI",
+    "Social Good"
+   ],
+   "answer": "STEMinate Wildcard Hack，奖金 $0，截止 2026-09-19，线上可参加，10 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-251",
+   "name": "Sherubtse Hackathon 2026",
+   "organizer": "Sherubtse College",
+   "url": "https://sherubtse-hackathon-2026.devpost.com/",
+   "deadline": "2026-09-19T23:59:00+08:00",
+   "start": "2026-09-18T00:00:00+08:00",
+   "end": "2026-09-19T23:59:00+08:00",
+   "mode": "offline",
+   "city": null,
+   "prize": "₹ 9,500",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Machine Learning/AI",
+    "Social Good",
+    "DevOps"
+   ],
+   "answer": "Sherubtse Hackathon 2026，奖金 ₹ 9,500，截止 2026-09-19，地点：Sherubtse College, Kanglung, Bhutan，4 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-059",
+   "name": "Evorozen Apex: NextGen AI Buildathon",
+   "organizer": "Evorozen ",
+   "url": "https://evorozen-apex.devpost.com/",
+   "deadline": "2026-09-20T23:59:00+08:00",
+   "start": "2026-07-17T00:00:00+08:00",
+   "end": "2026-09-20T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "$0",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Databases",
+    "Machine Learning/AI",
+    "Web"
+   ],
+   "answer": "Evorozen Apex: NextGen AI Buildathon，奖金 $0，截止 2026-09-20，线上可参加，230 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-069",
+   "name": "YC Fall 2026 x Moss: The Zero Latency Builder Sprint",
+   "organizer": "hidevs",
+   "url": "https://yc-fall-2026-x-moss.devpost.com/",
+   "deadline": "2026-09-20T23:59:00+08:00",
+   "start": "2026-09-06T00:00:00+08:00",
+   "end": "2026-09-20T23:59:00+08:00",
+   "mode": "offline",
+   "city": null,
+   "prize": "₹ 50,000",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Machine Learning/AI"
+   ],
+   "answer": "YC Fall 2026 x Moss: The Zero Latency Builder Sprint，奖金 ₹ 50,000，截止 2026-09-20，地点：Bengaluru, India，98 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-070",
+   "name": "MunichTech EXPO",
+   "organizer": "MunichTecg EXPO",
+   "url": "https://munichtech-expo.devpost.com/",
+   "deadline": "2026-09-20T23:59:00+08:00",
+   "start": "2026-09-01T00:00:00+08:00",
+   "end": "2026-09-20T23:59:00+08:00",
+   "mode": "offline",
+   "city": null,
+   "prize": "€0",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Low/No Code",
+    "Machine Learning/AI",
+    "Productivity"
+   ],
+   "answer": "MunichTech EXPO，奖金 €0，截止 2026-09-20，地点：Munich, Germany，94 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-134",
+   "name": "第二届「新致杯」AI+无限万象 人工智能创新大赛",
+   "organizer": "上海新致软件（协办：上海大学/上海财经大学/华为/百度）",
+   "url": "https://mp.weixin.qq.com/s/bUPdJTige9udWGtTRmfkWg",
+   "deadline": "2026-09-20T23:59:00+08:00",
+   "start": "2026-09-01T00:00:00+08:00",
+   "end": "2026-11-28T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": null,
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "AI Coding 开放命题（金融/汽车/法律/医疗/教育等不限）"
+   ],
+   "answer": "新致杯AI创新大赛，不限命题用AI Coding从0到1做产品，9月20日截止报名，一等奖5万元，11月28日决赛",
+   "tags": [
+    "AI Coding",
+    "高校",
+    "上海"
+   ]
+  },
+  {
+   "id": "hk-20260910-151",
+   "name": "TLN Hackathon 2026",
+   "organizer": "Tech Literacy Network",
+   "url": "https://tln-cybersecurity-challenge.devpost.com/",
+   "deadline": "2026-09-20T23:59:00+08:00",
+   "start": "2026-09-19T00:00:00+08:00",
+   "end": "2026-09-20T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "$126929",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Beginner Friendly",
+    "Cybersecurity",
+    "Machine Learning/AI"
+   ],
+   "answer": "TLN Hackathon 2026，奖金 $126,929，截止 2026-09-20，线上可参加，150 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-203",
+   "name": "HopHacks Fall 2026",
+   "organizer": "Johns Hopkins",
+   "url": "https://hophacks-fall-2026.devpost.com/",
+   "deadline": "2026-09-20T23:59:00+08:00",
+   "start": "2026-09-18T00:00:00+08:00",
+   "end": "2026-09-20T23:59:00+08:00",
+   "mode": "offline",
+   "city": null,
+   "prize": "$0",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Social Good",
+    "Gaming",
+    "Machine Learning/AI"
+   ],
+   "answer": "HopHacks Fall 2026，奖金 $0，截止 2026-09-20，地点：Johns Hopkins University，14 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-211",
+   "name": "SteelHacks XIII",
+   "organizer": "PittCSC",
+   "url": "https://steelhacksxiii.devpost.com/",
+   "deadline": "2026-09-20T23:59:00+08:00",
+   "start": "2026-09-19T00:00:00+08:00",
+   "end": "2026-09-20T23:59:00+08:00",
+   "mode": "offline",
+   "city": null,
+   "prize": "$0",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Open Ended",
+    "Beginner Friendly"
+   ],
+   "answer": "SteelHacks XIII，奖金 $0，截止 2026-09-20，地点：University of Pittsburgh - Posvar Hall ，11 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-257",
+   "name": "CuseHacks 2026",
+   "organizer": "Innovate Orange",
+   "url": "https://cusehacks-2026.devpost.com/",
+   "deadline": "2026-09-20T23:59:00+08:00",
+   "start": "2026-09-19T00:00:00+08:00",
+   "end": "2026-09-20T23:59:00+08:00",
+   "mode": "offline",
+   "city": null,
+   "prize": "$0",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Beginner Friendly",
+    "Low/No Code",
+    "Open Ended"
+   ],
+   "answer": "CuseHacks 2026，奖金 $0，截止 2026-09-20，地点：Life Sciences Atrium，3 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-258",
+   "name": "COMMA_HACK 7",
+   "organizer": "comma.ai",
+   "url": "https://comma-hack-7.devpost.com/",
+   "deadline": "2026-09-20T23:59:00+08:00",
+   "start": "2026-09-18T00:00:00+08:00",
+   "end": "2026-09-20T23:59:00+08:00",
+   "mode": "offline",
+   "city": null,
+   "prize": "$4750",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "IoT",
+    "Machine Learning/AI",
+    "Open Ended"
+   ],
+   "answer": "COMMA_HACK 7，奖金 $4,750，截止 2026-09-20，地点：comma HQ，3 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-277",
+   "name": "VTHacks 14",
+   "organizer": "TechHackers at VT",
+   "url": "https://vthacks-14.devpost.com/",
+   "deadline": "2026-09-20T23:59:00+08:00",
+   "start": "2026-09-18T00:00:00+08:00",
+   "end": "2026-09-20T23:59:00+08:00",
+   "mode": "offline",
+   "city": null,
+   "prize": "$0",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Beginner Friendly",
+    "Open Ended",
+    "Social Good"
+   ],
+   "answer": "VTHacks 14，奖金 $0，截止 2026-09-20，地点：Blacksburg, VA，1 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-091",
+   "name": "Agentic AI Hackathon",
+   "organizer": "Unstop",
+   "url": "https://unstop.com/hackathons/agentic-ai-hackathon-product-space-1751529",
+   "deadline": "2026-09-21T02:29:00.000+08:00",
+   "start": "2026-09-21T02:29:00.000+08:00",
+   "end": "2026-09-21T02:29:00.000+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "₹80,000",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Agentic AI Hackathon，奖金 ₹80,000，截止 2026-09-21，线上可参加",
+   "tags": [
+    "海外",
+    "Unstop"
+   ]
+  },
+  {
+   "id": "hk-20260910-105",
+   "name": "Binary Hacks 4.0",
+   "organizer": "Devfolio",
+   "url": "https://binary-hacks-4.devfolio.co/",
+   "deadline": "2026-09-22T20:30:00.000+08:00",
+   "start": "2026-09-21T12:30:00.000+08:00",
+   "end": "2026-09-22T20:30:00.000+08:00",
+   "mode": "offline",
+   "city": "Ghaziabad",
+   "prize": null,
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Binary Hacks 4.0，截止 2026-09-22，地点：Ghaziabad",
+   "tags": [
+    "海外",
+    "Devfolio"
+   ]
+  },
+  {
+   "id": "hk-20260910-058",
+   "name": "BunnieX Hackathon",
+   "organizer": "TechieBunnies team",
+   "url": "https://buuniex-hackathon.devpost.com/",
+   "deadline": "2026-09-22T23:59:00+08:00",
+   "start": "2026-06-22T00:00:00+08:00",
+   "end": "2026-09-22T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "$0",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Machine Learning/AI",
+    "Open Ended",
+    "Productivity"
+   ],
+   "answer": "BunnieX Hackathon，奖金 $0，截止 2026-09-22，线上可参加，261 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-094",
+   "name": "MST Blockchain x Newrro 24-Hour Buildathon",
+   "organizer": "Unstop",
+   "url": "https://unstop.com/hackathons/mst-blockchain-newrro-bmsc-24-hour-buildathon-bms-college-of-engineering-1750981",
+   "deadline": "2026-09-23T02:30:00.000+08:00",
+   "start": "2026-09-23T02:30:00.000+08:00",
+   "end": "2026-09-23T02:30:00.000+08:00",
+   "mode": "offline",
+   "city": "offline",
+   "prize": "₹2,50,000",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "MST Blockchain x Newrro 24-Hour Buildathon，奖金 ₹2,50,000，截止 2026-09-23，地点：offline",
+   "tags": [
+    "海外",
+    "Unstop"
+   ]
+  },
+  {
+   "id": "hk-20260910-216",
+   "name": "Hyperbloom September - Beginer Freindly",
+   "organizer": "hyperbloom hacks",
+   "url": "https://hyperbloom-september2.devpost.com/",
+   "deadline": "2026-09-23T23:59:00+08:00",
+   "start": "2026-09-14T00:00:00+08:00",
+   "end": "2026-09-23T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "$0",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Beginner Friendly",
+    "Education",
+    "Low/No Code"
+   ],
+   "answer": "Hyperbloom September - Beginer Freindly，奖金 $0，截止 2026-09-23，线上可参加，10 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  }
+ ]
+}
