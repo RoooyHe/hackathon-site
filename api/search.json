@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-09-11T20:00:13+08:00",
- "total": 863,
+ "updated_at": "2026-09-11T20:01:55+08:00",
+ "total": 893,
  "source": "https://atomgit.com/MIZONGClass/hackathon-com",
  "results": [
   {
@@ -20420,6 +20420,664 @@
     "AI/大模型",
     "教育/学生"
    ]
+  },
+  {
+   "id": "hk-20260911-878",
+   "name": "Bufficorn Ventures' Buffitank Pitchfest",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/bv-pitchfest",
+   "deadline": null,
+   "start": null,
+   "end": "2024-03-04T14:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "10000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# BV Buffitank Pitchfest\n\nBufficorn Ventures&#x2019; **Buffitank Pitchfest** returns for its second year; this time, we&",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-879",
+   "name": "ETH Bucharest Hackathon 2024",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/ethbucharest",
+   "deadline": null,
+   "start": null,
+   "end": "2024-03-30T16:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "55000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# **Schedule**\n\n*Wednesday 27th*\n\n1pm Hacker Registration Starts (open throughout Wednesday/Thursday)\n2pm Hackathon Intr",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-880",
+   "name": "HubaThon StartUp Competition",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/hubathon",
+   "deadline": null,
+   "start": null,
+   "end": "2024-03-31T19:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "1000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Welcome to HubaThon!\nLadies and gentlemen, crypto visionaries and blockchain pioneers, welcome to the first edition of",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "企业/商业"
+   ]
+  },
+  {
+   "id": "hk-20260911-881",
+   "name": "DeSoc Hackathon S1",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/desoc-hackathon-s1",
+   "deadline": null,
+   "start": null,
+   "end": "2024-02-18T13:34:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "27000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Event Details \n\nRegistration link: https://build.bewater.xyz/en/campaigns/HK6L-DeSoc-Hackathon-S1 \n\n# Telegram\n\nhttps:",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-882",
+   "name": "Filecoin | InterPlanetary Consensus (IPC): Data Economy Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/filecoin-data-economy",
+   "deadline": null,
+   "start": null,
+   "end": "2024-04-08T13:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "540000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Introduction\n\nWelcome to the **Data Economy Hackathon**! This hackathon is all about bringing together the brightest m",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-883",
+   "name": "BNBChain Hackathon: Building Smart and Fully-On-Chain Applications",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/bnbchain-hackathon",
+   "deadline": null,
+   "start": null,
+   "end": "2024-03-06T08:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "490000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Introduction\nWelcome to the BNB Chain Hackathon 2024: a hub of innovation where blockchain technology meets fresh crea",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3"
+   ]
+  },
+  {
+   "id": "hk-20260911-884",
+   "name": "HackVitalia",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/vitalia",
+   "deadline": null,
+   "start": null,
+   "end": "2024-02-26T02:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "100000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Want to build the future where 200 years old is the new normal?\n\nJoin the Vitalia Hackathon - the flagship hacking event",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-885",
+   "name": "Artela Aspect Use Cases Buildathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/artela-usecase",
+   "deadline": null,
+   "start": null,
+   "end": "2024-01-31T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "20000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# &#x1f4ab; About Artela\n\nArtela is a blockchain network allowing developers to utilize WasmVM to build native extension",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3"
+   ]
+  },
+  {
+   "id": "hk-20260911-886",
+   "name": "XION ABSTRACTATHON",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/abstractathon",
+   "deadline": null,
+   "start": null,
+   "end": "2024-02-15T13:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "20000 USDC",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Overview\n\n[XION](https://xion.burnt.com), one of the fastest growing L1&apos;s, is launching its first DoraHacks onlin",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-887",
+   "name": "NIP Proposer Season 1",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/mint-nip-proposer",
+   "deadline": null,
+   "start": null,
+   "end": "2024-01-31T20:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "5000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Theme\nNIP stands for NFT Improvement Proposals.\n\nNIP lays the foundation for driving innovation of Mint blockchain. Al",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3"
+   ]
+  },
+  {
+   "id": "hk-20260911-888",
+   "name": "Hack Secret 2024",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/hacksecret2024",
+   "deadline": null,
+   "start": null,
+   "end": "2024-03-12T01:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "15000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# **Overview**\n\n**HackSecret** is the premiere EVM and Cosmos web3 privacy hackathon, focused on dApps that use Secret N",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3",
+    "安全"
+   ]
+  },
+  {
+   "id": "hk-20260911-889",
+   "name": "Avalanche Frontier: Decentralized Consumer Application Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/avalanche-frontier",
+   "deadline": null,
+   "start": null,
+   "end": "2024-02-20T15:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "100000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Introduction\n \nWe&apos;re thrilled to introduce the **Avalanche Frontier: Decentralized Consumer Application Hackathon",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-890",
+   "name": "LNMHacks 6.0",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/lnmhacks",
+   "deadline": null,
+   "start": null,
+   "end": "2024-01-21T17:30:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "5000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Introduction \nEmbark on a coding adventure with LNM Hacks 6.0! Join this 48-hour innovation marathon on January 19-21,",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型"
+   ]
+  },
+  {
+   "id": "hk-20260911-891",
+   "name": "Official Application for ICC Camp S1",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/icccamp",
+   "deadline": null,
+   "start": null,
+   "end": "2024-02-29T22:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "3000000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "**ICC Camp** is an intensive program designed to propel Web3 Gaming initiatives forward. Through strategic collaboration",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "游戏",
+    "区块链/Web3"
+   ]
+  },
+  {
+   "id": "hk-20260911-892",
+   "name": "Unhosted | Account Abstraction Modules",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/unhhosted",
+   "deadline": null,
+   "start": null,
+   "end": "2024-01-31T22:43:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "7000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Build and Innovate with Account Abstraction Modules\n\nWe are inviting talented individuals and teams to participate in ",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-893",
+   "name": "Nolus Beyond Ideathon X DoraHacks - Open for trust-minimized cross-chain solution BUIDLers",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/nolus",
+   "deadline": null,
+   "start": null,
+   "end": "2025-01-01T15:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "10000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Introduction\n\nFrom 25.06.2024 to 31.12.2024 the Nolus Beyond ideathon is open for global application with &#x24;10,000",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-894",
+   "name": "OpenBuild Starknet Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/openbuild-starknet-hackathon",
+   "deadline": null,
+   "start": null,
+   "end": "2024-01-21T00:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "15000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Introduction\nWelcome developers from all over the world who are interested in Starknet Ecosystem or ZK technology to p",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-895",
+   "name": "MACI Use Case Hackathon | Use Dora Vota to Quickly Implement MACI, Powered by Dora Factory",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/maciusecase",
+   "deadline": null,
+   "start": null,
+   "end": "2024-03-16T07:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "50000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# &#x1f680; Join the MACI Use Case &amp; Practice Hackathon! &#x1f680;\n\n*Unleash the power of Minimal Anti-Collusion Inf",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-896",
+   "name": "Open Source Christmas Coding Challenge",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/christmaschallenge",
+   "deadline": null,
+   "start": null,
+   "end": "2023-12-25T03:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "5000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Event Description\nA coding challenge where participants can contribute to open source projects of their own choosing a",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-897",
+   "name": "Orb3 BlockChain Innovation Challenge",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/orb3-innovation-challenge",
+   "deadline": null,
+   "start": null,
+   "end": "2024-02-02T15:05:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "8000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "**What&apos;s the Orb3 Blockchain Innovation Challenge About?**\nUnleash your creativity in the [Orb3](https://orb3.tech)",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3"
+   ]
+  },
+  {
+   "id": "hk-20260911-898",
+   "name": "FonSmartChain Innovation and Vulnerability Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/fschackathon",
+   "deadline": null,
+   "start": null,
+   "end": "2024-01-01T06:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "10000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# OVERVIEW\nWelcome to the FonsmartChain Innovation and Vulnerability Test Hackathon &#x2013; a thrilling convergence of ",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-899",
+   "name": "WebNOVA - Launch Your Code In Space!",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/webnova",
+   "deadline": null,
+   "start": null,
+   "end": "2023-12-04T06:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "500 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Hackathon Introduction\n\nThe new age of discovery is upon us. We are watching unprecedented growth in the number of spa",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-900",
+   "name": "“BNB Eco-Brain” Open Creathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/reiki-bnb-ecobrain-open-creathon",
+   "deadline": null,
+   "start": null,
+   "end": "2023-12-12T14:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "2000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "### About\n\nReiki by Web3Go is thrilled to invite you to our upcoming &quot;BNB Eco-Brain&quot; Open Creathon, an AI Chat",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型"
+   ]
+  },
+  {
+   "id": "hk-20260911-901",
+   "name": "Code AREA",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/code-area",
+   "deadline": null,
+   "start": null,
+   "end": "2024-02-02T23:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "500000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Introduction\n\nWelcome to Code AREA!\n\nIt is a hybrid (virtual &amp; offline) hackathon, introducing Areon Network to We",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-902",
+   "name": "Proof of Security Hackathon by SolidityScan",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/proofofsecurity",
+   "deadline": null,
+   "start": null,
+   "end": "2023-12-04T02:12:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "10000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# \n\nThe Proof of Security Conference aims to bring together leading experts, developers, researchers, and enthusiasts  i",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "安全"
+   ]
+  },
+  {
+   "id": "hk-20260911-903",
+   "name": "ZK BuidlArk Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/buidlark-taipei",
+   "deadline": null,
+   "start": null,
+   "end": "2023-12-24T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "5000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# \n\nAlongside 8th Taiwan Blockchain Summit, Taiwan Association for Blockchain Ecosystem Innovation (TABEI) will hold the",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3"
+   ]
+  },
+  {
+   "id": "hk-20260911-904",
+   "name": "BNB Chain Istanbul Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/bnbistanbul",
+   "deadline": null,
+   "start": null,
+   "end": "2023-11-13T03:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "100000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# **Must Read: Submission Requirements**\n\nPlease read the required items carefully before submitting your product. \n\nWhe",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-905",
+   "name": "HackZuzalu Istanbul",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/hackzuzaluist",
+   "deadline": null,
+   "start": null,
+   "end": "2023-11-11T13:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "24000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# \n\nWe hope HackZuzalu cultivates talent from all around the world to collectively tackle frontier challenges. We welcom",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-906",
+   "name": "Liquidation Bot Hackathon & Hack-TON-berfest | Evaa, Stonfi, DeDust, Orbs, Tonkeeper, Tonstarter, Redoubt",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/evaa",
+   "deadline": null,
+   "start": null,
+   "end": "2024-02-01T08:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "9200 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# \n\nLiquidation Bots play a pivotal role in reinforcing the stability of the Evaa Protocol, especially during turbulent ",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-907",
+   "name": "2023 Winter Polkadot Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/polkadot-hackathon-2023-winter",
+   "deadline": null,
+   "start": null,
+   "end": "2023-12-22T12:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "300000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Registration\n\n- **[Submit the form and sign up now ](https://forms.gle/DX359M661hg17tPN9)**\n- **Schedule**\n\n![en.jpeg]",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
   }
  ]
 }
