@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-09-10T21:21:41+08:00",
- "total": 296,
+ "updated_at": "2026-09-11T12:30:21+08:00",
+ "total": 297,
  "source": "https://atomgit.com/MIZONGClass/hackathon-com",
  "results": [
   {
@@ -6844,6 +6844,31 @@
     "漫剧",
     "乡村振兴",
     "青年"
+   ]
+  },
+  {
+   "id": "hk-20260910-311",
+   "name": "「与 AI 共生」2026 微信小程序开发大赛",
+   "organizer": "微信团队（公众号：来微信做个小程序）",
+   "url": "https://mp.weixin.qq.com/s/3XPg73tlzqy6j-znvf3oDQ",
+   "deadline": "2026-10-17T23:59:00+08:00",
+   "start": "2026-07-17T00:00:00+08:00",
+   "end": null,
+   "mode": null,
+   "city": null,
+   "prize": null,
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "AI + 小程序（与 AI 共生主题）"
+   ],
+   "answer": "微信小程序开发大赛，10 月 17 日报名截止，AI+小程序主题，入围总决赛直通腾讯 WXG 面试复试（免筛免初试）",
+   "tags": [
+    "微信",
+    "小程序",
+    "AI",
+    "高校",
+    "就业"
    ]
   }
  ]

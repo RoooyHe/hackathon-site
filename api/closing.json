@@ -1,132 +1,9 @@
 {
- "updated_at": "2026-09-10T21:21:41+08:00",
- "total": 296,
+ "updated_at": "2026-09-11T12:30:21+08:00",
+ "total": 297,
  "source": "https://atomgit.com/MIZONGClass/hackathon-com",
  "window_days": 14,
  "results": [
-  {
-   "id": "hk-20260910-015",
-   "name": "WaytoAGI「爆款开场计划」AI 短片大赛",
-   "organizer": "WaytoAGI（AniShort/灵蟹创作支持）",
-   "url": "https://ai-drama.waytoagi.com/contest",
-   "deadline": "2026-09-10T23:59:00+08:00",
-   "start": "2026-08-27T00:00:00+08:00",
-   "end": "2026-10-10T23:59:00+08:00",
-   "mode": "hybrid",
-   "city": "北京/成都",
-   "prize": "¥200,000",
-   "lifecycle": "recruiting",
-   "confidence": "medium",
-   "tracks": [
-    "AI 短片"
-   ],
-   "answer": "WaytoAGI AI短片大赛，主赛奖池20万，北京站报名9/10截止，线上投稿至10月10日，零基础可参加",
-   "tags": [
-    "AI",
-    "AIGC",
-    "短片",
-    "全国"
-   ]
-  },
-  {
-   "id": "hk-20260910-022",
-   "name": "Agentic Cinema（Google Cloud）",
-   "organizer": "Google Cloud（Devpost 平台）",
-   "url": "https://agentic-cinema.devpost.com",
-   "deadline": "2026-09-10T23:59:00+08:00",
-   "start": null,
-   "end": null,
-   "mode": "online",
-   "city": null,
-   "prize": "$75,000",
-   "lifecycle": "recruiting",
-   "confidence": "medium",
-   "tracks": [
-    "Agentic AI",
-    "Gemini"
-   ],
-   "answer": "Agentic Cinema（Google Cloud），奖金$75000，报名2026-09-10当天截止，线上Devpost参赛",
-   "tags": [
-    "AI",
-    "Agent",
-    "海外",
-    "线上",
-    "Google"
-   ]
-  },
-  {
-   "id": "hk-20260910-076",
-   "name": "UPAI-Hackdays",
-   "organizer": "MLH",
-   "url": "https://upai-hackdays.devpost.com/",
-   "deadline": "2026-09-10T23:59:00+08:00",
-   "start": "2026-09-07T00:00:00+08:00",
-   "end": "2026-09-10T23:59:00+08:00",
-   "mode": "online",
-   "city": null,
-   "prize": "$0",
-   "lifecycle": "recruiting",
-   "confidence": "high",
-   "tracks": [
-    "Beginner Friendly",
-    "Blockchain",
-    "Open Ended"
-   ],
-   "answer": "UPAI-Hackdays，奖金 $0，截止 2026-09-10，线上可参加，43 人已报名",
-   "tags": [
-    "海外",
-    "Devpost"
-   ]
-  },
-  {
-   "id": "hk-20260910-298",
-   "name": "AI Content Engine Hackathon",
-   "organizer": "NA",
-   "url": "https://ai-content-engine-hacks.devpost.com/",
-   "deadline": "2026-09-10T23:59:00+08:00",
-   "start": "2026-09-01T00:00:00+08:00",
-   "end": "2026-09-10T23:59:00+08:00",
-   "mode": "online",
-   "city": null,
-   "prize": "$2000",
-   "lifecycle": "recruiting",
-   "confidence": "high",
-   "tracks": [
-    "Beginner Friendly",
-    "Machine Learning/AI",
-    "Open Ended"
-   ],
-   "answer": "AI Content Engine Hackathon，奖金 $2,000，截止 2026-09-10，线上可参加，258 人已报名",
-   "tags": [
-    "海外",
-    "Devpost"
-   ]
-  },
-  {
-   "id": "hk-20260910-003",
-   "name": "2026 MyLevis 跨境电商 AI 智能体黑客松创新大赛",
-   "organizer": "MyLevis",
-   "url": "https://mylevis.com/contest/",
-   "deadline": "2026-09-10T24:00:00+08:00",
-   "start": "2026-08-10T00:00:00+08:00",
-   "end": "2026-10-10T23:59:00+08:00",
-   "mode": "hybrid",
-   "city": "深圳",
-   "prize": null,
-   "lifecycle": "recruiting",
-   "confidence": "high",
-   "tracks": [
-    "跨境电商",
-    "AI 智能体"
-   ],
-   "answer": "MyLevis 跨境电商 AI 智能体黑客松，初赛作品提交2026-09-10今晚截止，决赛10月10日深圳线下路演",
-   "tags": [
-    "AI",
-    "Agent",
-    "跨境电商",
-    "独立开发者"
-   ]
-  },
   {
    "id": "hk-20260910-008",
    "name": "NAPAI Agentic AI 校园落地创新应用竞赛 × TAAI 2026",
@@ -1582,6 +1459,30 @@
     "Low/No Code"
    ],
    "answer": "Hyperbloom September - Beginer Freindly，奖金 $0，截止 2026-09-23，线上可参加，10 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260910-181",
+   "name": "NeuroHack - 1.0",
+   "organizer": "Axonic",
+   "url": "https://neurohack-1-0-by-axonic.devpost.com/",
+   "deadline": "2026-09-24T23:59:00+08:00",
+   "start": "2026-09-16T00:00:00+08:00",
+   "end": "2026-09-24T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "$1260",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Beginner Friendly",
+    "Health",
+    "IoT"
+   ],
+   "answer": "NeuroHack - 1.0，奖金 $1,260，截止 2026-09-24，线上可参加，29 人已报名",
    "tags": [
     "海外",
     "Devpost"
