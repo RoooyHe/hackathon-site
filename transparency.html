@@ -6,30 +6,37 @@
 <title>运营公示 · 黑客松.com</title>
 <meta name="description" content="黑客松.com 运营公示：投入台账、人员结构、数据来源与置信度标准。与AI共生，公开透明。">
 <style>
-  :root { --bg:#0b0e14; --card:#141926; --line:#232b3d; --tx:#e6e9f2; --dim:#8b93a7; --acc:#5b8cff; --ok:#3fbf7f; --warn:#e0a24a; }
+  :root { --bg:#070a10; --bg2:#0d1220; --card:#111827; --line:#1f2937; --line2:#2d3a52;
+    --tx:#eef2fa; --dim:#94a0b8; --faint:#5b6579; --acc:#6d9fff; --acc2:#3b6fe0; --ok:#34d399; --warn:#fbbf24;
+    --r-s:8px; --r-m:14px; --sp-2:8px; --sp-3:12px; --sp-4:16px; --sp-5:24px; --sp-6:36px; --sp-7:56px;
+    --shadow:0 8px 28px rgba(0,0,0,.42); --mono:"Cascadia Code","SF Mono",Consolas,monospace; }
   * { box-sizing:border-box; margin:0; padding:0; }
-  body { background:var(--bg); color:var(--tx); font-family:"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; line-height:1.6; }
-  .wrap { max-width:1080px; margin:0 auto; padding:24px 16px 80px; }
-  header h1 { font-size:1.9rem; letter-spacing:.5px; }
+  body { background:var(--bg); color:var(--tx); font-family:"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; line-height:1.65;
+    background-image:radial-gradient(900px 420px at 18% -8%, rgba(109,159,255,.13), transparent 60%); }
+  .wrap { max-width:960px; margin:0 auto; padding:var(--sp-5) var(--sp-4) var(--sp-7); }
+  header h1 { font-size:2.1rem; letter-spacing:.5px; }
   header h1 .dot { color:var(--acc); }
-  header p.sub { color:var(--dim); margin:6px 0 18px; }
+  header p.sub { color:var(--dim); margin:var(--sp-2) 0 var(--sp-3); }
   nav a { color:var(--acc); text-decoration:none; font-size:.9rem; }
-  h2 { font-size:1.25rem; margin:36px 0 12px; }
-  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 18px; margin-bottom:12px; }
+  nav a:hover { text-decoration:underline; }
+  h2 { font-size:1.3rem; margin:var(--sp-6) 0 var(--sp-3); }
+  .card { background:linear-gradient(180deg,var(--card),var(--bg2)); border:1px solid var(--line); border-radius:var(--r-m);
+    padding:var(--sp-4) var(--sp-5); margin-bottom:var(--sp-3); transition:border-color .18s; }
+  .card:hover { border-color:var(--line2); }
   table { width:100%; border-collapse:collapse; font-size:.92rem; }
-  th, td { text-align:left; padding:9px 10px; border-bottom:1px solid var(--line); }
+  th, td { text-align:left; padding:10px 10px; border-bottom:1px solid var(--line); }
   th { color:var(--dim); font-weight:500; font-size:.85rem; }
   td.num, th.num { text-align:right; font-variant-numeric:tabular-nums; }
   tr.total td { color:var(--acc); font-weight:600; border-bottom:none; }
-  .badge { font-size:.72rem; padding:2px 8px; border-radius:10px; border:1px solid var(--line); color:var(--dim); }
-  .badge.paid { color:var(--ok); border-color:var(--ok); }
-  .badge.warn { color:var(--warn); border-color:var(--warn); }
-  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:12px; }
+  .badge { font-size:.73rem; padding:2px 9px; border-radius:999px; border:1px solid var(--line); color:var(--dim); }
+  .badge.paid { color:var(--ok); border-color:rgba(52,211,153,.5); background:rgba(52,211,153,.07); }
+  .badge.warn { color:var(--warn); border-color:rgba(251,191,36,.5); background:rgba(251,191,36,.07); }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:var(--sp-3); }
   .kv { color:var(--dim); font-size:.9rem; }
-  .kv b { color:var(--tx); display:block; font-size:1.05rem; }
-  footer { margin-top:40px; color:var(--dim); font-size:.85rem; border-top:1px solid var(--line); padding-top:18px; }
+  .kv b { color:var(--tx); display:block; font-size:1.05rem; margin-bottom:2px; }
+  footer { margin-top:var(--sp-7); color:var(--dim); font-size:.85rem; border-top:1px solid var(--line); padding-top:var(--sp-4); }
   footer a { color:var(--acc); }
-  .updated { color:var(--dim); font-size:.85rem; }
+  .updated { color:var(--dim); font-size:.85rem; margin-bottom:var(--sp-2); }
 </style>
 </head>
 <body>
