@@ -8,69 +8,72 @@
 <script type="application/ld+json" id="event-jsonld"></script>
 <script src="api/data.js"></script>
 <style>
-  /* ---- design tokens：改这里即可全局换肤 ---- */
+  /* ---- design tokens（Ploy 式浅色）：改这里即可全局换肤 ---- */
   :root {
-    --bg:#070a10; --bg2:#0d1220; --card:#111827; --card2:#161f33; --line:#1f2937; --line2:#2d3a52;
-    --tx:#eef2fa; --dim:#94a0b8; --faint:#5b6579;
-    --acc:#6d9fff; --acc2:#3b6fe0; --ok:#34d399; --warn:#fbbf24; --hot:#fb7185;
-    --r-s:8px; --r-m:14px; --r-l:20px;
+    --bg:#f4f3ee; --card:#ffffff; --card2:#faf9f5; --line:#e7e5dc; --line2:#d8d5c9;
+    --tx:#141414; --dim:#6d6c66; --faint:#a8a69d;
+    --acc:#d6248e; --acc2:#141414; --ok:#12945c; --warn:#b98900; --hot:#d6248e;
+    --lime:#c8f75c; --yellow:#f9f23e; --blue:#b9c8ff;
+    --r-s:10px; --r-m:16px; --r-l:24px;
     --sp-1:4px; --sp-2:8px; --sp-3:12px; --sp-4:16px; --sp-5:24px; --sp-6:36px; --sp-7:56px;
-    --shadow:0 8px 28px rgba(0,0,0,.42);
+    --shadow:0 12px 32px rgba(20,20,20,.10);
     --mono:"Cascadia Code","SF Mono",Consolas,monospace;
   }
   * { box-sizing:border-box; margin:0; padding:0; }
   html { scroll-behavior:smooth; }
   body { background:var(--bg); color:var(--tx); font-family:"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; line-height:1.65;
-    background-image:radial-gradient(900px 420px at 18% -8%, rgba(109,159,255,.13), transparent 60%),
-                     radial-gradient(700px 360px at 88% -4%, rgba(52,211,153,.07), transparent 60%); }
+    background-image:radial-gradient(720px 380px at 85% -6%, rgba(214,36,142,.10), transparent 60%),
+                     radial-gradient(640px 340px at 6% -4%, rgba(185,200,255,.35), transparent 60%); }
   .wrap { max-width:1140px; margin:0 auto; padding:var(--sp-5) var(--sp-4) var(--sp-7); }
 
-  /* ---- hero：黄金屏 ---- */
+  /* ---- hero：Ploy 式巨字宣言 ---- */
   .hero { padding:var(--sp-6) 0 var(--sp-5); }
-  .hero h1 { font-size:clamp(2rem,4.5vw,2.9rem); letter-spacing:.5px; line-height:1.25; }
+  .hero h1 { font-size:1.05rem; font-weight:700; letter-spacing:.5px; color:var(--dim); }
   .hero h1 .dot { color:var(--acc); }
-  .hero p.lead { font-size:1.06rem; color:var(--dim); margin:var(--sp-3) 0 var(--sp-5); max-width:620px; }
+  .hero .giant { font-size:clamp(2.1rem,5.6vw,3.7rem); font-weight:900; line-height:1.18; letter-spacing:-.5px; margin:var(--sp-2) 0 var(--sp-3); }
+  .hero .giant em { font-style:normal; background:linear-gradient(transparent 58%, var(--yellow) 58%); padding:0 4px; }
+  .hero p.lead { font-size:1.02rem; color:var(--dim); margin:0 0 var(--sp-5); max-width:640px; }
   .hero p.lead b { color:var(--tx); font-weight:600; }
   .stats { display:flex; gap:var(--sp-3); flex-wrap:wrap; }
-  .stat { background:linear-gradient(180deg,var(--card),var(--bg2)); border:1px solid var(--line); border-radius:var(--r-m);
-    padding:var(--sp-3) var(--sp-4); min-width:150px; transition:border-color .18s, transform .18s; }
-  .stat:hover { border-color:var(--line2); transform:translateY(-2px); }
-  .stat b { display:block; font-size:1.5rem; font-weight:700; font-variant-numeric:tabular-nums; }
+  .stat { background:var(--card); border:1px solid var(--line); border-radius:var(--r-m);
+    padding:var(--sp-3) var(--sp-4); min-width:150px; transition:border-color .18s, transform .18s, box-shadow .18s; }
+  .stat:hover { border-color:var(--line2); transform:translateY(-2px); box-shadow:var(--shadow); }
+  .stat b { display:block; font-size:1.7rem; font-weight:900; font-variant-numeric:tabular-nums; letter-spacing:-.5px; }
   .stat b.hot { color:var(--hot); }
   .stat b.ok { color:var(--ok); }
   .stat span { color:var(--dim); font-size:.82rem; }
 
-  /* ---- 控件 ---- */
+  /* ---- 控件：黑胶囊 ---- */
   .tabs { display:flex; gap:var(--sp-2); margin:var(--sp-5) 0 var(--sp-3); flex-wrap:wrap; }
-  .tab { padding:var(--sp-2) var(--sp-4); border-radius:999px; border:1px solid var(--line); background:transparent; color:var(--dim); cursor:pointer; font-size:.92rem; transition:all .15s; }
-  .tab:hover { color:var(--tx); border-color:var(--line2); }
-  .tab.active { background:var(--acc2); border-color:var(--acc2); color:#fff; box-shadow:0 4px 14px rgba(59,111,224,.35); }
+  .tab { padding:var(--sp-2) var(--sp-4); border-radius:999px; border:1px solid var(--line2); background:var(--card); color:var(--tx); cursor:pointer; font-size:.92rem; transition:all .15s; }
+  .tab:hover { border-color:var(--tx); }
+  .tab.active { background:var(--acc2); border-color:var(--acc2); color:#fff; }
   .filters { display:flex; gap:var(--sp-2); flex-wrap:wrap; margin-bottom:var(--sp-3); }
-  .filters input, .filters select { background:var(--card); border:1px solid var(--line); color:var(--tx); border-radius:var(--r-s); padding:10px 14px; font-size:.93rem; transition:border-color .15s, box-shadow .15s; }
-  .filters input:focus, .filters select:focus { outline:none; border-color:var(--acc); box-shadow:0 0 0 3px rgba(109,159,255,.18); }
+  .filters input, .filters select { background:var(--card); border:1px solid var(--line2); color:var(--tx); border-radius:999px; padding:10px 16px; font-size:.93rem; transition:border-color .15s, box-shadow .15s; }
+  .filters input:focus, .filters select:focus { outline:none; border-color:var(--tx); box-shadow:0 0 0 3px rgba(20,20,20,.08); }
   .filters input { flex:1; min-width:230px; }
   .chips { display:flex; gap:var(--sp-2); flex-wrap:wrap; margin:0 0 var(--sp-4); }
-  .chip { padding:5px 13px; border-radius:999px; border:1px solid var(--line); background:transparent; color:var(--dim); cursor:pointer; font-size:.82rem; transition:all .15s; }
-  .chip:hover { color:var(--tx); border-color:var(--line2); }
-  .chip.active { background:rgba(109,159,255,.16); border-color:var(--acc); color:var(--acc); }
+  .chip { padding:5px 13px; border-radius:999px; border:1px solid var(--line2); background:transparent; color:var(--dim); cursor:pointer; font-size:.82rem; transition:all .15s; }
+  .chip:hover { color:var(--tx); border-color:var(--tx); }
+  .chip.active { background:var(--acc2); border-color:var(--acc2); color:#fff; }
 
-  /* ---- 卡片：呼吸感 + 悬停生命感 ---- */
-  .card { position:relative; background:linear-gradient(180deg,var(--card),var(--bg2)); border:1px solid var(--line); border-radius:var(--r-m);
+  /* ---- 卡片：白卡 + 柔影 ---- */
+  .card { position:relative; background:var(--card); border:1px solid var(--line); border-radius:var(--r-m);
     padding:var(--sp-4) var(--sp-5); margin-bottom:var(--sp-3); transition:border-color .18s, transform .18s, box-shadow .18s; }
   .card:hover { border-color:var(--line2); transform:translateY(-3px); box-shadow:var(--shadow); }
-  .card h3 { font-size:1.12rem; margin-bottom:var(--sp-2); padding-right:34px; }
+  .card h3 { font-size:1.14rem; margin-bottom:var(--sp-2); padding-right:34px; }
   .card h3 a { color:var(--tx); text-decoration:none; }
   .card h3 a:hover { color:var(--acc); }
   .meta { display:flex; gap:var(--sp-3); flex-wrap:wrap; color:var(--dim); font-size:.85rem; margin:var(--sp-1) 0 var(--sp-2); }
-  .badge { font-size:.73rem; padding:2px 9px; border-radius:999px; border:1px solid var(--line); color:var(--dim); }
-  .badge.high { color:var(--ok); border-color:rgba(52,211,153,.5); background:rgba(52,211,153,.07); }
-  .badge.medium { color:var(--warn); border-color:rgba(251,191,36,.5); background:rgba(251,191,36,.07); }
-  .badge.dl { color:var(--hot); border-color:rgba(251,113,133,.55); background:rgba(251,113,133,.08); font-weight:600; }
-  .answer { font-size:.93rem; color:#b9c2d4; border-left:3px solid var(--acc2); padding-left:var(--sp-3); margin-top:var(--sp-2); }
-  .prize { color:var(--ok); font-weight:600; }
+  .badge { font-size:.73rem; padding:2px 9px; border-radius:999px; border:1px solid var(--line2); color:var(--dim); background:var(--card2); }
+  .badge.high { color:var(--ok); border-color:rgba(18,148,92,.35); background:rgba(18,148,92,.08); }
+  .badge.medium { color:var(--warn); border-color:rgba(185,137,0,.35); background:rgba(249,242,62,.18); }
+  .badge.dl { color:var(--hot); border-color:rgba(214,36,142,.4); background:rgba(214,36,142,.08); font-weight:700; }
+  .answer { font-size:.93rem; color:#45443f; border-left:3px solid var(--tx); padding-left:var(--sp-3); margin-top:var(--sp-2); }
+  .prize { color:var(--ok); font-weight:700; }
   .bm { position:absolute; top:var(--sp-3); right:var(--sp-4); cursor:pointer; font-size:1.2rem; color:var(--faint); line-height:1; transition:color .15s, transform .15s; }
   .bm:hover { transform:scale(1.25); }
-  .bm.on { color:#f0c04a; }
+  .bm.on { color:#e8a300; }
   .empty { color:var(--dim); text-align:center; padding:var(--sp-7) 0; }
   .count-live { color:var(--dim); font-size:.85rem; }
   .count-live b { color:var(--hot); font-variant-numeric:tabular-nums; }
@@ -78,26 +81,26 @@
   /* ---- 日历 ---- */
   .cal { display:none; background:var(--card); border:1px solid var(--line); border-radius:var(--r-m); padding:var(--sp-4); margin-bottom:var(--sp-4); }
   .cal-head { display:flex; align-items:center; justify-content:space-between; margin-bottom:var(--sp-3); }
-  .cal-head button { background:transparent; border:1px solid var(--line); color:var(--tx); border-radius:var(--r-s); padding:4px 14px; cursor:pointer; font-size:.95rem; transition:border-color .15s; }
-  .cal-head button:hover { border-color:var(--acc); }
+  .cal-head button { background:var(--card); border:1px solid var(--line2); color:var(--tx); border-radius:999px; padding:4px 14px; cursor:pointer; font-size:.95rem; transition:border-color .15s; }
+  .cal-head button:hover { border-color:var(--tx); }
   .cal-grid { display:grid; grid-template-columns:repeat(7,1fr); gap:4px; }
   .cal-wd { color:var(--dim); font-size:.75rem; text-align:center; padding:var(--sp-1) 0; }
-  .cal-cell { min-height:76px; border:1px solid var(--line); border-radius:var(--r-s); padding:4px; font-size:.78rem; }
+  .cal-cell { min-height:76px; border:1px solid var(--line); border-radius:var(--r-s); padding:4px; font-size:.78rem; background:var(--card2); }
   .cal-cell.dim { opacity:.35; }
   .cal-cell .dn { color:var(--dim); }
-  .cal-cell .ev { display:block; color:var(--acc); text-decoration:none; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; margin-top:3px; border-radius:4px; padding:0 3px; }
-  .cal-cell .ev:hover { background:rgba(109,159,255,.12); }
+  .cal-cell .ev { display:block; color:#4f46e5; text-decoration:none; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; margin-top:3px; border-radius:4px; padding:0 3px; }
+  .cal-cell .ev:hover { background:rgba(79,70,229,.10); }
   .cal-cell .ev.dl { color:var(--hot); }
 
   /* ---- 管线时间轴 ---- */
   .pipe { margin-top:var(--sp-7); }
   .pipe h2, .pipe p.lead { margin-bottom:var(--sp-2); }
-  .pipe h2 { font-size:1.3rem; }
+  .pipe h2 { font-size:1.45rem; font-weight:900; letter-spacing:-.3px; }
   .pipe p.lead { color:var(--dim); font-size:.92rem; margin-bottom:var(--sp-4); }
   .timeline { position:relative; margin-left:6px; padding-left:26px; border-left:1px solid var(--line2); }
   .tstep { position:relative; padding:0 0 var(--sp-4) var(--sp-3); }
   .tstep:last-child { padding-bottom:0; }
-  .tstep::before { content:''; position:absolute; left:-31px; top:7px; width:9px; height:9px; border-radius:50%; background:var(--acc); box-shadow:0 0 0 3px var(--bg); }
+  .tstep::before { content:''; position:absolute; left:-31px; top:7px; width:9px; height:9px; border-radius:50%; background:var(--tx); box-shadow:0 0 0 3px var(--bg); }
   .tstep .t { color:var(--dim); font-size:.8rem; font-variant-numeric:tabular-nums; }
   .tstep .d { font-size:.93rem; }
   .tstep .d b { color:var(--acc); }
@@ -111,7 +114,8 @@
 <div class="wrap">
   <section class="hero">
     <h1>黑客松<span class="dot">.com</span></h1>
-    <p class="lead">全球 <b>AI 黑客松赛事库</b>——不用翻十个网站，<b>该报哪一个、还剩几天</b>，一眼看全。数据每日自动更新，Agent 可直读。</p>
+    <div class="giant">该报哪一个，<em>一眼看全</em>。</div>
+    <p class="lead">全球 <b>AI 黑客松赛事库</b>——不用翻十个网站，<b>截止倒计时、奖金、报名入口</b>都在这里。数据每 2 小时自动更新，Agent 可直读。</p>
     <div class="stats" id="stats">
       <div class="stat"><b>—</b><span>正在装载数据…</span></div>
     </div>
@@ -220,7 +224,7 @@ function renderCal() {
   }
   el.innerHTML = `<div class="cal-head"><button id="cal-prev">‹</button><b>${calY} 年 ${calM + 1} 月</b><button id="cal-next">›</button></div>
     <div class="cal-grid">${wds}${cells}</div>
-    <div style="color:var(--dim);font-size:.78rem;margin-top:8px"><span style="color:var(--acc)">■</span> 开始 <span style="color:#ff7d7d">■</span> 截止</div>`;
+    <div style="color:var(--dim);font-size:.78rem;margin-top:8px"><span style="color:#4f46e5">■</span> 开始 <span style="color:var(--hot)">■</span> 截止</div>`;
   document.getElementById('cal-prev').onclick = () => { calM--; if (calM < 0) { calM = 11; calY--; } renderCal(); };
   document.getElementById('cal-next').onclick = () => { calM++; if (calM > 11) { calM = 0; calY++; } renderCal(); };
 }
