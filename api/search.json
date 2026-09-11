@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-09-11T19:32:10+08:00",
- "total": 383,
+ "updated_at": "2026-09-11T19:34:16+08:00",
+ "total": 413,
  "source": "https://atomgit.com/MIZONGClass/hackathon-com",
  "results": [
   {
@@ -9889,6 +9889,670 @@
    "confidence": "high",
    "tracks": [],
    "answer": "**Pacifica Hackathon**\n\nWelcome to Pacifica&apos;s First Hackathon! All the information you need to know regarding our h",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-398",
+   "name": "Ship private. Ship fast.",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/ship-private-ship-fast",
+   "deadline": null,
+   "start": null,
+   "end": "2026-03-02T01:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "30000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Ship private. Ship fast.，30000 USD，结束 2026-03-02T01:00:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-399",
+   "name": "The PITCHATHON by KRYPTOSPHERE®",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/thepitchathonbykryptosphere",
+   "deadline": null,
+   "start": null,
+   "end": "2026-03-31T05:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "0 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "The PITCHATHON by KRYPTOSPHERE®，0 USD，结束 2026-03-31T05:59:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-400",
+   "name": "BSA - EPFL | Stablecoins & Payments Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/bsa-stablecoins-payments",
+   "deadline": null,
+   "start": null,
+   "end": "2026-03-22T20:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "16000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# &#x200b;Hackathon\n\n## **Stablecoins and Payments in Blockchain &#x1f512;**\n\n&#x200b;Get ready for an epic **36-hour ha",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3"
+   ]
+  },
+  {
+   "id": "hk-20260911-401",
+   "name": "The Vertex Swarm Challenge 2026 - Coordinating Robots, Drones, AI Agents, and IoT Fleets Beyond the Cloud",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/global-vertex-swarm-challenge",
+   "deadline": null,
+   "start": null,
+   "end": "2026-04-22T17:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "27000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# **The Vertex Swarm Challenge 2026**\n\n## Coordinating Robots, Drones, AI Agents, and IoT Fleets Beyond the Cloud&#xa0;\n",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型",
+    "硬件/具身",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-402",
+   "name": "Somnia Reactivity Mini Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/somnia-reactivity",
+   "deadline": null,
+   "start": null,
+   "end": "2026-03-26T02:29:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "3000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Introduction\n\nWelcome to **Somnia Reactivity Mini Hackathon**, a global, online event taking place from&#xa0;**Feb 25t",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-403",
+   "name": "AWS Prompt the Planet Challenge",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/awsprompttheplanet",
+   "deadline": null,
+   "start": null,
+   "end": "2026-06-10T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "0 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# AWS Prompt the Planet Challenge\n\n## Help Build the Future\n\nWhat if you could help thousands of developers build better",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-404",
+   "name": "deploy_humans(--) : building self aware autonomous AI systems that can hire humans",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/deployhumans",
+   "deadline": null,
+   "start": null,
+   "end": "2026-03-03T14:11:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "0 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Introduction\n\nThe DeployHumans Hackathon explores a new frontier in AI autonomy: enabling AI agents to recognize when ",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型"
+   ]
+  },
+  {
+   "id": "hk-20260911-405",
+   "name": "10th Annual McGill Physics Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/mph10",
+   "deadline": null,
+   "start": null,
+   "end": "2026-02-16T01:40:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "0 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "At its core, the McGill Physics Hackathon is a friendly computer programming competition. The goal is simple: with a 24-",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-406",
+   "name": "Midl VibeHack: Build & Share $3,000 in Rewards / Sponsored by Xverse",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/vibemidl",
+   "deadline": null,
+   "start": null,
+   "end": "2026-02-24T08:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "3000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Building on Bitcoin used to require blood, sweat, and tears. Now Bitcoin is as programmable as any other chain. We&apos;",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3"
+   ]
+  },
+  {
+   "id": "hk-20260911-407",
+   "name": "KrackHack 3.0",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/krackhack",
+   "deadline": null,
+   "start": null,
+   "end": "2026-02-16T02:29:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "500 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "**KrackHack 3.0 is** IIT Mandi&#x2019;s flagship hackathon, a 48-hour coding marathon where innovation meets execution. ",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型"
+   ]
+  },
+  {
+   "id": "hk-20260911-408",
+   "name": "Good Vibes Only: OpenClaw Edition | BNB Chain",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/goodvibes",
+   "deadline": null,
+   "start": null,
+   "end": "2026-02-19T23:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "100000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# TL;DR\n\n- **Good Vibes Only** returns with **OpenClaw Edition,** a fully online, AI-first vibe coding sprint with a **&",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型"
+   ]
+  },
+  {
+   "id": "hk-20260911-409",
+   "name": "Tether Hackathon Galactica: WDK Edition 1",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/hackathon-galactica-wdk-2026-01",
+   "deadline": null,
+   "start": null,
+   "end": "2026-03-24T07:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "30000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Introduction\n\n**Hackathon Gal&#xe1;ctica: W**DK Edition 1 is the first hackathon in Tether&apos;s Hackathon Gal&#xe1;c",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-410",
+   "name": "ETH Oxford 2026",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/ethoxford26",
+   "deadline": null,
+   "start": null,
+   "end": "2026-02-08T21:30:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "100000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "ETH Oxford 2026，100000 USD，结束 2026-02-08T21:30:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-411",
+   "name": "x402 Stacks Challenge",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/x402-stacks",
+   "deadline": null,
+   "start": null,
+   "end": "2026-02-16T08:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "3000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# x402 Stacks Challenge\n\nWelcome to the **x402 Stacks Challenge**&#x2014;a week-long online hackathon running from **Feb",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-412",
+   "name": "STREAM LAB 1.0",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/streamlab",
+   "deadline": null,
+   "start": null,
+   "end": "2026-02-15T09:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "10907 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "## All that you need to know about&#xa0;Stream Lab 1.0 - India&apos;s First AI Media Tech Hackathon\n\n### About STREAM LA",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型"
+   ]
+  },
+  {
+   "id": "hk-20260911-413",
+   "name": "INITIATE: The Initia Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/initiate",
+   "deadline": null,
+   "start": null,
+   "end": "2026-04-26T08:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "25000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# INITIATE: The Initia Hackathon (Season 1)\n\n**Focus on building the app. The chain part just got easy.**\n\nMost develope",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-414",
+   "name": "Stellar IdeaThon Mulheres Que Codam",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/mqcstellar",
+   "deadline": null,
+   "start": null,
+   "end": "2026-02-02T02:20:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "400 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Forma&#xe7;&#xe3;o de equipe\n\n1-3 pessoas\n\nEntrega de projetos\n\nData:31/01/2026&#xa0;&#xa0;&#xa0;&#xa0; hora:11:30\n\nPr&#",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-415",
+   "name": "Vibe Coding Hackathon - by CreatorBid",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/vibe-coding",
+   "deadline": null,
+   "start": null,
+   "end": "2026-02-10T07:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "0 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Introduction\n\n**The Vibe Coding Trenches Challenge** is a hackathon for vibe coders building vibe-coded, tokenized pro",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型"
+   ]
+  },
+  {
+   "id": "hk-20260911-416",
+   "name": "Polkadot Solidity Hackathon 2026",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/polkadot-solidity-hackathon",
+   "deadline": null,
+   "start": null,
+   "end": "2026-03-20T20:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "30000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Introduction\n\nThe **Polkadot Solidity Hackathon** is the **first Solidity hackathon on Polkadot**&#x2014;a 6-week onli",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-417",
+   "name": "FlagOS Open Computing Global Challenge",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/flagos-open-computing",
+   "deadline": null,
+   "start": null,
+   "end": "2026-05-20T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "287000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "## Overview\n\nThe **&quot;FlagOS Open Computing Global Challenge&quot;** is a multi-season competition jointly hosted by ",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-418",
+   "name": "Pitch Your Buidl - EthDenver",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/pitch-your-buidl-denver",
+   "deadline": null,
+   "start": null,
+   "end": "2026-02-19T13:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "2000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Pitch Your Buidl: Denver\n\n&#x200b;**Vibe Coding | Micro-Pitches | Builder Workshop**\n\n&#x200b;Welcome to&#xa0;**Pitch ",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型"
+   ]
+  },
+  {
+   "id": "hk-20260911-419",
+   "name": "Stellar Hacks: ZK Gaming",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/stellar-hacks-zk-gaming",
+   "deadline": null,
+   "start": null,
+   "end": "2026-02-24T02:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "10000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# ZK Gaming on Stellar\n\nThis hackathon is about exploring Zero-Knowledge (ZK) as a real gameplay primitive &#x2014; not ",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "游戏"
+   ]
+  },
+  {
+   "id": "hk-20260911-420",
+   "name": "[Archived] OneHack 3.0 | AI & GameFi Edition",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/onehackathon",
+   "deadline": null,
+   "start": null,
+   "end": "2026-03-28T00:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "16100 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# **OneHack 3.0**\n\n**OneHack 3.0** is a global, builder-first hackathon organized by OneChain, focused on creating **Gam",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型"
+   ]
+  },
+  {
+   "id": "hk-20260911-421",
+   "name": "Build on Stellar Chile Ideatón: Ideas Reales, Impacto Real",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/buildonstellarchile",
+   "deadline": null,
+   "start": null,
+   "end": "2026-03-06T10:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "1000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "**Build on Stellar Chile Ideat&#xf3;n: Ideas Reales, Impacto Real** es una ideat&#xf3;n enfocada en **ideas en etapa tem",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-422",
+   "name": "PROTO-THON'26",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/princeprotothon26",
+   "deadline": null,
+   "start": null,
+   "end": "2026-02-17T01:48:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "1107 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "ProtoThon &#x2019;26 is a 12-hour national-level hackathon organized by Prince Dr. K. Vasudevan College of Engineering a",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-423",
+   "name": "Casper Hackathon 2026 - Final Round",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/casper-hackathon-2026-finals",
+   "deadline": null,
+   "start": null,
+   "end": "2026-01-26T07:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "40000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Casper Hackathon 2026\n\n## Activity Introduction\n\nCasper Hackathon 2026 invites developers worldwide to build the next ",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-424",
+   "name": "Programming USDCx on Stacks",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/stacks-usdcx",
+   "deadline": null,
+   "start": null,
+   "end": "2026-01-26T07:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "3000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Programming USDCx on Stacks - Builder Challenge\n\nWelcome to the **Programming USDCx on Stacks** Builder Challenge! Thi",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-425",
+   "name": "WEEX AI Hackathon Preliminary Round Forked Entry",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/weex-forked-entry",
+   "deadline": null,
+   "start": null,
+   "end": "2026-01-18T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "1880000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# **AI Wars : WEEX Alpha Awakens**\n\nWelcome to the future of AI-powered trading! The **AI Wars : WEEX Alpha Awakens** or",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型"
+   ]
+  },
+  {
+   "id": "hk-20260911-426",
+   "name": "San Francisco Agentic Commerce x402 Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/x402",
+   "deadline": null,
+   "start": null,
+   "end": "2026-02-16T16:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "50000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Introduction\n\nThe **San Francisco Agentic Commerce x402 Hackathon** is a 3-day hybrid hackathon bringing together buil",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型"
+   ]
+  },
+  {
+   "id": "hk-20260911-427",
+   "name": "BUIDL CTC Hackathon - BUIDL For The Real World",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/buidl-ctc",
+   "deadline": null,
+   "start": null,
+   "end": "2026-03-08T12:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "15000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# BUIDL CTC Hackathon\n\n## BUIDL For The Real World\n\nThis is a quarterly hackathon series sponsored by Creditcoin and Cre",
    "tags": [
     "海外",
     "DoraHacks"
