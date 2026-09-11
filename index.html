@@ -7,70 +7,114 @@
 <meta name="description" content="每日自动更新的全球黑客松赛事库：AI、Agent、云厂商、高校赛，按截止时间排序，附一句话答案。Agent/MCP/Skill 直读数据接口开放。">
 <script type="application/ld+json" id="event-jsonld"></script>
 <style>
-  :root { --bg:#0b0e14; --card:#141926; --line:#232b3d; --tx:#e6e9f2; --dim:#8b93a7; --acc:#5b8cff; --ok:#3fbf7f; --warn:#e0a24a; }
+  /* ---- design tokens：改这里即可全局换肤 ---- */
+  :root {
+    --bg:#070a10; --bg2:#0d1220; --card:#111827; --card2:#161f33; --line:#1f2937; --line2:#2d3a52;
+    --tx:#eef2fa; --dim:#94a0b8; --faint:#5b6579;
+    --acc:#6d9fff; --acc2:#3b6fe0; --ok:#34d399; --warn:#fbbf24; --hot:#fb7185;
+    --r-s:8px; --r-m:14px; --r-l:20px;
+    --sp-1:4px; --sp-2:8px; --sp-3:12px; --sp-4:16px; --sp-5:24px; --sp-6:36px; --sp-7:56px;
+    --shadow:0 8px 28px rgba(0,0,0,.42);
+    --mono:"Cascadia Code","SF Mono",Consolas,monospace;
+  }
   * { box-sizing:border-box; margin:0; padding:0; }
-  body { background:var(--bg); color:var(--tx); font-family:"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; line-height:1.6; }
-  .wrap { max-width:1080px; margin:0 auto; padding:24px 16px 80px; }
-  header h1 { font-size:1.9rem; letter-spacing:.5px; }
-  header h1 .dot { color:var(--acc); }
-  header p.sub { color:var(--dim); margin:6px 0 18px; }
-  .stats { display:flex; gap:18px; flex-wrap:wrap; color:var(--dim); font-size:.9rem; margin-bottom:14px; }
-  .stats b { color:var(--tx); }
-  .filters { display:flex; gap:10px; flex-wrap:wrap; margin:18px 0; }
-  .filters input, .filters select { background:var(--card); border:1px solid var(--line); color:var(--tx); border-radius:8px; padding:9px 12px; font-size:.95rem; }
-  .filters input { flex:1; min-width:220px; }
-  .tabs { display:flex; gap:8px; margin-bottom:14px; }
-  .tab { padding:7px 14px; border-radius:20px; border:1px solid var(--line); background:transparent; color:var(--dim); cursor:pointer; font-size:.9rem; }
-  .tab.active { background:var(--acc); border-color:var(--acc); color:#fff; }
-  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 18px; margin-bottom:12px; }
-  .card h3 { font-size:1.05rem; margin-bottom:4px; }
+  html { scroll-behavior:smooth; }
+  body { background:var(--bg); color:var(--tx); font-family:"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; line-height:1.65;
+    background-image:radial-gradient(900px 420px at 18% -8%, rgba(109,159,255,.13), transparent 60%),
+                     radial-gradient(700px 360px at 88% -4%, rgba(52,211,153,.07), transparent 60%); }
+  .wrap { max-width:1140px; margin:0 auto; padding:var(--sp-5) var(--sp-4) var(--sp-7); }
+
+  /* ---- hero：黄金屏 ---- */
+  .hero { padding:var(--sp-6) 0 var(--sp-5); }
+  .hero h1 { font-size:clamp(2rem,4.5vw,2.9rem); letter-spacing:.5px; line-height:1.25; }
+  .hero h1 .dot { color:var(--acc); }
+  .hero p.lead { font-size:1.06rem; color:var(--dim); margin:var(--sp-3) 0 var(--sp-5); max-width:620px; }
+  .hero p.lead b { color:var(--tx); font-weight:600; }
+  .stats { display:flex; gap:var(--sp-3); flex-wrap:wrap; }
+  .stat { background:linear-gradient(180deg,var(--card),var(--bg2)); border:1px solid var(--line); border-radius:var(--r-m);
+    padding:var(--sp-3) var(--sp-4); min-width:150px; transition:border-color .18s, transform .18s; }
+  .stat:hover { border-color:var(--line2); transform:translateY(-2px); }
+  .stat b { display:block; font-size:1.5rem; font-weight:700; font-variant-numeric:tabular-nums; }
+  .stat b.hot { color:var(--hot); }
+  .stat b.ok { color:var(--ok); }
+  .stat span { color:var(--dim); font-size:.82rem; }
+
+  /* ---- 控件 ---- */
+  .tabs { display:flex; gap:var(--sp-2); margin:var(--sp-5) 0 var(--sp-3); flex-wrap:wrap; }
+  .tab { padding:var(--sp-2) var(--sp-4); border-radius:999px; border:1px solid var(--line); background:transparent; color:var(--dim); cursor:pointer; font-size:.92rem; transition:all .15s; }
+  .tab:hover { color:var(--tx); border-color:var(--line2); }
+  .tab.active { background:var(--acc2); border-color:var(--acc2); color:#fff; box-shadow:0 4px 14px rgba(59,111,224,.35); }
+  .filters { display:flex; gap:var(--sp-2); flex-wrap:wrap; margin-bottom:var(--sp-3); }
+  .filters input, .filters select { background:var(--card); border:1px solid var(--line); color:var(--tx); border-radius:var(--r-s); padding:10px 14px; font-size:.93rem; transition:border-color .15s, box-shadow .15s; }
+  .filters input:focus, .filters select:focus { outline:none; border-color:var(--acc); box-shadow:0 0 0 3px rgba(109,159,255,.18); }
+  .filters input { flex:1; min-width:230px; }
+  .chips { display:flex; gap:var(--sp-2); flex-wrap:wrap; margin:0 0 var(--sp-4); }
+  .chip { padding:5px 13px; border-radius:999px; border:1px solid var(--line); background:transparent; color:var(--dim); cursor:pointer; font-size:.82rem; transition:all .15s; }
+  .chip:hover { color:var(--tx); border-color:var(--line2); }
+  .chip.active { background:rgba(109,159,255,.16); border-color:var(--acc); color:var(--acc); }
+
+  /* ---- 卡片：呼吸感 + 悬停生命感 ---- */
+  .card { position:relative; background:linear-gradient(180deg,var(--card),var(--bg2)); border:1px solid var(--line); border-radius:var(--r-m);
+    padding:var(--sp-4) var(--sp-5); margin-bottom:var(--sp-3); transition:border-color .18s, transform .18s, box-shadow .18s; }
+  .card:hover { border-color:var(--line2); transform:translateY(-3px); box-shadow:var(--shadow); }
+  .card h3 { font-size:1.12rem; margin-bottom:var(--sp-2); padding-right:34px; }
   .card h3 a { color:var(--tx); text-decoration:none; }
   .card h3 a:hover { color:var(--acc); }
-  .meta { display:flex; gap:14px; flex-wrap:wrap; color:var(--dim); font-size:.85rem; margin:4px 0 8px; }
-  .badge { font-size:.72rem; padding:2px 8px; border-radius:10px; border:1px solid var(--line); color:var(--dim); }
-  .badge.high { color:var(--ok); border-color:var(--ok); }
-  .badge.medium { color:var(--warn); border-color:var(--warn); }
-  .badge.dl { color:#ff7d7d; border-color:#ff7d7d; }
-  .answer { font-size:.92rem; color:#c6cdda; border-left:3px solid var(--acc); padding-left:10px; margin-top:6px; }
-  footer { margin-top:40px; color:var(--dim); font-size:.85rem; border-top:1px solid var(--line); padding-top:18px; }
-  footer a { color:var(--acc); }
-  .empty { color:var(--dim); text-align:center; padding:40px 0; }
-  .pipe { margin-top:36px; }
-  .pipe h2 { font-size:1.25rem; margin-bottom:6px; }
-  .pipe p.lead { color:var(--dim); font-size:.9rem; margin-bottom:14px; }
-  .timeline { position:relative; margin-left:6px; padding-left:22px; border-left:1px solid var(--line); }
-  .tstep { position:relative; padding:0 0 18px 12px; }
+  .meta { display:flex; gap:var(--sp-3); flex-wrap:wrap; color:var(--dim); font-size:.85rem; margin:var(--sp-1) 0 var(--sp-2); }
+  .badge { font-size:.73rem; padding:2px 9px; border-radius:999px; border:1px solid var(--line); color:var(--dim); }
+  .badge.high { color:var(--ok); border-color:rgba(52,211,153,.5); background:rgba(52,211,153,.07); }
+  .badge.medium { color:var(--warn); border-color:rgba(251,191,36,.5); background:rgba(251,191,36,.07); }
+  .badge.dl { color:var(--hot); border-color:rgba(251,113,133,.55); background:rgba(251,113,133,.08); font-weight:600; }
+  .answer { font-size:.93rem; color:#b9c2d4; border-left:3px solid var(--acc2); padding-left:var(--sp-3); margin-top:var(--sp-2); }
+  .prize { color:var(--ok); font-weight:600; }
+  .bm { position:absolute; top:var(--sp-3); right:var(--sp-4); cursor:pointer; font-size:1.2rem; color:var(--faint); line-height:1; transition:color .15s, transform .15s; }
+  .bm:hover { transform:scale(1.25); }
+  .bm.on { color:#f0c04a; }
+  .empty { color:var(--dim); text-align:center; padding:var(--sp-7) 0; }
+  .count-live { color:var(--dim); font-size:.85rem; }
+  .count-live b { color:var(--hot); font-variant-numeric:tabular-nums; }
+
+  /* ---- 日历 ---- */
+  .cal { display:none; background:var(--card); border:1px solid var(--line); border-radius:var(--r-m); padding:var(--sp-4); margin-bottom:var(--sp-4); }
+  .cal-head { display:flex; align-items:center; justify-content:space-between; margin-bottom:var(--sp-3); }
+  .cal-head button { background:transparent; border:1px solid var(--line); color:var(--tx); border-radius:var(--r-s); padding:4px 14px; cursor:pointer; font-size:.95rem; transition:border-color .15s; }
+  .cal-head button:hover { border-color:var(--acc); }
+  .cal-grid { display:grid; grid-template-columns:repeat(7,1fr); gap:4px; }
+  .cal-wd { color:var(--dim); font-size:.75rem; text-align:center; padding:var(--sp-1) 0; }
+  .cal-cell { min-height:76px; border:1px solid var(--line); border-radius:var(--r-s); padding:4px; font-size:.78rem; }
+  .cal-cell.dim { opacity:.35; }
+  .cal-cell .dn { color:var(--dim); }
+  .cal-cell .ev { display:block; color:var(--acc); text-decoration:none; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; margin-top:3px; border-radius:4px; padding:0 3px; }
+  .cal-cell .ev:hover { background:rgba(109,159,255,.12); }
+  .cal-cell .ev.dl { color:var(--hot); }
+
+  /* ---- 管线时间轴 ---- */
+  .pipe { margin-top:var(--sp-7); }
+  .pipe h2, .pipe p.lead { margin-bottom:var(--sp-2); }
+  .pipe h2 { font-size:1.3rem; }
+  .pipe p.lead { color:var(--dim); font-size:.92rem; margin-bottom:var(--sp-4); }
+  .timeline { position:relative; margin-left:6px; padding-left:26px; border-left:1px solid var(--line2); }
+  .tstep { position:relative; padding:0 0 var(--sp-4) var(--sp-3); }
   .tstep:last-child { padding-bottom:0; }
-  .tstep::before { content:''; position:absolute; left:-27px; top:7px; width:9px; height:9px; border-radius:50%; background:var(--acc); box-shadow:0 0 0 3px var(--bg); }
+  .tstep::before { content:''; position:absolute; left:-31px; top:7px; width:9px; height:9px; border-radius:50%; background:var(--acc); box-shadow:0 0 0 3px var(--bg); }
   .tstep .t { color:var(--dim); font-size:.8rem; font-variant-numeric:tabular-nums; }
   .tstep .d { font-size:.93rem; }
   .tstep .d b { color:var(--acc); }
-  .chips { display:flex; gap:8px; flex-wrap:wrap; margin:0 0 14px; }
-  .chip { padding:5px 12px; border-radius:16px; border:1px solid var(--line); background:transparent; color:var(--dim); cursor:pointer; font-size:.82rem; }
-  .chip.active { background:var(--acc); border-color:var(--acc); color:#fff; }
-  .card { position:relative; }
-  .bm { position:absolute; top:12px; right:14px; cursor:pointer; font-size:1.15rem; color:var(--dim); line-height:1; }
-  .bm.on { color:#f0c04a; }
-  .cal { display:none; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; margin-bottom:14px; }
-  .cal-head { display:flex; align-items:center; justify-content:space-between; margin-bottom:10px; }
-  .cal-head button { background:transparent; border:1px solid var(--line); color:var(--tx); border-radius:8px; padding:4px 12px; cursor:pointer; font-size:.95rem; }
-  .cal-grid { display:grid; grid-template-columns:repeat(7,1fr); gap:4px; }
-  .cal-wd { color:var(--dim); font-size:.75rem; text-align:center; padding:4px 0; }
-  .cal-cell { min-height:74px; border:1px solid var(--line); border-radius:6px; padding:4px; font-size:.78rem; }
-  .cal-cell.dim { opacity:.35; }
-  .cal-cell .dn { color:var(--dim); }
-  .cal-cell .ev { display:block; color:var(--acc); text-decoration:none; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; margin-top:3px; }
-  .cal-cell .ev:hover { text-decoration:underline; }
-  .cal-cell .ev.dl { color:#ff7d7d; }
+
+  footer { margin-top:var(--sp-7); color:var(--dim); font-size:.85rem; border-top:1px solid var(--line); padding-top:var(--sp-4); }
+  footer a { color:var(--acc); text-decoration:none; }
+  footer a:hover { text-decoration:underline; }
 </style>
 </head>
 <body>
 <div class="wrap">
-  <header>
+  <section class="hero">
     <h1>黑客松<span class="dot">.com</span></h1>
-    <p class="sub">全球 AI 黑客松赛事库 · 每日自动更新 · Agent 知识层（数据开放）</p>
-    <div class="stats" id="stats"></div>
-  </header>
+    <p class="lead">全球 <b>AI 黑客松赛事库</b>——不用翻十个网站，<b>该报哪一个、还剩几天</b>，一眼看全。数据每日自动更新，Agent 可直读。</p>
+    <div class="stats" id="stats">
+      <div class="stat"><b>—</b><span>正在装载数据…</span></div>
+    </div>
+  </section>
 
   <div class="tabs">
     <button class="tab active" data-tab="all">全部赛事</button>
@@ -227,7 +271,9 @@ function render() {
     rows.sort((a, b) => (parseFloat(b.prize) || 0) - (parseFloat(a.prize) || 0));
   }
   const el = document.getElementById('list');
-  if (!rows.length) { el.innerHTML = '<div class="empty">没有匹配的场次——试试放宽筛选</div>'; return; }
+  const counting = tab !== 'cal' && (tab !== 'all' || win !== 'any' || status !== 'any' || track !== 'any' || q || mode !== 'any');
+  const head = counting ? `<div class="count-live" style="margin-bottom:var(--sp-3)">匹配 <b>${rows.length}</b> 场${tab === 'bm' ? ' · 收藏' : ''}${q ? ' · "' + q + '"' : ''}</div>` : '';
+  if (!rows.length) { el.innerHTML = head + '<div class="empty">没有匹配的场次——试试放宽筛选</div>'; return; }
   el.innerHTML = rows.map(r => {
     const dl = tab === 'closing' ? fmtDl(r.deadline) : null;
     return `<div class="card">
@@ -235,7 +281,7 @@ function render() {
       <h3><a href="${r.url}" target="_blank" rel="noopener">${r.name}</a></h3>
       <div class="meta">
         <span>${r.organizer || ''}</span>
-        ${r.prize ? `<span>奖金 ${r.prize}</span>` : ''}
+        ${r.prize ? `<span class="prize">🏆 ${r.prize}</span>` : ''}
         ${r.mode === 'online' ? '<span>线上</span>' : r.city ? `<span>${r.city}</span>` : ''}
         ${r.deadline ? `<span>截止 ${r.deadline.slice(0,10)}</span>` : ''}
         ${dl ? `<span class="badge dl">⏰ ${dl}</span>` : ''}
@@ -268,7 +314,10 @@ async function boot() {
     const [a, b] = await Promise.all([fetch('api/search.json'), fetch('api/closing.json')]);
     DATA = await a.json(); CLOSING = await b.json();
     document.getElementById('stats').innerHTML =
-      `<span>收录 <b>${DATA.total}</b> 场</span><span>数据更新 <b>${(DATA.updated_at||'').slice(0,16).replace('T',' ')}</b></span><span>14 天内截止 <b>${CLOSING.results.length}</b> 场</span>`;
+      `<div class="stat"><b>${DATA.total}</b><span>收录赛事</span></div>` +
+      `<div class="stat"><b class="hot">${CLOSING.results.length}</b><span>14 天内截止</span></div>` +
+      `<div class="stat"><b class="ok">${DATA.results.filter(r => r.lifecycle === 'recruiting').length}</b><span>正在报名</span></div>` +
+      `<div class="stat"><b style="font-size:1rem;line-height:2.4">${(DATA.updated_at||'').slice(0,10)}</b><span>数据更新于每日 2h 心跳</span></div>`;
     // pipeline timeline: real numbers from this publish cycle
     const up = (DATA.updated_at || '').replace('T', ' ').slice(0, 16) || '——';
     const steps = [
@@ -294,7 +343,12 @@ async function boot() {
     buildChips();
     render();
   } catch (e) {
-    document.getElementById('list').innerHTML = '<div class="empty">数据加载失败：请先运行 publish_site_data.py 生成 api/ 目录</div>';
+    const local = location.protocol === 'file:';
+    document.getElementById('list').innerHTML = local
+      ? `<div class="empty">本地预览需先起一个小服务（浏览器安全限制，非故障）：<br>
+         <code style="font-family:var(--mono);color:var(--acc)">cd /d D:\黑客松.com\site &amp;&amp; python -m http.server 8080</code><br>
+         然后访问 <b style="color:var(--acc)">http://localhost:8080</b> —— 线上版无此问题</div>`
+      : '<div class="empty">数据加载失败，请稍后重试（数据每 2 小时自动更新）</div>';
   }
 }
 boot();
