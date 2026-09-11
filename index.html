@@ -45,6 +45,9 @@
   .tstep .t { color:var(--dim); font-size:.8rem; font-variant-numeric:tabular-nums; }
   .tstep .d { font-size:.93rem; }
   .tstep .d b { color:var(--acc); }
+  .chips { display:flex; gap:8px; flex-wrap:wrap; margin:0 0 14px; }
+  .chip { padding:5px 12px; border-radius:16px; border:1px solid var(--line); background:transparent; color:var(--dim); cursor:pointer; font-size:.82rem; }
+  .chip.active { background:var(--acc); border-color:var(--acc); color:#fff; }
 </style>
 </head>
 <body>
@@ -67,7 +70,25 @@
       <option value="offline">线下</option>
       <option value="hybrid">混合</option>
     </select>
+    <select id="status">
+      <option value="any">全部状态</option>
+      <option value="recruiting">报名中</option>
+      <option value="ongoing">进行中</option>
+      <option value="ended">已结束</option>
+    </select>
+    <select id="window">
+      <option value="any">截止窗口</option>
+      <option value="7">7 天内截止</option>
+      <option value="14">14 天内截止</option>
+      <option value="30">30 天内截止</option>
+    </select>
+    <select id="sort">
+      <option value="deadline">按截止时间</option>
+      <option value="start">按开始时间</option>
+      <option value="prize">按奖金</option>
+    </select>
   </div>
+  <div class="chips" id="chips"></div>
 
   <main id="list"></main>
 
@@ -91,6 +112,21 @@
 let DATA = { results: [] };
 let CLOSING = { results: [] };
 let tab = 'all';
+let track = 'any';
+
+function buildChips() {
+  const freq = {};
+  DATA.results.forEach(r => (r.tracks || []).forEach(t => { freq[t] = (freq[t] || 0) + 1; }));
+  const top = Object.entries(freq).sort((a, b) => b[1] - a[1]).slice(0, 8).map(e => e[0]);
+  const el = document.getElementById('chips');
+  if (!top.length) { el.style.display = 'none'; return; }
+  el.innerHTML = `<button class="chip active" data-track="any">全部赛道</button>` +
+    top.map(t => `<button class="chip" data-track="${t}">${t}</button>`).join('');
+  el.querySelectorAll('.chip').forEach(c => c.addEventListener('click', () => {
+    el.querySelectorAll('.chip').forEach(x => x.classList.remove('active'));
+    c.classList.add('active'); track = c.dataset.track; render();
+  }));
+}
 
 const fmtDl = (iso) => {
   if (!iso) return null;
@@ -102,11 +138,27 @@ const fmtDl = (iso) => {
 function render() {
   const q = document.getElementById('q').value.trim().toLowerCase();
   const mode = document.getElementById('mode').value;
-  const src = tab === 'closing' ? CLOSING.results : DATA.results;
-  const rows = src.filter(r =>
-    (mode === 'any' || r.mode === mode) &&
-    (!q || [r.name, r.answer, (r.tracks||[]).join(' '), (r.tags||[]).join(' ')].join(' ').toLowerCase().includes(q))
-  );
+  const status = document.getElementById('status').value;
+  const win = document.getElementById('window').value;
+  const sort = document.getElementById('sort').value;
+  const now = Date.now();
+  let src = tab === 'closing' ? CLOSING.results : DATA.results;
+  const rows = src.filter(r => {
+    if (mode !== 'any' && r.mode !== mode) return false;
+    if (status !== 'any' && r.lifecycle !== status) return false;
+    if (win !== 'any') {
+      if (!r.deadline) return false;
+      try { const d = new Date(r.deadline); if (isNaN(d) || d - now > win * 86400e3 || d - now < 0) return false; }
+      catch { return false; }
+    }
+    if (track !== 'any' && !(r.tracks || []).includes(track)) return false;
+    return !q || [r.name, r.answer, (r.tracks||[]).join(' '), (r.tags||[]).join(' ')].join(' ').toLowerCase().includes(q);
+  });
+  if (sort !== 'prize') {
+    rows.sort((a, b) => String(a[sort] || '9999').localeCompare(String(b[sort] || '9999')));
+  } else {
+    rows.sort((a, b) => (parseFloat(b.prize) || 0) - (parseFloat(a.prize) || 0));
+  }
   const el = document.getElementById('list');
   if (!rows.length) { el.innerHTML = '<div class="empty">没有匹配的场次——试试放宽筛选</div>'; return; }
   el.innerHTML = rows.map(r => {
@@ -132,6 +184,9 @@ document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () =>
 }));
 document.getElementById('q').addEventListener('input', render);
 document.getElementById('mode').addEventListener('change', render);
+document.getElementById('status').addEventListener('change', render);
+document.getElementById('window').addEventListener('change', render);
+document.getElementById('sort').addEventListener('change', render);
 
 async function boot() {
   try {
@@ -161,6 +216,7 @@ async function boot() {
       }))
     };
     document.getElementById('event-jsonld').textContent = JSON.stringify(ld);
+    buildChips();
     render();
   } catch (e) {
     document.getElementById('list').innerHTML = '<div class="empty">数据加载失败：请先运行 publish_site_data.py 生成 api/ 目录</div>';
