@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-09-11T19:53:00+08:00",
- "total": 743,
+ "updated_at": "2026-09-11T19:54:53+08:00",
+ "total": 773,
  "source": "https://atomgit.com/MIZONGClass/hackathon-com",
  "results": [
   {
@@ -17811,6 +17811,658 @@
    "confidence": "high",
    "tracks": [],
    "answer": "# Wristkey Global Halloween Hack-o-thon 2024 Announcement\n\nIntroduction\n\n![9E7D8CE0-4C11-41B4-AA6D-AB03684FB808.jpeg](ht",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-758",
+   "name": "KU HackFest 2024",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/kuhackfest",
+   "deadline": null,
+   "start": null,
+   "end": "2024-11-17T08:59:59+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "1500 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "**KU HackFest 2024** is an international-level hackathon organized to nurture boundless creativity, foster relentless in",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-759",
+   "name": "XRPL SEA HACKATHON 2024",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/xrplseahackathon",
+   "deadline": null,
+   "start": null,
+   "end": "2024-11-08T00:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "31000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# About XRPL\n\n**The XRP Ledger (XRPL)** is a secure, cost-efficient, decentralized Layer 1 blockchain that has enabled t",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3"
+   ]
+  },
+  {
+   "id": "hk-20260911-760",
+   "name": "Hack For Good 2.0",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/hack4good2024",
+   "deadline": null,
+   "start": null,
+   "end": "2024-11-19T00:40:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "1000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "With this Hackathon, we aim to develop scalable and impactful solutions that can be implemented across Africa. The event",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-761",
+   "name": "Ârc & Builder Monastery Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/arc-buildermonastery",
+   "deadline": null,
+   "start": null,
+   "end": "2024-10-04T21:15:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "5000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Thanks to Talent Protocol, GenLayer, Superchain ECO, CELO and LEVF for generous sponsorships and prizes. \n\n# Theme: Buil",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-762",
+   "name": "SOON Genesis Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/soon",
+   "deadline": null,
+   "start": null,
+   "end": "2024-11-27T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "40000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "SOON Genesis Hackathon，40000 USD，结束 2024-11-27T23:59:00+08:00，线上（DoraHacks 官方 API）",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-763",
+   "name": "Planetarium's 2024 Modathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/planetarium-2024modathon",
+   "deadline": null,
+   "start": null,
+   "end": "2024-12-31T23:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "10000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# **Modathon Overview**\n\n[Nine Chronicles](https://docs.nine-chronicles.com/introduction) is a decentralized idle RPG bu",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-764",
+   "name": "Hack the Future: Web3 x AI - DEVCON EDITION",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/web3-ai",
+   "deadline": null,
+   "start": null,
+   "end": "2024-11-09T00:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "5000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Introduction\n\nSupermoon is hosting an **online** Web3 &amp; AI Hackathon leading up to **Devcon**, The hackathon encou",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型",
+    "区块链/Web3"
+   ]
+  },
+  {
+   "id": "hk-20260911-765",
+   "name": "The GameFi Quantum Leap: Metis & ABGA Accelerator Program in Partnership with Google Cloud",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/gamefi-quantum-leap",
+   "deadline": null,
+   "start": null,
+   "end": "2024-11-01T09:50:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "10000000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Overview\nThe program is aimed at experienced Web2 development teams, helping them transition into the GameFi space whi",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-766",
+   "name": "DivHacks 2024: Tech for Social Good",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/divhacks2024",
+   "deadline": null,
+   "start": null,
+   "end": "2024-10-07T00:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "0 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Welcome\nCome to DivHacks to build meaningful projects for social good&#x2014;whether it is changing the world of fashi",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "社会公益"
+   ]
+  },
+  {
+   "id": "hk-20260911-767",
+   "name": "POLKADOT VIETNAM HACKATHON 2024",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/pokadot-vietnam-2024",
+   "deadline": null,
+   "start": null,
+   "end": "2024-10-29T00:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "10000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# &#x1f6e0;&#xfe0f; 1. GI&#x1eda;I THI&#x1ec6;U\n\nPolkadot Vietnam Hackathon 2024 l&#xe0; c&#x1a1; h&#x1ed9;i &#x111;&#x1",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-768",
+   "name": "[ICP] 체인퓨전 빌더 콘테스트",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/icp-chain-fusion-contest",
+   "deadline": null,
+   "start": null,
+   "end": "2024-10-10T18:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "0 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# &#xac1c;&#xc694;\n\n&#x2716;&#xa0;**&#xc7a5;&#xc18c;**: [&#xbbf8;&#xb9bc;&#xd0c0;&#xc6cc; 3&#xce35; &#xd574;&#xc2dc;&#xb",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-769",
+   "name": "NYC HAQ",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/nyc-haq",
+   "deadline": null,
+   "start": null,
+   "end": "2024-09-28T13:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "0 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "## Why are three New York City-based schools getting together to host a single quantum computing competition? \nSee below",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-770",
+   "name": "MAHa- Telegram Mini App Hackathon- Chapter 5",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/mahachapter5",
+   "deadline": null,
+   "start": null,
+   "end": "2024-10-26T00:30:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "28000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Welcome to MAHa- Buidl.so Telegram Mini App Hackathon!\n\nMAHa is a global Telegram Mini App Hackathon series hosted by ",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-771",
+   "name": "AI × Climate Hackathon for NYC Climate Week",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/nyc-climate-week",
+   "deadline": null,
+   "start": null,
+   "end": "2024-09-22T11:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "0 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# We are kicking off NYC Climate Week by going all-in on AI\n\nThe Climate Hackathon series is joining forces with Betawor",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型",
+    "社会公益"
+   ]
+  },
+  {
+   "id": "hk-20260911-772",
+   "name": "Datathon FME 2024",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/datathon-fme-2024",
+   "deadline": null,
+   "start": null,
+   "end": "2024-11-17T19:30:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "2216 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Datathon FME 2024\n\nThe datathon is a competition that lasts a **single weekend** where you are challenged to solve rea",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-773",
+   "name": "Cellula 4x4 Gene-Type BitLife Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/cellula-hackathon",
+   "deadline": null,
+   "start": null,
+   "end": "2024-10-03T00:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "10000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Event Overview\n\n[Cellula](https://factory.cellula.life/welcome) proudly presents the world&#x2019;s first fully on-cha",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-774",
+   "name": "GameOn TON: A Global TON Gaming Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/game-on-ton-hackathon",
+   "deadline": null,
+   "start": null,
+   "end": "2024-11-18T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "2000000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# **GameOn TON Global Gaming Hackathon Overview**\n\nThe GameOn TON Global Gaming Hackathon is a groundbreaking event host",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "游戏"
+   ]
+  },
+  {
+   "id": "hk-20260911-775",
+   "name": "Hack The Mountains 5.0 - In-person",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/hackthemountains5-offline",
+   "deadline": null,
+   "start": null,
+   "end": "2024-09-15T20:30:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "35000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Welcome to HACK THE MOUNTAINS, where innovation meets opportunity. We are thrilled to announce the upcoming 5th season o",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-776",
+   "name": "Hack The Mountains 5.0 - Virtual",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/hackthemountains5-virtual",
+   "deadline": null,
+   "start": null,
+   "end": "2024-09-15T20:30:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "35000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Welcome to HACK THE MOUNTAINS, where innovation meets opportunity. We are thrilled to announce the upcoming 5th season o",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-777",
+   "name": "Meme Coin-Focused Trading and Interval Trading | Injective Bounty",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/meme-coin-interval-inj",
+   "deadline": null,
+   "start": null,
+   "end": "2024-11-24T07:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "10000 USD (Pending)",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# **Overview**\n\n**Please note: Before receiving the rewards, winners must complete Synaps KYC/KYB.**\n\nThe Injective Foun",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-778",
+   "name": "Gear Mega Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/gear-mega-hackathon",
+   "deadline": null,
+   "start": null,
+   "end": "2025-01-12T06:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "10000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Join the Vara Mega Hackathon in Mexico City 2025!\n\nAre you a developer, designer, project leader, or Web3 technology e",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3"
+   ]
+  },
+  {
+   "id": "hk-20260911-779",
+   "name": "Hack49",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/hack49-2024",
+   "deadline": null,
+   "start": null,
+   "end": "2024-10-22T11:59:59+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "13125 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Hack49: Join the Movement to Solve Global Challenges\n\n![youtube](https://www.youtube.com/watch?v=bFUflO_1Tuw)\n\nWelcome",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-780",
+   "name": "Ideahacker's Guide to IBC",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/ideahackers-guide-to-ibc",
+   "deadline": null,
+   "start": null,
+   "end": "2024-10-27T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "30000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# &#x1f680; Ideahacker&#x2019;s Guide to IBC: An Interchain Ideathon\n\nThe IBC Ideathon is an opportunity for creative an",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "艺术/创意"
+   ]
+  },
+  {
+   "id": "hk-20260911-781",
+   "name": "HackSecret 4",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/hacksecret4",
+   "deadline": null,
+   "start": null,
+   "end": "2024-10-17T00:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "12000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# **Overview**\n\n**Secret Network** enables developers to build decentralized applications with encrypted data, both nati",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-782",
+   "name": "HackForPeace",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/hack4peace",
+   "deadline": null,
+   "start": null,
+   "end": "2025-01-01T05:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "1000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "**&#x262e;&#xfe0f; Hack4Peace: The World Runs on Contracts**\n\nAgreements that govern our interactions, build alliances, ",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-783",
+   "name": "Hackmos Dubai 2024",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/hackmos2024",
+   "deadline": null,
+   "start": null,
+   "end": "2024-10-27T17:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "119300 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# UPDATES\n\n- All students will present their projects to the Interchain Foundation and Cosmos Hub judging panels in the ",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-784",
+   "name": "The Grant Factory, Hackathon Presented by Taiko",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/grant-factory",
+   "deadline": null,
+   "start": null,
+   "end": "2024-11-18T09:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "100000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# About Taiko\n\nTaiko is a type-1, Based rollup that scales Ethereum in a manner that emulates Ethereum as closely as pos",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3"
+   ]
+  },
+  {
+   "id": "hk-20260911-785",
+   "name": "Balancer v3 Hookathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/balancer-v3-hookathon",
+   "deadline": null,
+   "start": null,
+   "end": "2024-10-21T07:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "17000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Introduction\nWith the public code release for Balancer v3 now realized, are you ready to dive deep into our new simpli",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-786",
+   "name": "Funding the Commons & Earth Commons Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/ftc-2024",
+   "deadline": null,
+   "start": null,
+   "end": "2024-11-07T20:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "103750 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Introduction\n\nFunding the Commons and Earth Commons are joining forces to bring together builders from around the worl",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-787",
+   "name": "Walrus Devnet Hackathon “Breaking the Ice”",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/walrus-breaking-the-ice",
+   "deadline": null,
+   "start": null,
+   "end": "2024-09-17T00:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "50000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Walrus Devnet Hackathon: Breaking the Ice &#x1f9ca;\n\nWe are breaking the ice by hosting a mini-hackathon for Mysten La",
    "tags": [
     "海外",
     "DoraHacks"
