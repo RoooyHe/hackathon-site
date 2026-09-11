@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-09-11T16:18:53+08:00",
- "total": 297,
+ "updated_at": "2026-09-11T17:47:35+08:00",
+ "total": 312,
  "source": "https://atomgit.com/MIZONGClass/hackathon-com",
  "results": [
   {
@@ -6869,6 +6869,328 @@
     "AI",
     "高校",
     "就业"
+   ]
+  },
+  {
+   "id": "hk-20260911-312",
+   "name": "GenZ Can Hack 2026",
+   "organizer": "Kids for Kids Toronto Coding Club",
+   "url": "https://genz-can-hack-2026.devpost.com/",
+   "deadline": "2026-09-12T23:59:00+08:00",
+   "start": "2026-04-01T00:00:00+08:00",
+   "end": "2026-09-12T23:59:00+08:00",
+   "mode": "offline",
+   "city": null,
+   "prize": "$1000",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Education",
+    "Machine Learning/AI",
+    "Robotic Process Automation"
+   ],
+   "answer": "GenZ Can Hack 2026，奖金 $1,000，截止 2026-09-12，地点：Toronto，231 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ]
+  },
+  {
+   "id": "hk-20260911-313",
+   "name": "National Level Hackathon",
+   "organizer": "Unstop",
+   "url": "https://unstop.com/hackathons/national-level-hackathon-shivalik-college-of-engineering-sce-dehradun-1753896",
+   "deadline": "2026-09-25T02:30:00.000+08:00",
+   "start": "2026-09-25T02:30:00.000+08:00",
+   "end": "2026-09-25T02:30:00.000+08:00",
+   "mode": "offline",
+   "city": "offline",
+   "prize": null,
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "National Level Hackathon，截止 2026-09-25，地点：offline",
+   "tags": [
+    "海外",
+    "Unstop"
+   ]
+  },
+  {
+   "id": "hk-20260911-314",
+   "name": "AstroBit: Computational Astronomy Hackathon",
+   "organizer": "Unstop",
+   "url": "https://unstop.com/hackathons/astrobit-computational-astronomy-hackathon-indian-institute-of-technology-iit-tirupati-1752655",
+   "deadline": "2026-09-16T02:29:00.000+08:00",
+   "start": "2026-09-16T02:29:00.000+08:00",
+   "end": "2026-09-16T02:29:00.000+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "₹6,000",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "AstroBit: Computational Astronomy Hackathon，奖金 ₹6,000，截止 2026-09-16，线上可参加",
+   "tags": [
+    "海外",
+    "Unstop"
+   ]
+  },
+  {
+   "id": "hk-20260911-315",
+   "name": "VJ Hackathon 2026",
+   "organizer": "Unstop",
+   "url": "https://unstop.com/hackathons/vj-hackathon-2026-vallurupalli-nageswara-rao-vignana-jyothi-institute-of-engineering-technology-telangana-1750281",
+   "deadline": "2026-10-15T13:30:00.000+08:00",
+   "start": "2026-10-15T13:30:00.000+08:00",
+   "end": "2026-10-15T13:30:00.000+08:00",
+   "mode": "offline",
+   "city": "offline",
+   "prize": "₹1,00,000",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "VJ Hackathon 2026，奖金 ₹1,00,000，截止 2026-10-15，地点：offline",
+   "tags": [
+    "海外",
+    "Unstop"
+   ]
+  },
+  {
+   "id": "hk-20260911-316",
+   "name": "Hack in Hills ’26",
+   "organizer": "Unstop",
+   "url": "https://unstop.com/hackathons/hack-in-hills-26-galgotias-university-gu-greater-noida-1752595",
+   "deadline": "2026-10-01T02:29:00.000+08:00",
+   "start": "2026-10-01T02:29:00.000+08:00",
+   "end": "2026-10-01T02:29:00.000+08:00",
+   "mode": "offline",
+   "city": "offline",
+   "prize": null,
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Hack in Hills ’26，截止 2026-10-01，地点：offline",
+   "tags": [
+    "海外",
+    "Unstop"
+   ]
+  },
+  {
+   "id": "hk-20260911-317",
+   "name": "HerSpark Ideathon 2026",
+   "organizer": "Unstop",
+   "url": "https://unstop.com/hackathons/herspark-ideathon-2026-thakur-college-of-engineering-and-technology-tcet-mumbai-1752642",
+   "deadline": "2026-09-30T18:30:00.000+08:00",
+   "start": "2026-09-30T18:30:00.000+08:00",
+   "end": "2026-09-30T18:30:00.000+08:00",
+   "mode": "offline",
+   "city": "offline",
+   "prize": null,
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "HerSpark Ideathon 2026，截止 2026-09-30，地点：offline",
+   "tags": [
+    "海外",
+    "Unstop"
+   ]
+  },
+  {
+   "id": "hk-20260911-318",
+   "name": "Ideathon 2026 – Innovation for Impact",
+   "organizer": "Unstop",
+   "url": "https://unstop.com/hackathons/ideathon-2026-innovation-for-impact-bharati-vidyapeeths-college-of-engineering-for-women-pune-1752869",
+   "deadline": "2026-09-24T02:30:00.000+08:00",
+   "start": "2026-09-24T02:30:00.000+08:00",
+   "end": "2026-09-24T02:30:00.000+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": null,
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Ideathon 2026 – Innovation for Impact，截止 2026-09-24，线上可参加",
+   "tags": [
+    "海外",
+    "Unstop"
+   ]
+  },
+  {
+   "id": "hk-20260911-319",
+   "name": "CodeClash 1.0",
+   "organizer": "Unstop",
+   "url": "https://unstop.com/hackathons/codeclash-10-hackkro-1751296",
+   "deadline": "2026-09-26T02:29:00.000+08:00",
+   "start": "2026-09-26T02:29:00.000+08:00",
+   "end": "2026-09-26T02:29:00.000+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "₹3,700",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "CodeClash 1.0，奖金 ₹3,700，截止 2026-09-26，线上可参加",
+   "tags": [
+    "海外",
+    "Unstop"
+   ]
+  },
+  {
+   "id": "hk-20260911-320",
+   "name": "Portfolio in Pixels 2026",
+   "organizer": "Unstop",
+   "url": "https://unstop.com/hackathons/portfolio-in-pixels-2026-itsfoliotech-1750960",
+   "deadline": "2026-10-01T02:29:00.000+08:00",
+   "start": "2026-10-01T02:29:00.000+08:00",
+   "end": "2026-10-01T02:29:00.000+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "₹30,000",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Portfolio in Pixels 2026，奖金 ₹30,000，截止 2026-10-01，线上可参加",
+   "tags": [
+    "海外",
+    "Unstop"
+   ]
+  },
+  {
+   "id": "hk-20260911-321",
+   "name": "QuantumXpo",
+   "organizer": "Unstop",
+   "url": "https://unstop.com/hackathons/quantumxpo-rajiv-gandhi-university-of-knowledge-technologies-rgukt-iiit-nuzvid-1752247",
+   "deadline": "2026-10-05T19:30:00.000+08:00",
+   "start": "2026-10-05T19:30:00.000+08:00",
+   "end": "2026-10-05T19:30:00.000+08:00",
+   "mode": "offline",
+   "city": "offline",
+   "prize": null,
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "QuantumXpo，截止 2026-10-05，地点：offline",
+   "tags": [
+    "海外",
+    "Unstop"
+   ]
+  },
+  {
+   "id": "hk-20260911-322",
+   "name": "HackNext'26 Series 2.0",
+   "organizer": "Unstop",
+   "url": "https://unstop.com/hackathons/hacknext-20-sns-college-of-technology-snsct-coimbatore-tamil-nadu-1752038",
+   "deadline": "2026-10-09T11:30:00.000+08:00",
+   "start": "2026-10-09T11:30:00.000+08:00",
+   "end": "2026-10-09T11:30:00.000+08:00",
+   "mode": "offline",
+   "city": "offline",
+   "prize": "₹20,000",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "HackNext'26 Series 2.0，奖金 ₹20,000，截止 2026-10-09，地点：offline",
+   "tags": [
+    "海外",
+    "Unstop"
+   ]
+  },
+  {
+   "id": "hk-20260911-323",
+   "name": "SteelByte'26",
+   "organizer": "Hack Club 社区",
+   "url": "https://steelbyte-26.vercel.app/",
+   "deadline": "2026-11-01T09:30:00.000+08:00",
+   "start": "2026-11-01T09:30:00.000+08:00",
+   "end": "2026-11-01T22:30:00.000+08:00",
+   "mode": "offline",
+   "city": "Hill View Colony, Jharkhand",
+   "prize": null,
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "SteelByte'26，结束 2026-11-01，地点：Hill View Colony, Jharkhand，面向高中生（Hack Club 社区）",
+   "tags": [
+    "海外",
+    "HackClub",
+    "学生"
+   ]
+  },
+  {
+   "id": "hk-20260911-324",
+   "name": "ONHacks",
+   "organizer": "Hack Club 社区",
+   "url": "https://onhacks.ca",
+   "deadline": "2026-11-15T17:00:00.000+08:00",
+   "start": "2026-11-15T17:00:00.000+08:00",
+   "end": "2026-11-16T05:00:00.000+08:00",
+   "mode": "offline",
+   "city": "Toronto, Ontario",
+   "prize": null,
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "ONHacks，结束 2026-11-16，地点：Toronto, Ontario，面向高中生（Hack Club 社区）",
+   "tags": [
+    "海外",
+    "HackClub",
+    "学生"
+   ]
+  },
+  {
+   "id": "hk-20260911-325",
+   "name": "进化酒馆 Agent 黑客松·深圳站（攻壳机动队主题）",
+   "organizer": "EvoMap",
+   "url": null,
+   "deadline": null,
+   "start": "2026-09-21T00:00:00+08:00",
+   "end": "2026-09-24T23:59:59+08:00",
+   "mode": "offline",
+   "city": "深圳",
+   "prize": "10万现金+70万Token+实物",
+   "lifecycle": "recruiting",
+   "confidence": "medium",
+   "tracks": [
+    "具身智能",
+    "消费硬件",
+    "Agent智能体",
+    "AI游戏与交互",
+    "多Agent蜂群协同"
+   ],
+   "answer": "进化酒馆第四站：96小时深圳造 AI 新生命，五大赛道，10万现金奖池，9.21-9.24，主办方 EvoMap（报名经公众号二维码）",
+   "tags": [
+    "国内",
+    "Agent",
+    "硬件",
+    "线下"
+   ]
+  },
+  {
+   "id": "hk-20260911-326",
+   "name": "2026 怀柔科学城 AI for Science·OPC 创新挑战赛",
+   "organizer": "怀柔科学城发展集团等（北京市指导）",
+   "url": "opc.book2048.com",
+   "deadline": "2026-10-10T23:59:59+08:00",
+   "start": null,
+   "end": null,
+   "mode": "offline",
+   "city": "北京·怀柔科学城",
+   "prize": "300万+（揭榜10榜×10万起）；黑客松赛道独立10万",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "AI for Science",
+    "具身机器人",
+    "Agent开发",
+    "OPC商业模式",
+    "AIGC"
+   ],
+   "answer": "总奖金超300万的揭榜挂帅赛：10大真实企业榜单，赢比赛即拿订单；另有48小时黑客松独立赛道（10万池）。报名截止 2026-10-10，经「怀柔科创」小程序",
+   "tags": [
+    "国内",
+    "AI for Science",
+    "揭榜挂帅",
+    "高奖金"
    ]
   }
  ]
