@@ -152,6 +152,20 @@
       <option value="start">按开始时间</option>
       <option value="prize">按奖金</option>
     </select>
+    <select id="domain">
+      <option value="any">全部领域</option>
+      <option value="艺术/创意">🎨 艺术/创意</option>
+      <option value="AI/大模型">🤖 AI/大模型</option>
+      <option value="硬件/具身">🔧 硬件/具身</option>
+      <option value="游戏">🎮 游戏</option>
+      <option value="Web/开发者工具">🌐 Web/开发者工具</option>
+      <option value="区块链/Web3">⛓️ 区块链/Web3</option>
+      <option value="企业/商业">💼 企业/商业</option>
+      <option value="健康/医疗">🏥 健康/医疗</option>
+      <option value="教育/学生">🎓 教育/学生</option>
+      <option value="社会公益">❤️ 社会公益</option>
+      <option value="安全">🛡️ 安全</option>
+    </select>
   </div>
   <div class="chips" id="chips"></div>
 
@@ -256,6 +270,7 @@ function render() {
   const status = document.getElementById('status').value;
   const win = document.getElementById('window').value;
   const sort = document.getElementById('sort').value;
+  const domain = document.getElementById('domain').value;
   const now = Date.now();
   let src = tab === 'closing' ? CLOSING.results : DATA.results;
   if (tab === 'bm') src = DATA.results.filter(r => BMS.includes(r.id));
@@ -267,6 +282,7 @@ function render() {
       try { const d = new Date(r.deadline); if (isNaN(d) || d - now > win * 86400e3 || d - now < 0) return false; }
       catch { return false; }
     }
+    if (domain !== 'any' && !(r.domains || []).includes(domain)) return false;
     if (track !== 'any' && !(r.tracks || []).includes(track)) return false;
     return !q || [r.name, r.answer, (r.tracks||[]).join(' '), (r.tags||[]).join(' ')].join(' ').toLowerCase().includes(q);
   });
@@ -276,7 +292,7 @@ function render() {
     rows.sort((a, b) => (parseFloat(b.prize) || 0) - (parseFloat(a.prize) || 0));
   }
   const el = document.getElementById('list');
-  const counting = tab !== 'cal' && (tab !== 'all' || win !== 'any' || status !== 'any' || track !== 'any' || q || mode !== 'any');
+  const counting = tab !== 'cal' && (tab !== 'all' || win !== 'any' || status !== 'any' || track !== 'any' || q || mode !== 'any' || domain !== 'any');
   const head = counting ? `<div class="count-live" style="margin-bottom:var(--sp-3)">匹配 <b>${rows.length}</b> 场${tab === 'bm' ? ' · 收藏' : ''}${q ? ' · "' + q + '"' : ''}</div>` : '';
   if (!rows.length) { el.innerHTML = head + '<div class="empty">没有匹配的场次——试试放宽筛选</div>'; return; }
   el.innerHTML = rows.map(r => {
@@ -313,6 +329,7 @@ document.getElementById('mode').addEventListener('change', render);
 document.getElementById('status').addEventListener('change', render);
 document.getElementById('window').addEventListener('change', render);
 document.getElementById('sort').addEventListener('change', render);
+document.getElementById('domain').addEventListener('change', render);
 
 async function boot() {
   try {
