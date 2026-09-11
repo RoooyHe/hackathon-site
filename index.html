@@ -48,6 +48,20 @@
   .chips { display:flex; gap:8px; flex-wrap:wrap; margin:0 0 14px; }
   .chip { padding:5px 12px; border-radius:16px; border:1px solid var(--line); background:transparent; color:var(--dim); cursor:pointer; font-size:.82rem; }
   .chip.active { background:var(--acc); border-color:var(--acc); color:#fff; }
+  .card { position:relative; }
+  .bm { position:absolute; top:12px; right:14px; cursor:pointer; font-size:1.15rem; color:var(--dim); line-height:1; }
+  .bm.on { color:#f0c04a; }
+  .cal { display:none; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; margin-bottom:14px; }
+  .cal-head { display:flex; align-items:center; justify-content:space-between; margin-bottom:10px; }
+  .cal-head button { background:transparent; border:1px solid var(--line); color:var(--tx); border-radius:8px; padding:4px 12px; cursor:pointer; font-size:.95rem; }
+  .cal-grid { display:grid; grid-template-columns:repeat(7,1fr); gap:4px; }
+  .cal-wd { color:var(--dim); font-size:.75rem; text-align:center; padding:4px 0; }
+  .cal-cell { min-height:74px; border:1px solid var(--line); border-radius:6px; padding:4px; font-size:.78rem; }
+  .cal-cell.dim { opacity:.35; }
+  .cal-cell .dn { color:var(--dim); }
+  .cal-cell .ev { display:block; color:var(--acc); text-decoration:none; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; margin-top:3px; }
+  .cal-cell .ev:hover { text-decoration:underline; }
+  .cal-cell .ev.dl { color:#ff7d7d; }
 </style>
 </head>
 <body>
@@ -61,6 +75,8 @@
   <div class="tabs">
     <button class="tab active" data-tab="all">全部赛事</button>
     <button class="tab" data-tab="closing">14 天内截止</button>
+    <button class="tab" data-tab="bm">★ 收藏</button>
+    <button class="tab" data-tab="cal">📅 日历</button>
   </div>
   <div class="filters">
     <input id="q" type="search" placeholder="搜索：AI / Agent / 腾讯云 / 新加坡 …">
@@ -90,6 +106,8 @@
   </div>
   <div class="chips" id="chips"></div>
 
+  <div class="cal" id="cal"></div>
+
   <main id="list"></main>
 
   <section class="pipe">
@@ -113,6 +131,54 @@ let DATA = { results: [] };
 let CLOSING = { results: [] };
 let tab = 'all';
 let track = 'any';
+let BMS = JSON.parse(localStorage.getItem('hkd-bms') || '[]');
+let calY, calM; // calendar view state
+
+function saveBms() { localStorage.setItem('hkd-bms', JSON.stringify(BMS)); }
+function bmToggle(id, ev) {
+  ev.stopPropagation(); ev.preventDefault();
+  const i = BMS.indexOf(id);
+  if (i >= 0) BMS.splice(i, 1); else BMS.push(id);
+  saveBms(); render();
+}
+function bmStar(id) { return `<span class="bm ${BMS.includes(id) ? 'on' : ''}" data-id="${id}">★</span>`; }
+
+function renderCal() {
+  const el = document.getElementById('cal');
+  if (!calY) { const n = new Date(); calY = n.getFullYear(); calM = n.getMonth(); }
+  const first = new Date(calY, calM, 1);
+  const startWd = (first.getDay() + 6) % 7; // Monday=0
+  const dim = new Date(calY, calM + 1, 0).getDate();
+  const prevDim = new Date(calY, calM, 0).getDate();
+  const byDay = {};
+  DATA.results.forEach(r => {
+    const push = (iso, cls) => {
+      if (!iso) return;
+      const k = iso.slice(0, 10);
+      (byDay[k] = byDay[k] || []).push(`<a class="ev ${cls}" href="${r.url}" target="_blank" rel="noopener" title="${r.name}">${r.name}</a>`);
+    };
+    push(r.deadline, 'dl'); push(r.start, '');
+  });
+  const wds = ['一', '二', '三', '四', '五', '六', '日'].map(d => `<div class="cal-wd">${d}</div>`).join('');
+  let cells = '';
+  for (let i = 0; i < 42; i++) {
+    const dayN = i - startWd + 1;
+    let cls = 'cal-cell', dn, evs = '';
+    if (dayN < 1) { dn = prevDim + dayN; cls += ' dim'; }
+    else if (dayN > dim) { dn = dayN - dim; cls += ' dim'; }
+    else {
+      dn = dayN;
+      const k = `${calY}-${String(calM + 1).padStart(2, '0')}-${String(dn).padStart(2, '0')}`;
+      evs = (byDay[k] || []).join('');
+    }
+    cells += `<div class="${cls}"><span class="dn">${dn}</span>${evs}</div>`;
+  }
+  el.innerHTML = `<div class="cal-head"><button id="cal-prev">‹</button><b>${calY} 年 ${calM + 1} 月</b><button id="cal-next">›</button></div>
+    <div class="cal-grid">${wds}${cells}</div>
+    <div style="color:var(--dim);font-size:.78rem;margin-top:8px"><span style="color:var(--acc)">■</span> 开始 <span style="color:#ff7d7d">■</span> 截止</div>`;
+  document.getElementById('cal-prev').onclick = () => { calM--; if (calM < 0) { calM = 11; calY--; } renderCal(); };
+  document.getElementById('cal-next').onclick = () => { calM++; if (calM > 11) { calM = 0; calY++; } renderCal(); };
+}
 
 function buildChips() {
   const freq = {};
@@ -143,6 +209,7 @@ function render() {
   const sort = document.getElementById('sort').value;
   const now = Date.now();
   let src = tab === 'closing' ? CLOSING.results : DATA.results;
+  if (tab === 'bm') src = DATA.results.filter(r => BMS.includes(r.id));
   const rows = src.filter(r => {
     if (mode !== 'any' && r.mode !== mode) return false;
     if (status !== 'any' && r.lifecycle !== status) return false;
@@ -164,6 +231,7 @@ function render() {
   el.innerHTML = rows.map(r => {
     const dl = tab === 'closing' ? fmtDl(r.deadline) : null;
     return `<div class="card">
+      ${bmStar(r.id)}
       <h3><a href="${r.url}" target="_blank" rel="noopener">${r.name}</a></h3>
       <div class="meta">
         <span>${r.organizer || ''}</span>
@@ -180,8 +248,15 @@ function render() {
 
 document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => {
   document.querySelectorAll('.tab').forEach(x => x.classList.remove('active'));
-  b.classList.add('active'); tab = b.dataset.tab; render();
+  b.classList.add('active'); tab = b.dataset.tab;
+  document.getElementById('cal').style.display = tab === 'cal' ? 'block' : 'none';
+  if (tab === 'cal') renderCal();
+  render();
 }));
+document.getElementById('list').addEventListener('click', (e) => {
+  const star = e.target.closest('.bm');
+  if (star) bmToggle(star.dataset.id, e);
+});
 document.getElementById('q').addEventListener('input', render);
 document.getElementById('mode').addEventListener('change', render);
 document.getElementById('status').addEventListener('change', render);
