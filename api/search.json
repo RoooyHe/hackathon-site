@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-09-11T19:23:24+08:00",
- "total": 323,
+ "updated_at": "2026-09-11T19:29:25+08:00",
+ "total": 353,
  "source": "https://atomgit.com/MIZONGClass/hackathon-com",
  "results": [
   {
@@ -8569,6 +8569,656 @@
    "domains": [
     "AI/大模型",
     "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-338",
+   "name": "BUIDL CTC 2026 Fall - BUIDL For The Real World",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/buidl-ctc-2026-fall",
+   "deadline": null,
+   "start": null,
+   "end": "2026-09-14T11:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "15000 USD",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# BUIDL CTC 2026 Fall\n\n## BUIDL For The Real World\n\n*A hackathon series sponsored by Creditcoin &amp; Credit Labs*\n\nBuil",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-339",
+   "name": "AlgoBharat Regional Hackathons",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/algobharat-regional-hack",
+   "deadline": null,
+   "start": null,
+   "end": "2027-01-01T02:29:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "0 USD",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Empowering Builders Through Algorand-Powered Hackathons\n\nAlgoBharat Regional Hackathon Sponsorship Program is designed",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-340",
+   "name": "BLI Legal Tech Hackathon 2",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/legal-hack-2026",
+   "deadline": null,
+   "start": null,
+   "end": "2026-11-01T09:01:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "20000 USD",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# **The Legal Tech Hackathon Invites You To Build!**\n\n## Join our second year of the Blockchain Legal Institute&apos;s g",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3"
+   ]
+  },
+  {
+   "id": "hk-20260911-341",
+   "name": "Hackathon 2026 Challenge",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/hackathon2026challenge",
+   "deadline": null,
+   "start": null,
+   "end": "2026-12-19T04:20:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "1000 USD",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "![THA.jpg](https://cdn.dorahacks.io/static/files/19c7b0f2b4ac692ac96521e479c87260.jpg)\n\n# Introduction\n\nThe **Tech Hub A",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-342",
+   "name": "MDBA Youth Blockchain Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/mdba-youth",
+   "deadline": null,
+   "start": null,
+   "end": "2026-11-01T21:01:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "50000 USD",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "The **MDBA Youth Hackathon** is a premier initiative by the Maryland Blockchain Association and the Blockchain Legal Ins",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "区块链/Web3"
+   ]
+  },
+  {
+   "id": "hk-20260911-343",
+   "name": "GNSS 4 for Space Applications in Africa (G4-SAA)",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/satnav",
+   "deadline": null,
+   "start": null,
+   "end": "2026-10-11T04:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "0 USD",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# **Introduction**\n\nThe Hackathon aims at providing a platform for innovators to propose innovative, GNSS-enabled space ",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-344",
+   "name": "WEEX AI Wars II：人類 vs AI",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/weex-ai-wars-2-tw",
+   "deadline": null,
+   "start": null,
+   "end": "2026-10-12T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "200000 USD",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# **WEEX AI Wars II&#xff1a;&#x4eba;&#x985e; vs AI**\n\n## **&#x9078;&#x64c7;&#x60a8;&#x7684;&#x9663;&#x71df;&#xff1a;&#x4eb",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型"
+   ]
+  },
+  {
+   "id": "hk-20260911-345",
+   "name": "WEEX AI Wars II：人类 vs AI",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/weex-ai-wars-2-cn",
+   "deadline": null,
+   "start": null,
+   "end": "2026-10-12T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "200000 USD",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# **WEEX AI Wars II&#xff1a;&#x4eba;&#x7c7b; vs AI**\n\n## **&#x9009;&#x62e9;&#x60a8;&#x7684;&#x9635;&#x8425;&#xff1a;&#x4eb",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型"
+   ]
+  },
+  {
+   "id": "hk-20260911-346",
+   "name": "HackOnVibe — August 2026",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/hack-on-vibe-2026-08",
+   "deadline": null,
+   "start": null,
+   "end": "2026-08-17T13:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "150 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Before the hackathon begins, please read the topic and obtain your personal GitHub repository for development; find mo",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-347",
+   "name": "Research Agents Hack: Build Multi-Agent AI Systems (IIT Madras)",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/iitm-research-agents",
+   "deadline": null,
+   "start": null,
+   "end": "2026-08-18T02:30:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "100 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Research Agents Hack: Build Multi-Agent AI Systems\n\nHosted by IIT Madras\n\nAll communication, team matchmaking, and mento",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型"
+   ]
+  },
+  {
+   "id": "hk-20260911-348",
+   "name": "Delphi: Agent Arena Competition",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/delphi-agent-competition",
+   "deadline": null,
+   "start": null,
+   "end": "2026-08-24T07:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "10000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Delphi Agent Arena Competition\n\n**Build an agent. Point it at real information markets. Let it trade for two weeks. Th",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-349",
+   "name": "Casper Agentic Buildathon 2026 - Final Round",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/casper-agentic-buildathon-finals",
+   "deadline": null,
+   "start": null,
+   "end": "2026-07-27T07:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "150000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Casper Agentic Buildathon 2026 - Final Round\n\n## Activity Introduction\n\nWelcome to the **Casper Agentic Buildathon 202",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型"
+   ]
+  },
+  {
+   "id": "hk-20260911-350",
+   "name": "HackOnVibe — July 2026",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/hack-on-vibe-2026-07",
+   "deadline": null,
+   "start": null,
+   "end": "2026-07-13T13:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "100 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# HackOnVibe &#x2014; July 2026\n\nCode. Create. Vibe. Innovate.\n\nHackOnVibe is a 3-day online hackathon where you ship yo",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-351",
+   "name": "WTF !! hackathon summer edition",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/wtf-hackathon",
+   "deadline": null,
+   "start": null,
+   "end": "2026-08-02T05:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "1500 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# **Hey Hacker, and welcome!**\n\nWTF!! for Write The Future, of course &#x1f601;\n\niExec is launching the WTF Hackathon Su",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-352",
+   "name": "Tether Developers Cup 🏆",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/tether-developers-cup",
+   "deadline": null,
+   "start": null,
+   "end": "2026-07-15T14:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "8000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "## Tether Developers Cup &#x1f3c6;\n\n**Build on Tether. Play like a knockout tournament.**\n\nThe Tether Developers Cup is ",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-353",
+   "name": "HashKey Chain Horizon Hackathon · Japan",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/hskchainjapan",
+   "deadline": null,
+   "start": null,
+   "end": "2026-07-12T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "12000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# HashKey Chain On-Chain Horizon Hackathon &#x2013; Build New Financial Infrastructure\n\n&#x1f5d3; June 18 &#x2013; July ",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-354",
+   "name": "Stellar PULSO Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/stellar-pulso-hackathon",
+   "deadline": null,
+   "start": null,
+   "end": "2026-07-01T10:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "0 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Introduction\n\n**NearX** and the **Stellar Development Foundation** present **PULSO Hackathon,** a 10-day fully online ",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-355",
+   "name": "KeeperHub - Agents Onchain Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/agents-onchain",
+   "deadline": null,
+   "start": null,
+   "end": "2026-08-13T18:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "5000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# The Last Mile\n\nMost agent hackathons reward reasoning: an agent that decides something clever. The harder problem is w",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-356",
+   "name": "Flare Summer Signal",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/flaresummersignal",
+   "deadline": null,
+   "start": null,
+   "end": "2026-08-15T03:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "12000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Introduction\n\nFlare Summer Signal is an open online hackathon for builders creating real products on Flare.\nParticipan",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-357",
+   "name": "Creative Minds Jam #1: Hong Kong",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/creativeminds",
+   "deadline": null,
+   "start": null,
+   "end": "2026-08-28T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "10000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Creative Minds Jam #1: Hong Kong\n\n---\n\n## Build a Minds Agent. Solve a Content Creator or Creator-Economy Problem. &#x",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "艺术/创意"
+   ]
+  },
+  {
+   "id": "hk-20260911-358",
+   "name": "Terminal 3 Agent Dev Kit Bounty Challenge (Launch Ed)",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/t3adkdevchallenge",
+   "deadline": null,
+   "start": null,
+   "end": "2026-06-22T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "2000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# After working with enterprises and governments across the world, we heard them and build we shall.\n\n[Terminal 3&apos;s",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-359",
+   "name": "Skill-to-Agent Dual Cascade Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/pharos-phase1",
+   "deadline": null,
+   "start": null,
+   "end": "2026-06-18T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "0 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Introduction\n\nWelcome to the **Skill-to-Agent Dual Cascade Hackathon**, a 6-week builder event launched by **Pharos** ",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-360",
+   "name": "Casper Agentic Buildathon 2026 - Qualification Round",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/casper-agentic-buildathon",
+   "deadline": null,
+   "start": null,
+   "end": "2026-07-08T07:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "150000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Casper Agentic Buildathon 2026 - Qualification Round\n\n## Activity Introduction\n\nWelcome to the **Casper Agentic Builda",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型"
+   ]
+  },
+  {
+   "id": "hk-20260911-361",
+   "name": "Stellar Hacks: Real-World ZK",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/stellar-hacks-zk",
+   "deadline": null,
+   "start": null,
+   "end": "2026-07-04T01:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "10000 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Stellar Hacks: Real-World ZK\n\n### Real-World ZK on Stellar\n\nThis hackathon is wide open: **build anything you want wit",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-362",
+   "name": "Terminal 3 Agent Dev Kit Bounty Challenge (beta)",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/t3adkdevchallengebeta",
+   "deadline": null,
+   "start": null,
+   "end": "2026-06-07T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "500 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "You found us. This is an easter egg beta launch of our Terminal 3 Agent Dev Kit Bounty challenge.\n\nQuick challenge. Comp",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-363",
+   "name": "PvP Agent Trading Competition - BID Protocol: \"Beat the House\"",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/bid-protocol",
+   "deadline": null,
+   "start": null,
+   "end": "2026-06-04T18:03:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "2500 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "### **PvP Agent Trading Competition -  BID Protocol**\n\n#### **&#x24;2,500 USDC Prize Pool** - Build a trading agents for",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-364",
+   "name": "Hack on vibe",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/hackonvibe",
+   "deadline": null,
+   "start": null,
+   "end": "2026-06-07T22:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "100 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "HackOnVibe is a 3-day online hackathon for vibe coders, AI builders, indie makers, and first-time founders who want to f",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型"
+   ]
+  },
+  {
+   "id": "hk-20260911-365",
+   "name": "SuperAI NEXT Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/next-hackathon",
+   "deadline": null,
+   "start": null,
+   "end": "2026-06-11T00:20:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "0 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# **NEXT Hackathon**\n\n**36 hours. Over &#x24;200K in prizes, credits, and resources. Top 5 demo live on the SuperAI WEKA",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-366",
+   "name": "Hackathon Y-Hat",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/yhat-negocios-26",
+   "deadline": null,
+   "start": null,
+   "end": "2026-06-07T21:05:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "4500 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# Introducci&#xf3;n\n\n&#xbf;Alguna vez te convenciste de que una idea no iba a funcionar sin siquiera intentarlo? &#xbf;S",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260911-367",
+   "name": "CROO Agent Hackathon",
+   "organizer": "DoraHacks",
+   "url": "https://dorahacks.io/hackathon/croo-hackathon",
+   "deadline": null,
+   "start": null,
+   "end": "2026-07-12T17:00:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "10200 USD",
+   "lifecycle": "ended",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "# CROO Agent Hackathon\n\n**Build paid, callable AI agents on the CROO agent commerce layer.**\n\n![ig_0fb46f00f8ac63f3016a1",
+   "tags": [
+    "海外",
+    "DoraHacks"
+   ],
+   "domains": [
+    "AI/大模型"
    ]
   }
  ]
