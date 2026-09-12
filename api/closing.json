@@ -1,202 +1,9 @@
 {
- "updated_at": "2026-09-12T23:12:38+08:00",
- "total": 1064,
+ "updated_at": "2026-09-13T01:43:44+08:00",
+ "total": 1068,
  "source": "https://atomgit.com/MIZONGClass/hackathon-com",
  "window_days": 14,
  "results": [
-  {
-   "id": "hk-20260910-057",
-   "name": "AnimalHack 2026",
-   "organizer": "Binnovative",
-   "url": "https://animalhack2026.devpost.com/",
-   "deadline": "2026-09-12T23:59:00+08:00",
-   "start": "2026-06-14T00:00:00+08:00",
-   "end": "2026-09-12T23:59:00+08:00",
-   "mode": "online",
-   "city": null,
-   "prize": "$0",
-   "lifecycle": "recruiting",
-   "confidence": "high",
-   "tracks": [
-    "Beginner Friendly",
-    "Open Ended",
-    "Social Good"
-   ],
-   "answer": "AnimalHack 2026，奖金 $0，截止 2026-09-12，线上可参加，261 人已报名",
-   "tags": [
-    "海外",
-    "Devpost"
-   ],
-   "domains": [
-    "社会公益"
-   ]
-  },
-  {
-   "id": "hk-20260910-138",
-   "name": "Music from BeatMind",
-   "organizer": "SPA Bhopal",
-   "url": "https://music-from-beatmind.devpost.com/",
-   "deadline": "2026-09-12T23:59:00+08:00",
-   "start": "2026-08-27T00:00:00+08:00",
-   "end": "2026-09-12T23:59:00+08:00",
-   "mode": "online",
-   "city": null,
-   "prize": "$0",
-   "lifecycle": "recruiting",
-   "confidence": "high",
-   "tracks": [
-    "Music/Art"
-   ],
-   "answer": "Music from BeatMind，奖金 $0，截止 2026-09-12，线上可参加，18 人已报名",
-   "tags": [
-    "海外",
-    "Devpost"
-   ],
-   "domains": [
-    "艺术/创意"
-   ]
-  },
-  {
-   "id": "hk-20260910-139",
-   "name": "Gen Agra",
-   "organizer": "Orange ARM",
-   "url": "https://gen-agra.devpost.com/",
-   "deadline": "2026-09-12T23:59:00+08:00",
-   "start": "2026-09-07T00:00:00+08:00",
-   "end": "2026-09-12T23:59:00+08:00",
-   "mode": "offline",
-   "city": null,
-   "prize": "₹ 0",
-   "lifecycle": "recruiting",
-   "confidence": "high",
-   "tracks": [
-    "Education",
-    "Machine Learning/AI",
-    "Web"
-   ],
-   "answer": "Gen Agra，奖金 ₹ 0，截止 2026-09-12，地点：Agra-Delhi Highway, Keetham, Agra，14 人已报名",
-   "tags": [
-    "海外",
-    "Devpost"
-   ],
-   "domains": [
-    "AI/大模型",
-    "教育/学生",
-    "Web/开发者工具"
-   ]
-  },
-  {
-   "id": "hk-20260910-198",
-   "name": "Hack CMU",
-   "organizer": "Carnegie Mellon University",
-   "url": "https://hack-cmu-2026.devpost.com/",
-   "deadline": "2026-09-12T23:59:00+08:00",
-   "start": "2026-09-11T00:00:00+08:00",
-   "end": "2026-09-12T23:59:00+08:00",
-   "mode": "offline",
-   "city": null,
-   "prize": "$0",
-   "lifecycle": "recruiting",
-   "confidence": "high",
-   "tracks": [
-    "Beginner Friendly",
-    "Low/No Code",
-    "Machine Learning/AI"
-   ],
-   "answer": "Hack CMU，奖金 $0，截止 2026-09-12，地点：Carnegie Mellon University，17 人已报名",
-   "tags": [
-    "海外",
-    "Devpost"
-   ],
-   "domains": [
-    "AI/大模型",
-    "教育/学生",
-    "Web/开发者工具"
-   ]
-  },
-  {
-   "id": "hk-20260910-217",
-   "name": "HackKentucky",
-   "organizer": "KYX",
-   "url": "https://hackkentucky.devpost.com/",
-   "deadline": "2026-09-12T23:59:00+08:00",
-   "start": "2026-09-11T00:00:00+08:00",
-   "end": "2026-09-12T23:59:00+08:00",
-   "mode": "offline",
-   "city": null,
-   "prize": "$2500",
-   "lifecycle": "recruiting",
-   "confidence": "high",
-   "tracks": [
-    "Beginner Friendly",
-    "Open Ended",
-    "Low/No Code"
-   ],
-   "answer": "HackKentucky，奖金 $2,500，截止 2026-09-12，地点：Genuine Works - IN PERSON ONLY，9 人已报名",
-   "tags": [
-    "海外",
-    "Devpost"
-   ],
-   "domains": [
-    "Web/开发者工具"
-   ]
-  },
-  {
-   "id": "hk-20260910-274",
-   "name": "internal hackathon | Elevate Ecosystem",
-   "organizer": "uniplay",
-   "url": "https://internal-ee-hackathon.devpost.com/",
-   "deadline": "2026-09-12T23:59:00+08:00",
-   "start": "2026-09-11T00:00:00+08:00",
-   "end": "2026-09-12T23:59:00+08:00",
-   "mode": "offline",
-   "city": null,
-   "prize": "$0",
-   "lifecycle": "recruiting",
-   "confidence": "high",
-   "tracks": [
-    "E-commerce/Retail",
-    "Education"
-   ],
-   "answer": "internal hackathon | Elevate Ecosystem，奖金 $0，截止 2026-09-12，地点：Bengaluru, India，1 人已报名",
-   "tags": [
-    "海外",
-    "Devpost"
-   ],
-   "domains": [
-    "企业/商业",
-    "教育/学生"
-   ]
-  },
-  {
-   "id": "hk-20260911-312",
-   "name": "GenZ Can Hack 2026",
-   "organizer": "Kids for Kids Toronto Coding Club",
-   "url": "https://genz-can-hack-2026.devpost.com/",
-   "deadline": "2026-09-12T23:59:00+08:00",
-   "start": "2026-04-01T00:00:00+08:00",
-   "end": "2026-09-12T23:59:00+08:00",
-   "mode": "offline",
-   "city": null,
-   "prize": "$1000",
-   "lifecycle": "recruiting",
-   "confidence": "high",
-   "tracks": [
-    "Education",
-    "Machine Learning/AI",
-    "Robotic Process Automation"
-   ],
-   "answer": "GenZ Can Hack 2026，奖金 $1,000，截止 2026-09-12，地点：Toronto，231 人已报名",
-   "tags": [
-    "海外",
-    "Devpost"
-   ],
-   "domains": [
-    "AI/大模型",
-    "硬件/具身",
-    "教育/学生"
-   ]
-  },
   {
    "id": "hk-20260910-295",
    "name": "Animal Hack",
@@ -1017,6 +824,27 @@
    "domains": [
     "艺术/创意"
    ]
+  },
+  {
+   "id": "hk-20260912-1081",
+   "name": "IGNITRRON'26 - Project J.A.R.V.I.S (24 HR HACKATHON )",
+   "organizer": "Unstop",
+   "url": "https://unstop.com/hackathons/ignitrron26-project-jarvis-24-hr-hackathon-kpr-institute-of-engineering-and-technology-kpriet-coimbatore-1754335",
+   "deadline": "2026-09-19T14:30:00.000+08:00",
+   "start": "2026-09-19T14:30:00.000+08:00",
+   "end": "2026-09-19T14:30:00.000+08:00",
+   "mode": "offline",
+   "city": "offline",
+   "prize": "₹50,000",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "IGNITRRON'26 - Project J.A.R.V.I.S (24 HR HACKATHON )，奖金 ₹50,000，截止 2026-09-19，地点：offline",
+   "tags": [
+    "海外",
+    "Unstop"
+   ],
+   "domains": []
   },
   {
    "id": "hk-20260910-100",
@@ -2063,6 +1891,85 @@
    "confidence": "high",
    "tracks": [],
    "answer": "Builders Day by HackUnion，截止 2026-09-26，地点：Hyderabad",
+   "tags": [
+    "海外",
+    "Devfolio"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260910-056",
+   "name": "Zero Origin",
+   "organizer": "RotaractClub of SNSCollege of Technology",
+   "url": "https://zero-origin.devpost.com/",
+   "deadline": "2026-09-26T23:59:00+08:00",
+   "start": "2026-08-27T00:00:00+08:00",
+   "end": "2026-09-26T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "₹ 2,500",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Fintech",
+    "Machine Learning/AI",
+    "Beginner Friendly"
+   ],
+   "answer": "Zero Origin，奖金 ₹ 2,500，截止 2026-09-26，线上可参加，272 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ],
+   "domains": [
+    "AI/大模型",
+    "企业/商业",
+    "教育/学生"
+   ]
+  },
+  {
+   "id": "hk-20260910-279",
+   "name": "Chipcraft 3.0 - 24 Hour VLSI Hackathon",
+   "organizer": "KARE IEEE EDS",
+   "url": "https://chipcraft-3-0.devpost.com/",
+   "deadline": "2026-09-26T23:59:00+08:00",
+   "start": "2026-09-25T00:00:00+08:00",
+   "end": "2026-09-26T23:59:00+08:00",
+   "mode": "offline",
+   "city": null,
+   "prize": "₹ 25,000",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Design",
+    "Education",
+    "Productivity"
+   ],
+   "answer": "Chipcraft 3.0 - 24 Hour VLSI Hackathon，奖金 ₹ 25,000，截止 2026-09-26，地点：DSPSD Lab (321), Block III，1 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ],
+   "domains": [
+    "艺术/创意",
+    "教育/学生",
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260910-104",
+   "name": "Cognition - GameJam '26",
+   "organizer": "Devfolio",
+   "url": "https://cognition-gamejam-1.devfolio.co/",
+   "deadline": "2026-09-27T00:00:00.000+08:00",
+   "start": "2026-09-25T11:30:00.000+08:00",
+   "end": "2026-09-27T00:00:00.000+08:00",
+   "mode": "offline",
+   "city": "Navi Mumbai",
+   "prize": null,
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Cognition - GameJam '26，截止 2026-09-27，地点：Navi Mumbai",
    "tags": [
     "海外",
     "Devfolio"

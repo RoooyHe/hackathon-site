@@ -1,0 +1,6 @@
+# 黑客松.com robots.txt
+# 人看页面全放行；机器读数据走 api/（同源）
+User-agent: *
+Allow: /
+
+Sitemap: https://xn--ubtw9y6z8b.com/sitemap.xml

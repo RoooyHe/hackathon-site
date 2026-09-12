@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-09-12T23:12:38+08:00",
- "total": 1064,
+ "updated_at": "2026-09-13T01:43:44+08:00",
+ "total": 1068,
  "source": "https://atomgit.com/MIZONGClass/hackathon-com",
  "results": [
   {
@@ -25239,6 +25239,90 @@
     "AI/大模型",
     "艺术/创意"
    ]
+  },
+  {
+   "id": "hk-20260912-1079",
+   "name": "Kurukshetra CTF",
+   "organizer": "Unstop",
+   "url": "https://unstop.com/hackathons/kurukshetra-ctf-pimpri-chinchwad-college-of-engineering-pccoe-pune-1754908",
+   "deadline": "2026-10-11T20:30:00.000+08:00",
+   "start": "2026-10-11T20:30:00.000+08:00",
+   "end": "2026-10-11T20:30:00.000+08:00",
+   "mode": "offline",
+   "city": "offline",
+   "prize": "₹20,000",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Kurukshetra CTF，奖金 ₹20,000，截止 2026-10-11，地点：offline",
+   "tags": [
+    "海外",
+    "Unstop"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260912-1080",
+   "name": "INNOVA X 2K26 Global Online Hackathon",
+   "organizer": "Unstop",
+   "url": "https://unstop.com/hackathons/innova-x-2k26-global-online-hackathon-shree-venkateshwara-hi-tech-engineering-college-1754160",
+   "deadline": "2026-10-08T02:26:00.000+08:00",
+   "start": "2026-10-08T02:26:00.000+08:00",
+   "end": "2026-10-08T02:26:00.000+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": null,
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "INNOVA X 2K26 Global Online Hackathon，截止 2026-10-08，线上可参加",
+   "tags": [
+    "海外",
+    "Unstop"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260912-1081",
+   "name": "IGNITRRON'26 - Project J.A.R.V.I.S (24 HR HACKATHON )",
+   "organizer": "Unstop",
+   "url": "https://unstop.com/hackathons/ignitrron26-project-jarvis-24-hr-hackathon-kpr-institute-of-engineering-and-technology-kpriet-coimbatore-1754335",
+   "deadline": "2026-09-19T14:30:00.000+08:00",
+   "start": "2026-09-19T14:30:00.000+08:00",
+   "end": "2026-09-19T14:30:00.000+08:00",
+   "mode": "offline",
+   "city": "offline",
+   "prize": "₹50,000",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "IGNITRRON'26 - Project J.A.R.V.I.S (24 HR HACKATHON )，奖金 ₹50,000，截止 2026-09-19，地点：offline",
+   "tags": [
+    "海外",
+    "Unstop"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260912-1082",
+   "name": "Data Analytics Hackathon",
+   "organizer": "Unstop",
+   "url": "https://unstop.com/hackathons/data-analytics-hackathon-gradient-learnings-1754636",
+   "deadline": "2026-09-28T02:29:00.000+08:00",
+   "start": "2026-09-28T02:29:00.000+08:00",
+   "end": "2026-09-28T02:29:00.000+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "₹59,500",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Data Analytics Hackathon，奖金 ₹59,500，截止 2026-09-28，线上可参加",
+   "tags": [
+    "海外",
+    "Unstop"
+   ],
+   "domains": []
   }
  ]
 }
