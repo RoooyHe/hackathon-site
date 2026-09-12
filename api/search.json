@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-09-11T20:14:20+08:00",
- "total": 1055,
+ "updated_at": "2026-09-12T23:12:38+08:00",
+ "total": 1064,
  "source": "https://atomgit.com/MIZONGClass/hackathon-com",
  "results": [
   {
@@ -25036,6 +25036,208 @@
    "domains": [
     "区块链/Web3",
     "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260912-1070",
+   "name": "Agenticthon 2026 – AI & Agentic Technology Hackathon",
+   "organizer": "Unstop",
+   "url": "https://unstop.com/hackathons/agenticthon-2026-ai-agentic-technology-hackathon-mahendra-engineering-college-mec-namakkal-1754530",
+   "deadline": "2026-09-22T02:30:00.000+08:00",
+   "start": "2026-09-22T02:30:00.000+08:00",
+   "end": "2026-09-22T02:30:00.000+08:00",
+   "mode": "offline",
+   "city": "offline",
+   "prize": "₹12,000",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Agenticthon 2026 – AI & Agentic Technology Hackathon，奖金 ₹12,000，截止 2026-09-22，地点：offline",
+   "tags": [
+    "海外",
+    "Unstop"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260912-1071",
+   "name": "Build for Billions",
+   "organizer": "Unstop",
+   "url": "https://unstop.com/hackathons/build-for-billions-nitk-surathkal-1754386",
+   "deadline": "2026-09-25T02:29:00.000+08:00",
+   "start": "2026-09-25T02:29:00.000+08:00",
+   "end": "2026-09-25T02:29:00.000+08:00",
+   "mode": "offline",
+   "city": "offline",
+   "prize": "₹1,00,000",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Build for Billions，奖金 ₹1,00,000，截止 2026-09-25，地点：offline",
+   "tags": [
+    "海外",
+    "Unstop"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260912-1072",
+   "name": "ACM Marketsphere 2026",
+   "organizer": "Unstop",
+   "url": "https://unstop.com/hackathons/acm-marketsphere-2026-rv-college-of-engineering-rvce-bangalore-1752632",
+   "deadline": "2026-09-26T18:30:00.000+08:00",
+   "start": "2026-09-26T18:30:00.000+08:00",
+   "end": "2026-09-26T18:30:00.000+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "₹20,000",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "ACM Marketsphere 2026，奖金 ₹20,000，截止 2026-09-26，线上可参加",
+   "tags": [
+    "海外",
+    "Unstop"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260912-1073",
+   "name": "36-Hour Hackathon",
+   "organizer": "Unstop",
+   "url": "https://unstop.com/hackathons/36-hour-hackathon-vibrant-2026-gl-bajaj-institute-of-management-and-research-1754364",
+   "deadline": "2026-10-06T02:30:00.000+08:00",
+   "start": "2026-10-06T02:30:00.000+08:00",
+   "end": "2026-10-06T02:30:00.000+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": null,
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "36-Hour Hackathon，截止 2026-10-06，线上可参加",
+   "tags": [
+    "海外",
+    "Unstop"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260912-1074",
+   "name": "PARANOVA",
+   "organizer": "Unstop",
+   "url": "https://unstop.com/hackathons/paranova-college-of-engineering-kidangoor-1750908",
+   "deadline": "2026-09-14T02:30:00.000+08:00",
+   "start": "2026-09-14T02:30:00.000+08:00",
+   "end": "2026-09-14T02:30:00.000+08:00",
+   "mode": "offline",
+   "city": "offline",
+   "prize": null,
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "PARANOVA，截止 2026-09-14，地点：offline",
+   "tags": [
+    "海外",
+    "Unstop"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260912-1075",
+   "name": "Navonmesh 26 - A National Level Hackathon (In Collaboration with Qualcomm)",
+   "organizer": "Unstop",
+   "url": "https://unstop.com/hackathons/navonmesh-26-a-national-level-hackathon-shri-shankaracharya-institute-of-professional-management-and-technolo-1748402",
+   "deadline": "2026-11-03T00:35:00.000+08:00",
+   "start": "2026-11-03T00:35:00.000+08:00",
+   "end": "2026-11-03T00:35:00.000+08:00",
+   "mode": "offline",
+   "city": "offline",
+   "prize": "₹2,75,000",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Navonmesh 26 - A National Level Hackathon (In Collaboration with Qualcomm)，奖金 ₹2,75,000，截止 2026-11-03，地点：offline",
+   "tags": [
+    "海外",
+    "Unstop"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260912-1076",
+   "name": "Grand Innovation Challenge",
+   "organizer": "Devfolio",
+   "url": "https://grand-innovation-challenge.devfolio.co/",
+   "deadline": "2026-10-03T17:30:00.000+08:00",
+   "start": "2026-10-03T10:30:00.000+08:00",
+   "end": "2026-10-03T17:30:00.000+08:00",
+   "mode": "offline",
+   "city": "Digdoh",
+   "prize": null,
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Grand Innovation Challenge，截止 2026-10-03，地点：Digdoh",
+   "tags": [
+    "海外",
+    "Devfolio"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260912-1077",
+   "name": "NBA 深度赛场数据 Agent 黑客松（珠海&澳门）",
+   "organizer": "亚马逊云科技 User Group × NBA",
+   "url": "https://mp.weixin.qq.com/s/j77JpyL_-NIgLhRJpmDZsQ",
+   "deadline": "2026-09-23T23:59:00+08:00",
+   "start": "2026-10-10T00:00:00+08:00",
+   "end": "2026-10-11T23:59:00+08:00",
+   "mode": "hybrid",
+   "city": "珠海/澳门",
+   "prize": "¥150000+",
+   "lifecycle": "recruiting",
+   "confidence": "medium",
+   "tracks": [
+    "AI Agent",
+    "数据可视化",
+    "体育科技"
+   ],
+   "answer": "NBA深度赛场数据Agent黑客松，珠海&澳门12小时极限赛（10月10-11日），9月23日截止报名，奖池超15万元，2-3人组队120席报满即止",
+   "tags": [
+    "AI Agent",
+    "NBA",
+    "数据可视化"
+   ],
+   "domains": [
+    "AI/大模型",
+    "游戏"
+   ]
+  },
+  {
+   "id": "hk-20260912-1078",
+   "name": "攻壳机动队主题黑客松（深圳站）",
+   "organizer": "进化图谱 EvoMap × 去探索",
+   "url": "https://mp.weixin.qq.com/s/qSuOvqP9BuY0hkoC-techA",
+   "deadline": null,
+   "start": null,
+   "end": null,
+   "mode": "offline",
+   "city": "深圳",
+   "prize": null,
+   "lifecycle": "unknown",
+   "confidence": "medium",
+   "tracks": [
+    "AI Agent"
+   ],
+   "answer": "攻壳机动队主题黑客松登陆深圳：500位创造者、96小时、四大赛道，在“新港市”造出AI新生命；日期与报名方式待官方补充",
+   "tags": [
+    "AI Agent",
+    "创意"
+   ],
+   "domains": [
+    "AI/大模型",
+    "艺术/创意"
    ]
   }
  ]

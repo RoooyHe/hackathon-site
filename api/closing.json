@@ -1,90 +1,9 @@
 {
- "updated_at": "2026-09-11T20:14:20+08:00",
- "total": 1055,
+ "updated_at": "2026-09-12T23:12:38+08:00",
+ "total": 1064,
  "source": "https://atomgit.com/MIZONGClass/hackathon-com",
  "window_days": 14,
  "results": [
-  {
-   "id": "hk-20260910-008",
-   "name": "NAPAI Agentic AI 校园落地创新应用竞赛 × TAAI 2026",
-   "organizer": "教育部前瞻 AI 人培计划（NAPAI），承办：国立中央大学资工系、国立台北大学资管所",
-   "url": "https://napaincu.github.io/aaic2026/",
-   "deadline": "2026-09-11T23:59:00+08:00",
-   "start": "2026-08-28T00:00:00+08:00",
-   "end": "2026-11-21T23:59:00+08:00",
-   "mode": "hybrid",
-   "city": null,
-   "prize": null,
-   "lifecycle": "recruiting",
-   "confidence": "high",
-   "tracks": [
-    "Agentic AI",
-    "校园/产业场景落地"
-   ],
-   "answer": "NAPAI Agentic AI 校园竞赛，报名2026-09-11截止，组队2-5人，决赛11月21日于 TAAI 2026 现场 Demo",
-   "tags": [
-    "AI",
-    "Agent",
-    "高校",
-    "Agentic"
-   ],
-   "domains": [
-    "AI/大模型",
-    "教育/学生"
-   ]
-  },
-  {
-   "id": "hk-20260910-068",
-   "name": "CSH Social Impact Ideathon",
-   "organizer": "CyberSyntax Hub",
-   "url": "https://csh-social-impact-ideathon.devpost.com/",
-   "deadline": "2026-09-11T23:59:00+08:00",
-   "start": "2026-08-31T00:00:00+08:00",
-   "end": "2026-09-11T23:59:00+08:00",
-   "mode": "online",
-   "city": null,
-   "prize": "$0",
-   "lifecycle": "recruiting",
-   "confidence": "high",
-   "tracks": [
-    "Low/No Code",
-    "Open Ended",
-    "Social Good"
-   ],
-   "answer": "CSH Social Impact Ideathon，奖金 $0，截止 2026-09-11，线上可参加，98 人已报名",
-   "tags": [
-    "海外",
-    "Devpost"
-   ],
-   "domains": [
-    "社会公益",
-    "Web/开发者工具"
-   ]
-  },
-  {
-   "id": "hk-20260910-293",
-   "name": "Hack the Track",
-   "organizer": "Hack Club 社区",
-   "url": "https://www.hackthetrack.org/",
-   "deadline": "2026-09-12T01:00:00.000+08:00",
-   "start": "2026-09-12T01:00:00.000+08:00",
-   "end": "2026-09-13T03:00:00.000+08:00",
-   "mode": "offline",
-   "city": "Prospect, Kentucky",
-   "prize": null,
-   "lifecycle": "recruiting",
-   "confidence": "high",
-   "tracks": [],
-   "answer": "Hack the Track，结束 2026-09-13，地点：Prospect, Kentucky，面向高中生（Hack Club 社区）",
-   "tags": [
-    "海外",
-    "HackClub",
-    "学生"
-   ],
-   "domains": [
-    "教育/学生"
-   ]
-  },
   {
    "id": "hk-20260910-057",
    "name": "AnimalHack 2026",
@@ -558,6 +477,27 @@
     "健康/医疗",
     "教育/学生"
    ]
+  },
+  {
+   "id": "hk-20260912-1074",
+   "name": "PARANOVA",
+   "organizer": "Unstop",
+   "url": "https://unstop.com/hackathons/paranova-college-of-engineering-kidangoor-1750908",
+   "deadline": "2026-09-14T02:30:00.000+08:00",
+   "start": "2026-09-14T02:30:00.000+08:00",
+   "end": "2026-09-14T02:30:00.000+08:00",
+   "mode": "offline",
+   "city": "offline",
+   "prize": null,
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "PARANOVA，截止 2026-09-14，地点：offline",
+   "tags": [
+    "海外",
+    "Unstop"
+   ],
+   "domains": []
   },
   {
    "id": "hk-20260910-093",
@@ -1655,6 +1595,27 @@
    ]
   },
   {
+   "id": "hk-20260912-1070",
+   "name": "Agenticthon 2026 – AI & Agentic Technology Hackathon",
+   "organizer": "Unstop",
+   "url": "https://unstop.com/hackathons/agenticthon-2026-ai-agentic-technology-hackathon-mahendra-engineering-college-mec-namakkal-1754530",
+   "deadline": "2026-09-22T02:30:00.000+08:00",
+   "start": "2026-09-22T02:30:00.000+08:00",
+   "end": "2026-09-22T02:30:00.000+08:00",
+   "mode": "offline",
+   "city": "offline",
+   "prize": "₹12,000",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Agenticthon 2026 – AI & Agentic Technology Hackathon，奖金 ₹12,000，截止 2026-09-22，地点：offline",
+   "tags": [
+    "海外",
+    "Unstop"
+   ],
+   "domains": []
+  },
+  {
    "id": "hk-20260910-105",
    "name": "Binary Hacks 4.0",
    "organizer": "Devfolio",
@@ -1756,6 +1717,35 @@
    ]
   },
   {
+   "id": "hk-20260912-1077",
+   "name": "NBA 深度赛场数据 Agent 黑客松（珠海&澳门）",
+   "organizer": "亚马逊云科技 User Group × NBA",
+   "url": "https://mp.weixin.qq.com/s/j77JpyL_-NIgLhRJpmDZsQ",
+   "deadline": "2026-09-23T23:59:00+08:00",
+   "start": "2026-10-10T00:00:00+08:00",
+   "end": "2026-10-11T23:59:00+08:00",
+   "mode": "hybrid",
+   "city": "珠海/澳门",
+   "prize": "¥150000+",
+   "lifecycle": "recruiting",
+   "confidence": "medium",
+   "tracks": [
+    "AI Agent",
+    "数据可视化",
+    "体育科技"
+   ],
+   "answer": "NBA深度赛场数据Agent黑客松，珠海&澳门12小时极限赛（10月10-11日），9月23日截止报名，奖池超15万元，2-3人组队120席报满即止",
+   "tags": [
+    "AI Agent",
+    "NBA",
+    "数据可视化"
+   ],
+   "domains": [
+    "AI/大模型",
+    "游戏"
+   ]
+  },
+  {
    "id": "hk-20260911-318",
    "name": "Ideathon 2026 – Innovation for Impact",
    "organizer": "Unstop",
@@ -1807,6 +1797,27 @@
    ]
   },
   {
+   "id": "hk-20260912-1071",
+   "name": "Build for Billions",
+   "organizer": "Unstop",
+   "url": "https://unstop.com/hackathons/build-for-billions-nitk-surathkal-1754386",
+   "deadline": "2026-09-25T02:29:00.000+08:00",
+   "start": "2026-09-25T02:29:00.000+08:00",
+   "end": "2026-09-25T02:29:00.000+08:00",
+   "mode": "offline",
+   "city": "offline",
+   "prize": "₹1,00,000",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Build for Billions，奖金 ₹1,00,000，截止 2026-09-25，地点：offline",
+   "tags": [
+    "海外",
+    "Unstop"
+   ],
+   "domains": []
+  },
+  {
    "id": "hk-20260911-313",
    "name": "National Level Hackathon",
    "organizer": "Unstop",
@@ -1849,6 +1860,214 @@
    "domains": [
     "AI/大模型"
    ]
+  },
+  {
+   "id": "hk-20260910-291",
+   "name": "MoonStone",
+   "organizer": "Hack Club 社区",
+   "url": "https://www.moonstone.org.cn",
+   "deadline": "2026-09-25T22:00:00.000+08:00",
+   "start": "2026-09-25T22:00:00.000+08:00",
+   "end": "2026-09-28T02:00:00.000+08:00",
+   "mode": "offline",
+   "city": "Shanghai, Shanghai",
+   "prize": null,
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "MoonStone，结束 2026-09-28，地点：Shanghai, Shanghai，面向高中生（Hack Club 社区）",
+   "tags": [
+    "海外",
+    "HackClub",
+    "学生"
+   ],
+   "domains": [
+    "教育/学生"
+   ]
+  },
+  {
+   "id": "hk-20260910-037",
+   "name": "Build with Gemini XPRIZE",
+   "organizer": "Google（Devpost）",
+   "url": "https://xprize.devpost.com",
+   "deadline": "2026-09-25T23:59:00+00:00",
+   "start": null,
+   "end": "2026-09-25T23:59:00+00:00",
+   "mode": "online",
+   "city": null,
+   "prize": "$2,000,000",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "AI 经营真实业务（90天真实营收）"
+   ],
+   "answer": "Build with Gemini XPRIZE，总奖金$200万，9月25日截止，用AI Agent经营真实业务90天",
+   "tags": [
+    "AI",
+    "Agent",
+    "海外",
+    "线上",
+    "Google",
+    "高额奖金"
+   ],
+   "domains": [
+    "AI/大模型"
+   ]
+  },
+  {
+   "id": "hk-20260910-079",
+   "name": "Practice to Create [Feedback To All Projects!]",
+   "organizer": "Jitjai Organization",
+   "url": "https://practicetocreate.devpost.com/",
+   "deadline": "2026-09-25T23:59:00+08:00",
+   "start": "2026-09-03T00:00:00+08:00",
+   "end": "2026-09-25T23:59:00+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "$0",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [
+    "Beginner Friendly",
+    "Low/No Code",
+    "Open Ended"
+   ],
+   "answer": "Practice to Create [Feedback To All Projects!]，奖金 $0，截止 2026-09-25，线上可参加，30 人已报名",
+   "tags": [
+    "海外",
+    "Devpost"
+   ],
+   "domains": [
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260911-319",
+   "name": "CodeClash 1.0",
+   "organizer": "Unstop",
+   "url": "https://unstop.com/hackathons/codeclash-10-hackkro-1751296",
+   "deadline": "2026-09-26T02:29:00.000+08:00",
+   "start": "2026-09-26T02:29:00.000+08:00",
+   "end": "2026-09-26T02:29:00.000+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "₹3,700",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "CodeClash 1.0，奖金 ₹3,700，截止 2026-09-26，线上可参加",
+   "tags": [
+    "海外",
+    "Unstop"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260910-113",
+   "name": "GlitchFiesta",
+   "organizer": "Devfolio",
+   "url": "https://glitchfiesta2026.devfolio.co/",
+   "deadline": "2026-09-26T02:30:00.000+08:00",
+   "start": "2026-09-26T02:30:00.000+08:00",
+   "end": "2026-09-26T02:30:00.000+08:00",
+   "mode": "offline",
+   "city": "Kanpur",
+   "prize": null,
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "GlitchFiesta，截止 2026-09-26，地点：Kanpur",
+   "tags": [
+    "海外",
+    "Devfolio"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260910-103",
+   "name": "WebCraft24",
+   "organizer": "Devfolio",
+   "url": "https://webcraft24.devfolio.co/",
+   "deadline": "2026-09-26T09:30:00.000+08:00",
+   "start": "2026-09-25T09:30:00.000+08:00",
+   "end": "2026-09-26T09:30:00.000+08:00",
+   "mode": "offline",
+   "city": "Greater Noida",
+   "prize": null,
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "WebCraft24，截止 2026-09-26，地点：Greater Noida",
+   "tags": [
+    "海外",
+    "Devfolio"
+   ],
+   "domains": [
+    "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20260912-1072",
+   "name": "ACM Marketsphere 2026",
+   "organizer": "Unstop",
+   "url": "https://unstop.com/hackathons/acm-marketsphere-2026-rv-college-of-engineering-rvce-bangalore-1752632",
+   "deadline": "2026-09-26T18:30:00.000+08:00",
+   "start": "2026-09-26T18:30:00.000+08:00",
+   "end": "2026-09-26T18:30:00.000+08:00",
+   "mode": "online",
+   "city": null,
+   "prize": "₹20,000",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "ACM Marketsphere 2026，奖金 ₹20,000，截止 2026-09-26，线上可参加",
+   "tags": [
+    "海外",
+    "Unstop"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260910-095",
+   "name": "Ideation'26",
+   "organizer": "Unstop",
+   "url": "https://unstop.com/hackathons/ideation26-sies-graduate-school-of-technology-navi-mumbai-maharashtra-1749736",
+   "deadline": "2026-09-26T19:32:06.000+08:00",
+   "start": "2026-09-26T19:32:06.000+08:00",
+   "end": "2026-09-26T19:32:06.000+08:00",
+   "mode": "offline",
+   "city": "offline",
+   "prize": "₹30,000",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Ideation'26，奖金 ₹30,000，截止 2026-09-26，地点：offline",
+   "tags": [
+    "海外",
+    "Unstop"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260910-109",
+   "name": "Builders Day by HackUnion",
+   "organizer": "Devfolio",
+   "url": "https://builders-day-hackunion.devfolio.co/",
+   "deadline": "2026-09-26T21:30:00.000+08:00",
+   "start": "2026-09-26T11:30:00.000+08:00",
+   "end": "2026-09-26T21:30:00.000+08:00",
+   "mode": "offline",
+   "city": "Hyderabad",
+   "prize": null,
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "Builders Day by HackUnion，截止 2026-09-26，地点：Hyderabad",
+   "tags": [
+    "海外",
+    "Devfolio"
+   ],
+   "domains": []
   }
  ]
 }
