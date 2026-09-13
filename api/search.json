@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-09-13T01:43:44+08:00",
+ "updated_at": "2026-09-13T10:01:48+08:00",
  "total": 1068,
  "source": "https://atomgit.com/MIZONGClass/hackathon-com",
  "results": [
@@ -1103,7 +1103,7 @@
    "end": null,
    "mode": "online",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -1111,7 +1111,7 @@
     "Machine Learning/AI",
     "Web"
    ],
-   "answer": "Code for Humanity，奖金 $0，线上可参加，327 人已报名",
+   "answer": "Code for Humanity，线上可参加，327 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -1250,7 +1250,7 @@
    "end": "2026-09-12T23:59:00+08:00",
    "mode": "online",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -1258,7 +1258,7 @@
     "Open Ended",
     "Social Good"
    ],
-   "answer": "AnimalHack 2026，奖金 $0，截止 2026-09-12，线上可参加，261 人已报名",
+   "answer": "AnimalHack 2026，截止 2026-09-12，线上可参加，261 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -1277,7 +1277,7 @@
    "end": "2026-09-22T23:59:00+08:00",
    "mode": "online",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -1285,7 +1285,7 @@
     "Open Ended",
     "Productivity"
    ],
-   "answer": "BunnieX Hackathon，奖金 $0，截止 2026-09-22，线上可参加，261 人已报名",
+   "answer": "BunnieX Hackathon，截止 2026-09-22，线上可参加，261 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -1306,7 +1306,7 @@
    "end": "2026-09-20T23:59:00+08:00",
    "mode": "online",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -1314,7 +1314,7 @@
     "Machine Learning/AI",
     "Web"
    ],
-   "answer": "Evorozen Apex: NextGen AI Buildathon，奖金 $0，截止 2026-09-20，线上可参加，230 人已报名",
+   "answer": "Evorozen Apex: NextGen AI Buildathon，截止 2026-09-20，线上可参加，230 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -1335,7 +1335,7 @@
    "end": "2026-11-08T23:59:00+08:00",
    "mode": "online",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -1343,7 +1343,7 @@
     "Low/No Code",
     "Open Ended"
    ],
-   "answer": "DSH Hacks V2，奖金 $0，截止 2026-11-08，线上可参加，229 人已报名",
+   "answer": "DSH Hacks V2，截止 2026-11-08，线上可参加，229 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -1389,7 +1389,7 @@
    "end": null,
    "mode": "online",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -1397,7 +1397,7 @@
     "Machine Learning/AI",
     "Robotic Process Automation"
    ],
-   "answer": "Syntax Summit，奖金 $0，线上可参加，199 人已报名",
+   "answer": "Syntax Summit，线上可参加，199 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -1447,7 +1447,7 @@
    "end": "2026-09-09T23:59:00+08:00",
    "mode": "online",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -1455,7 +1455,7 @@
     "Fintech",
     "Productivity"
    ],
-   "answer": "Graphiques Innovation Challenge，奖金 $0，截止 2026-09-09，线上可参加，151 人已报名",
+   "answer": "Graphiques Innovation Challenge，截止 2026-09-09，线上可参加，151 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -1503,7 +1503,7 @@
    "end": "2026-09-28T23:59:00+08:00",
    "mode": "online",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -1511,7 +1511,7 @@
     "Machine Learning/AI",
     "Open Ended"
    ],
-   "answer": "LUMA Hackathon (September 20th - 28th)，奖金 $0，截止 2026-09-28，线上可参加，129 人已报名",
+   "answer": "LUMA Hackathon (September 20th - 28th)，截止 2026-09-28，线上可参加，129 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -1531,7 +1531,7 @@
    "end": "2026-09-16T23:59:00+08:00",
    "mode": "online",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -1539,7 +1539,7 @@
     "Machine Learning/AI",
     "Open Ended"
    ],
-   "answer": "GatewayGS Hackathon 2，奖金 $0，截止 2026-09-16，线上可参加，103 人已报名",
+   "answer": "GatewayGS Hackathon 2，截止 2026-09-16，线上可参加，103 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -1559,7 +1559,7 @@
    "end": "2026-09-11T23:59:00+08:00",
    "mode": "online",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -1567,7 +1567,7 @@
     "Open Ended",
     "Social Good"
    ],
-   "answer": "CSH Social Impact Ideathon，奖金 $0，截止 2026-09-11，线上可参加，98 人已报名",
+   "answer": "CSH Social Impact Ideathon，截止 2026-09-11，线上可参加，98 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -1613,7 +1613,7 @@
    "end": "2026-09-20T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "€0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -1621,7 +1621,7 @@
     "Machine Learning/AI",
     "Productivity"
    ],
-   "answer": "MunichTech EXPO，奖金 €0，截止 2026-09-20，地点：Munich, Germany，94 人已报名",
+   "answer": "MunichTech EXPO，截止 2026-09-20，地点：Munich, Germany，94 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -1669,7 +1669,7 @@
    "end": "2026-10-05T23:59:00+08:00",
    "mode": "online",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -1677,7 +1677,7 @@
     "Machine Learning/AI",
     "Social Good"
    ],
-   "answer": "ML Empowerment Build Challenge 3.0，奖金 $0，截止 2026-10-05，线上可参加，71 人已报名",
+   "answer": "ML Empowerment Build Challenge 3.0，截止 2026-10-05，线上可参加，71 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -1698,7 +1698,7 @@
    "end": "2026-09-13T23:59:00+08:00",
    "mode": "online",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -1706,7 +1706,7 @@
     "Low/No Code",
     "Machine Learning/AI"
    ],
-   "answer": "VentureFix，奖金 $0，截止 2026-09-13，线上可参加，60 人已报名",
+   "answer": "VentureFix，截止 2026-09-13，线上可参加，60 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -1727,7 +1727,7 @@
    "end": "2026-10-27T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -1735,7 +1735,7 @@
     "Machine Learning/AI",
     "Social Good"
    ],
-   "answer": "HTCJ × PROOF Aviation Futures Challenge，奖金 $0，截止 2026-10-27，地点：Boston Venture Week，58 人已报名",
+   "answer": "HTCJ × PROOF Aviation Futures Challenge，截止 2026-10-27，地点：Boston Venture Week，58 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -1757,7 +1757,7 @@
    "end": null,
    "mode": "online",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -1765,7 +1765,7 @@
     "Beginner Friendly",
     "Open Ended"
    ],
-   "answer": "InnovArt 2027: Art and Technology Hack Day，奖金 $0，线上可参加，53 人已报名",
+   "answer": "InnovArt 2027: Art and Technology Hack Day，线上可参加，53 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -1784,7 +1784,7 @@
    "end": "2026-09-10T23:59:00+08:00",
    "mode": "online",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -1792,7 +1792,7 @@
     "Blockchain",
     "Open Ended"
    ],
-   "answer": "UPAI-Hackdays，奖金 $0，截止 2026-09-10，线上可参加，43 人已报名",
+   "answer": "UPAI-Hackdays，截止 2026-09-10，线上可参加，43 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -1866,7 +1866,7 @@
    "end": "2026-09-25T23:59:00+08:00",
    "mode": "online",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -1874,7 +1874,7 @@
     "Low/No Code",
     "Open Ended"
    ],
-   "answer": "Practice to Create [Feedback To All Projects!]，奖金 $0，截止 2026-09-25，线上可参加，30 人已报名",
+   "answer": "Practice to Create [Feedback To All Projects!]，截止 2026-09-25，线上可参加，30 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -2063,12 +2063,12 @@
    "start": "2026-09-28T02:29:00.000+08:00",
    "end": "2026-09-28T02:29:00.000+08:00",
    "mode": "offline",
-   "city": "offline",
+   "city": null,
    "prize": "₹1,50,000",
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [],
-   "answer": "HackCelestial 3.0，奖金 ₹1,50,000，截止 2026-09-28，地点：offline",
+   "answer": "HackCelestial 3.0，奖金 ₹1,50,000，截止 2026-09-28",
    "tags": [
     "海外",
     "Unstop"
@@ -2084,12 +2084,12 @@
    "start": "2026-10-11T13:30:00.000+08:00",
    "end": "2026-10-11T13:30:00.000+08:00",
    "mode": "offline",
-   "city": "offline",
+   "city": null,
    "prize": "₹70,000",
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [],
-   "answer": "HackMatrix 5.0，奖金 ₹70,000，截止 2026-10-11，地点：offline",
+   "answer": "HackMatrix 5.0，奖金 ₹70,000，截止 2026-10-11",
    "tags": [
     "海外",
     "Unstop"
@@ -2105,12 +2105,12 @@
    "start": "2026-09-27T21:30:00.000+08:00",
    "end": "2026-09-27T21:30:00.000+08:00",
    "mode": "offline",
-   "city": "offline",
+   "city": null,
    "prize": "₹15,000",
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [],
-   "answer": "Global SDG & AI Hackathon 2026，奖金 ₹15,000，截止 2026-09-27，地点：offline",
+   "answer": "Global SDG & AI Hackathon 2026，奖金 ₹15,000，截止 2026-09-27",
    "tags": [
     "海外",
     "Unstop"
@@ -2129,12 +2129,12 @@
    "start": "2026-09-29T19:00:00.000+08:00",
    "end": "2026-09-29T19:00:00.000+08:00",
    "mode": "offline",
-   "city": "offline",
+   "city": null,
    "prize": "₹1,00,000",
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [],
-   "answer": "HackTheStack，奖金 ₹1,00,000，截止 2026-09-29，地点：offline",
+   "answer": "HackTheStack，奖金 ₹1,00,000，截止 2026-09-29",
    "tags": [
     "海外",
     "Unstop"
@@ -2150,12 +2150,12 @@
    "start": "2026-10-30T14:30:00.000+08:00",
    "end": "2026-10-30T14:30:00.000+08:00",
    "mode": "offline",
-   "city": "offline",
+   "city": null,
    "prize": "₹1,00,000",
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [],
-   "answer": "Quant-A-Maze 3.0，奖金 ₹1,00,000，截止 2026-10-30，地点：offline",
+   "answer": "Quant-A-Maze 3.0，奖金 ₹1,00,000，截止 2026-10-30",
    "tags": [
     "海外",
     "Unstop"
@@ -2194,12 +2194,12 @@
    "start": "2026-09-27T15:30:00.000+08:00",
    "end": "2026-09-27T15:30:00.000+08:00",
    "mode": "offline",
-   "city": "offline",
+   "city": null,
    "prize": "₹1,00,000",
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [],
-   "answer": "HackRonyX 2.0，奖金 ₹1,00,000，截止 2026-09-27，地点：offline",
+   "answer": "HackRonyX 2.0，奖金 ₹1,00,000，截止 2026-09-27",
    "tags": [
     "海外",
     "Unstop"
@@ -2215,12 +2215,12 @@
    "start": "2026-09-14T03:07:00.000+08:00",
    "end": "2026-09-14T03:07:00.000+08:00",
    "mode": "offline",
-   "city": "offline",
+   "city": null,
    "prize": "₹10,000",
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [],
-   "answer": "Renu Innovation Hackathon 2026，奖金 ₹10,000，截止 2026-09-14，地点：offline",
+   "answer": "Renu Innovation Hackathon 2026，奖金 ₹10,000，截止 2026-09-14",
    "tags": [
     "海外",
     "Unstop"
@@ -2236,12 +2236,12 @@
    "start": "2026-09-23T02:30:00.000+08:00",
    "end": "2026-09-23T02:30:00.000+08:00",
    "mode": "offline",
-   "city": "offline",
+   "city": null,
    "prize": "₹2,50,000",
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [],
-   "answer": "MST Blockchain x Newrro 24-Hour Buildathon，奖金 ₹2,50,000，截止 2026-09-23，地点：offline",
+   "answer": "MST Blockchain x Newrro 24-Hour Buildathon，奖金 ₹2,50,000，截止 2026-09-23",
    "tags": [
     "海外",
     "Unstop"
@@ -2259,12 +2259,12 @@
    "start": "2026-09-26T19:32:06.000+08:00",
    "end": "2026-09-26T19:32:06.000+08:00",
    "mode": "offline",
-   "city": "offline",
+   "city": null,
    "prize": "₹30,000",
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [],
-   "answer": "Ideation'26，奖金 ₹30,000，截止 2026-09-26，地点：offline",
+   "answer": "Ideation'26，奖金 ₹30,000，截止 2026-09-26",
    "tags": [
     "海外",
     "Unstop"
@@ -2280,12 +2280,12 @@
    "start": "2026-09-25T19:00:00.000+08:00",
    "end": "2026-09-25T19:00:00.000+08:00",
    "mode": "offline",
-   "city": "offline",
+   "city": null,
    "prize": "₹10,000",
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [],
-   "answer": "AI Skill Sprint 1.0，奖金 ₹10,000，截止 2026-09-25，地点：offline",
+   "answer": "AI Skill Sprint 1.0，奖金 ₹10,000，截止 2026-09-25",
    "tags": [
     "海外",
     "Unstop"
@@ -2324,12 +2324,12 @@
    "start": "2026-09-30T19:30:00.000+08:00",
    "end": "2026-09-30T19:30:00.000+08:00",
    "mode": "offline",
-   "city": "offline",
+   "city": null,
    "prize": "₹30,000",
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [],
-   "answer": "Startup Sprint Challenge 2026，奖金 ₹30,000，截止 2026-09-30，地点：offline",
+   "answer": "Startup Sprint Challenge 2026，奖金 ₹30,000，截止 2026-09-30",
    "tags": [
     "海外",
     "Unstop"
@@ -2368,12 +2368,12 @@
    "start": "2026-09-19T18:30:00.000+08:00",
    "end": "2026-09-19T18:30:00.000+08:00",
    "mode": "offline",
-   "city": "offline",
+   "city": null,
    "prize": "₹60,000",
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [],
-   "answer": "CONVERGENCE 2k26: 24Hr Hardware Hackathon，奖金 ₹60,000，截止 2026-09-19，地点：offline",
+   "answer": "CONVERGENCE 2k26: 24Hr Hardware Hackathon，奖金 ₹60,000，截止 2026-09-19",
    "tags": [
     "海外",
     "Unstop"
@@ -2391,12 +2391,12 @@
    "start": "2026-10-10T12:30:00.000+08:00",
    "end": "2026-10-10T12:30:00.000+08:00",
    "mode": "offline",
-   "city": "offline",
+   "city": null,
    "prize": "₹1,25,000",
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [],
-   "answer": "Agnitia 2026 : 36 Hours National Level Hackathon，奖金 ₹1,25,000，截止 2026-10-10，地点：offline",
+   "answer": "Agnitia 2026 : 36 Hours National Level Hackathon，奖金 ₹1,25,000，截止 2026-10-10",
    "tags": [
     "海外",
     "Unstop"
@@ -3159,13 +3159,13 @@
    "end": "2026-12-25T23:59:00+08:00",
    "mode": "online",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
     "Beginner Friendly"
    ],
-   "answer": "MCA 2026 projects，奖金 $0，截止 2026-12-25，线上可参加，19 人已报名",
+   "answer": "MCA 2026 projects，截止 2026-12-25，线上可参加，19 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -3184,13 +3184,13 @@
    "end": "2026-09-12T23:59:00+08:00",
    "mode": "online",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
     "Music/Art"
    ],
-   "answer": "Music from BeatMind，奖金 $0，截止 2026-09-12，线上可参加，18 人已报名",
+   "answer": "Music from BeatMind，截止 2026-09-12，线上可参加，18 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -3209,7 +3209,7 @@
    "end": "2026-09-12T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "₹ 0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -3217,7 +3217,7 @@
     "Machine Learning/AI",
     "Web"
    ],
-   "answer": "Gen Agra，奖金 ₹ 0，截止 2026-09-12，地点：Agra-Delhi Highway, Keetham, Agra，14 人已报名",
+   "answer": "Gen Agra，截止 2026-09-12，地点：Agra-Delhi Highway, Keetham, Agra，14 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -3238,7 +3238,7 @@
    "end": "2026-09-19T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -3246,7 +3246,7 @@
     "Enterprise",
     "Social Good"
    ],
-   "answer": "CAST-GNY Startup Pitch Competition 2026，奖金 $0，截止 2026-09-19，地点：Fordham University School of Law，14 人已报名",
+   "answer": "CAST-GNY Startup Pitch Competition 2026，截止 2026-09-19，地点：Fordham University School of Law，14 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -3266,13 +3266,13 @@
    "end": "2026-09-19T23:59:00+08:00",
    "mode": "online",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
     "Design"
    ],
-   "answer": "DFA Design Sprint，奖金 $0，截止 2026-09-19，线上可参加，5 人已报名",
+   "answer": "DFA Design Sprint，截止 2026-09-19，线上可参加，5 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -3321,13 +3321,13 @@
    "end": "2026-09-18T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
     "Health"
    ],
-   "answer": "Expo 26 Hackathon，奖金 $0，截止 2026-09-18，地点：The Venue Hotel Jeddah，2 人已报名",
+   "answer": "Expo 26 Hackathon，截止 2026-09-18，地点：The Venue Hotel Jeddah，2 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -3404,14 +3404,14 @@
    "end": "2026-10-16T23:59:00+08:00",
    "mode": "online",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
     "Databases",
     "Machine Learning/AI"
    ],
-   "answer": "MLAI Hackathon 2026，奖金 $0，截止 2026-10-16，线上可参加，569 人已报名",
+   "answer": "MLAI Hackathon 2026，截止 2026-10-16，线上可参加，569 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -3577,7 +3577,7 @@
    "end": "2027-02-11T23:59:00+08:00",
    "mode": "online",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -3585,7 +3585,7 @@
     "IoT",
     "Machine Learning/AI"
    ],
-   "answer": "DeveloperWeek 2027 Hackathon，奖金 $0，截止 2027-02-11，线上可参加，124 人已报名",
+   "answer": "DeveloperWeek 2027 Hackathon，截止 2027-02-11，线上可参加，124 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -3690,7 +3690,7 @@
    "end": "2026-10-12T23:59:00+08:00",
    "mode": "online",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -3698,7 +3698,7 @@
     "Open Ended",
     "Social Good"
    ],
-   "answer": "United Hackathons V1，奖金 $0，截止 2026-10-12，线上可参加，94 人已报名",
+   "answer": "United Hackathons V1，截止 2026-10-12，线上可参加，94 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -4078,7 +4078,7 @@
    "end": "2026-10-15T23:59:00+08:00",
    "mode": "online",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -4086,7 +4086,7 @@
     "Open Ended",
     "Robotic Process Automation"
    ],
-   "answer": "HACK47: OFFGRID，奖金 $0，截止 2026-10-15，线上可参加，49 人已报名",
+   "answer": "HACK47: OFFGRID，截止 2026-10-15，线上可参加，49 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -4417,7 +4417,7 @@
    "end": "2026-09-27T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -4425,7 +4425,7 @@
     "Education",
     "Machine Learning/AI"
    ],
-   "answer": "HackWashU Fall AI Build Challenge，奖金 $0，截止 2026-09-27，地点：Washington University in St. Louis，28 人已报名",
+   "answer": "HackWashU Fall AI Build Challenge，截止 2026-09-27，地点：Washington University in St. Louis，28 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -4585,7 +4585,7 @@
    "end": null,
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -4593,7 +4593,7 @@
     "Education",
     "Web"
    ],
-   "answer": "Vibe Code Animated Maps，奖金 $0，地点：South Plainfield Library，22 人已报名",
+   "answer": "Vibe Code Animated Maps，地点：South Plainfield Library，22 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -4614,13 +4614,13 @@
    "end": "2026-10-18T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
     "Machine Learning/AI"
    ],
-   "answer": "AI Hackathon 2026 by LA Hacks，奖金 $0，截止 2026-10-18，地点：James West Alumni Center，21 人已报名",
+   "answer": "AI Hackathon 2026 by LA Hacks，截止 2026-10-18，地点：James West Alumni Center，21 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -4640,13 +4640,13 @@
    "end": null,
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
     "Machine Learning/AI"
    ],
-   "answer": "Build with Gemini - Gen Recruiter，奖金 $0，地点：Jaipur, India，20 人已报名",
+   "answer": "Build with Gemini - Gen Recruiter，地点：Jaipur, India，20 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -4666,7 +4666,7 @@
    "end": null,
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -4674,7 +4674,7 @@
     "Cybersecurity",
     "Education"
    ],
-   "answer": "Cyber Hawk Hack Days，奖金 $0，地点：Monmouth University，20 人已报名",
+   "answer": "Cyber Hawk Hack Days，地点：Monmouth University，20 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -4694,7 +4694,7 @@
    "end": "2026-09-27T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -4702,7 +4702,7 @@
     "Quantum",
     "Beginner Friendly"
    ],
-   "answer": "SC Quantathon v3，奖金 $0，截止 2026-09-27，地点：Watt Family Innovation Center，20 人已报名",
+   "answer": "SC Quantathon v3，截止 2026-09-27，地点：Watt Family Innovation Center，20 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -4748,7 +4748,7 @@
    "end": "2026-10-12T23:59:00+08:00",
    "mode": "online",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -4756,7 +4756,7 @@
     "Productivity",
     "Web"
    ],
-   "answer": "Hyperbloom October- UI/UX and Web Design，奖金 $0，截止 2026-10-12，线上可参加，19 人已报名",
+   "answer": "Hyperbloom October- UI/UX and Web Design，截止 2026-10-12，线上可参加，19 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -4804,7 +4804,7 @@
    "end": "2026-09-28T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -4812,7 +4812,7 @@
     "Low/No Code",
     "Social Good"
    ],
-   "answer": "Houston Hackathon 2026，奖金 $0，截止 2026-09-28，地点：Impact Hub Houston @ Ion District，18 人已报名",
+   "answer": "Houston Hackathon 2026，截止 2026-09-28，地点：Impact Hub Houston @ Ion District，18 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -4861,7 +4861,7 @@
    "end": "2026-09-12T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -4869,7 +4869,7 @@
     "Low/No Code",
     "Machine Learning/AI"
    ],
-   "answer": "Hack CMU，奖金 $0，截止 2026-09-12，地点：Carnegie Mellon University，17 人已报名",
+   "answer": "Hack CMU，截止 2026-09-12，地点：Carnegie Mellon University，17 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -4890,7 +4890,7 @@
    "end": "2026-11-21T23:59:00+08:00",
    "mode": "online",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -4898,7 +4898,7 @@
     "Machine Learning/AI",
     "Social Good"
    ],
-   "answer": "Bridge The Gap Hacks，奖金 $0，截止 2026-11-21，线上可参加，16 人已报名",
+   "answer": "Bridge The Gap Hacks，截止 2026-11-21，线上可参加，16 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -4919,7 +4919,7 @@
    "end": "2026-09-13T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -4927,7 +4927,7 @@
     "Machine Learning/AI",
     "Open Ended"
    ],
-   "answer": "Southwest MN Hacks，奖金 $0，截止 2026-09-13，地点：Upper conference center, SMSU，15 人已报名",
+   "answer": "Southwest MN Hacks，截止 2026-09-13，地点：Upper conference center, SMSU，15 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -5005,7 +5005,7 @@
    "end": "2026-09-20T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -5013,7 +5013,7 @@
     "Gaming",
     "Machine Learning/AI"
    ],
-   "answer": "HopHacks Fall 2026，奖金 $0，截止 2026-09-20，地点：Johns Hopkins University，14 人已报名",
+   "answer": "HopHacks Fall 2026，截止 2026-09-20，地点：Johns Hopkins University，14 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -5035,14 +5035,14 @@
    "end": "2026-09-27T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
     "Beginner Friendly",
     "Open Ended"
    ],
-   "answer": "&HACKS XII，奖金 $0，截止 2026-09-27，地点：William &amp; Mary - ISC4，14 人已报名",
+   "answer": "&HACKS XII，截止 2026-09-27，地点：William &amp; Mary - ISC4，14 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -5088,7 +5088,7 @@
    "end": "2027-01-24T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -5096,7 +5096,7 @@
     "Open Ended",
     "Social Good"
    ],
-   "answer": "Hoya Hacks 2027，奖金 $0，截止 2027-01-24，地点：Healey Family Student Center，14 人已报名",
+   "answer": "Hoya Hacks 2027，截止 2027-01-24，地点：Healey Family Student Center，14 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -5171,7 +5171,7 @@
    "end": "2027-02-14T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -5179,7 +5179,7 @@
     "Low/No Code",
     "IoT"
    ],
-   "answer": "GoatHacks 2027，奖金 $0，截止 2027-02-14，地点：WPI - Campus Center，13 人已报名",
+   "answer": "GoatHacks 2027，截止 2027-02-14，地点：WPI - Campus Center，13 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -5227,14 +5227,14 @@
    "end": "2026-09-20T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
     "Open Ended",
     "Beginner Friendly"
    ],
-   "answer": "SteelHacks XIII，奖金 $0，截止 2026-09-20，地点：University of Pittsburgh - Posvar Hall ，11 人已报名",
+   "answer": "SteelHacks XIII，截止 2026-09-20，地点：University of Pittsburgh - Posvar Hall ，11 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -5253,7 +5253,7 @@
    "end": null,
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -5261,7 +5261,7 @@
     "Education",
     "Open Ended"
    ],
-   "answer": "Hyphen-Hacks，奖金 $0，地点：Lick-Wilmerding High School，11 人已报名",
+   "answer": "Hyphen-Hacks，地点：Lick-Wilmerding High School，11 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -5280,13 +5280,13 @@
    "end": "2026-10-18T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
     "Social Good"
    ],
-   "answer": "WWU Social Justice Hackathon，奖金 $0，截止 2026-10-18，地点：WWU - Kaiser Borsari Building，11 人已报名",
+   "answer": "WWU Social Justice Hackathon，截止 2026-10-18，地点：WWU - Kaiser Borsari Building，11 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -5305,7 +5305,7 @@
    "end": "2026-09-19T23:59:00+08:00",
    "mode": "online",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -5313,7 +5313,7 @@
     "Machine Learning/AI",
     "Social Good"
    ],
-   "answer": "STEMinate Wildcard Hack，奖金 $0，截止 2026-09-19，线上可参加，10 人已报名",
+   "answer": "STEMinate Wildcard Hack，截止 2026-09-19，线上可参加，10 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -5359,7 +5359,7 @@
    "end": "2026-09-23T23:59:00+08:00",
    "mode": "online",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -5367,7 +5367,7 @@
     "Education",
     "Low/No Code"
    ],
-   "answer": "Hyperbloom September - Beginer Freindly，奖金 $0，截止 2026-09-23，线上可参加，10 人已报名",
+   "answer": "Hyperbloom September - Beginer Freindly，截止 2026-09-23，线上可参加，10 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -5497,7 +5497,7 @@
    "end": null,
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -5505,7 +5505,7 @@
     "Databases",
     "Education"
    ],
-   "answer": "SaugaHacks，奖金 $0，地点：University Of Toronto Mississauga，8 人已报名",
+   "answer": "SaugaHacks，地点：University Of Toronto Mississauga，8 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -5525,7 +5525,7 @@
    "end": null,
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -5533,7 +5533,7 @@
     "Machine Learning/AI",
     "Web"
    ],
-   "answer": "Hack Knowvy - 1，奖金 $0，地点：Indrapuri, Bhopal，8 人已报名",
+   "answer": "Hack Knowvy - 1，地点：Indrapuri, Bhopal，8 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -5636,13 +5636,13 @@
    "end": null,
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
     "Machine Learning/AI"
    ],
-   "answer": "Trust in the Hiring Funnel Hackathon，奖金 $0，地点：NYU，7 人已报名",
+   "answer": "Trust in the Hiring Funnel Hackathon，地点：NYU，7 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -5662,7 +5662,7 @@
    "end": "2026-09-27T23:59:00+08:00",
    "mode": "online",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -5670,7 +5670,7 @@
     "Open Ended",
     "Social Good"
    ],
-   "answer": "TigerHacks 2026，奖金 $0，截止 2026-09-27，线上可参加，7 人已报名",
+   "answer": "TigerHacks 2026，截止 2026-09-27，线上可参加，7 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -5690,14 +5690,14 @@
    "end": "2026-10-09T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "₹ 0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
     "DevOps",
     "Education"
    ],
-   "answer": "Prompt2Product: MLH Hack Day @ AITR，奖金 ₹ 0，截止 2026-10-09，地点：AITR Indore，7 人已报名",
+   "answer": "Prompt2Product: MLH Hack Day @ AITR，截止 2026-10-09，地点：AITR Indore，7 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -5773,7 +5773,7 @@
    "end": "2026-10-25T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -5781,7 +5781,7 @@
     "Social Good",
     "Music/Art"
    ],
-   "answer": "2026 AI for Good Hackathon，奖金 $0，截止 2026-10-25，地点：The Link，7 人已报名",
+   "answer": "2026 AI for Good Hackathon，截止 2026-10-25，地点：The Link，7 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -5828,13 +5828,13 @@
    "end": "2026-11-08T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
     "Beginner Friendly"
    ],
-   "answer": "HackCamp 2026，奖金 $0，截止 2026-11-08，地点：University Endowment Lands, Canada，7 人已报名",
+   "answer": "HackCamp 2026，截止 2026-11-08，地点：University Endowment Lands, Canada，7 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -5881,7 +5881,7 @@
    "end": "2027-02-07T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -5889,7 +5889,7 @@
     "Machine Learning/AI",
     "Social Good"
    ],
-   "answer": "SpartaHack 12，奖金 $0，截止 2027-02-07，地点：MSU - STEM Building，7 人已报名",
+   "answer": "SpartaHack 12，截止 2027-02-07，地点：MSU - STEM Building，7 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -5910,7 +5910,7 @@
    "end": null,
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -5918,7 +5918,7 @@
     "Fintech",
     "Machine Learning/AI"
    ],
-   "answer": "Miami AI Hackathon: Mel + ElevenLabs，奖金 $0，地点：MDC- AI Center (building 2 east side)，6 人已报名",
+   "answer": "Miami AI Hackathon: Mel + ElevenLabs，地点：MDC- AI Center (building 2 east side)，6 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -5939,7 +5939,7 @@
    "end": "2026-10-11T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -5947,7 +5947,7 @@
     "Enterprise",
     "Machine Learning/AI"
    ],
-   "answer": "Palmetto Hacks，奖金 $0，截止 2026-10-11，地点：USC College of Engineering and Computing，6 人已报名",
+   "answer": "Palmetto Hacks，截止 2026-10-11，地点：USC College of Engineering and Computing，6 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -5968,13 +5968,13 @@
    "end": "2026-10-11T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
     "Beginner Friendly"
    ],
-   "answer": "Knight Hacks IX，奖金 $0，截止 2026-10-11，地点：UCF Engineering II (ENG2)，6 人已报名",
+   "answer": "Knight Hacks IX，截止 2026-10-11，地点：UCF Engineering II (ENG2)，6 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -5993,7 +5993,7 @@
    "end": "2026-10-18T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -6001,7 +6001,7 @@
     "Open Ended",
     "Social Good"
    ],
-   "answer": "Girls Hoo Hack 2026，奖金 $0，截止 2026-10-18，地点：University of Virginia - Rice Hall，6 人已报名",
+   "answer": "Girls Hoo Hack 2026，截止 2026-10-18，地点：University of Virginia - Rice Hall，6 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -6048,14 +6048,14 @@
    "end": "2026-11-15T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
     "Education",
     "Beginner Friendly"
    ],
-   "answer": "Hack-a-ton with Friends，奖金 $0，截止 2026-11-15，地点：DOW Theatre，6 人已报名",
+   "answer": "Hack-a-ton with Friends，截止 2026-11-15，地点：DOW Theatre，6 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -6074,7 +6074,7 @@
    "end": null,
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -6082,7 +6082,7 @@
     "Open Ended",
     "Social Good"
    ],
-   "answer": "Cutie Hack 2026，奖金 $0，地点：UC Riverside - Winston Chung Hall，6 人已报名",
+   "answer": "Cutie Hack 2026，地点：UC Riverside - Winston Chung Hall，6 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -6155,7 +6155,7 @@
    "end": null,
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -6163,7 +6163,7 @@
     "Databases",
     "Machine Learning/AI"
    ],
-   "answer": "Rutgers x Elastic Hackathon，奖金 $0，地点：Richard Weeks Hall of Eng - Room 211，5 人已报名",
+   "answer": "Rutgers x Elastic Hackathon，地点：Richard Weeks Hall of Eng - Room 211，5 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -6212,7 +6212,7 @@
    "end": "2026-10-17T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -6220,7 +6220,7 @@
     "Health",
     "Low/No Code"
    ],
-   "answer": "Build-A-Thon，奖金 $0，截止 2026-10-17，地点：NCC Digital Park, University of Ibadan，5 人已报名",
+   "answer": "Build-A-Thon，截止 2026-10-17，地点：NCC Digital Park, University of Ibadan，5 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -6241,7 +6241,7 @@
    "end": null,
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -6249,7 +6249,7 @@
     "Machine Learning/AI",
     "Web"
    ],
-   "answer": "Sierra Hacks 2026，奖金 $0，地点：Sierra High School，5 人已报名",
+   "answer": "Sierra Hacks 2026，地点：Sierra High School，5 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -6270,7 +6270,7 @@
    "end": "2026-10-31T23:59:00+08:00",
    "mode": "online",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -6278,7 +6278,7 @@
     "Machine Learning/AI",
     "Social Good"
    ],
-   "answer": "STEMergent Hacks 2026，奖金 $0，截止 2026-10-31，线上可参加，5 人已报名",
+   "answer": "STEMergent Hacks 2026，截止 2026-10-31，线上可参加，5 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -6300,7 +6300,7 @@
    "end": null,
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -6308,7 +6308,7 @@
     "Machine Learning/AI",
     "Social Good"
    ],
-   "answer": "FutureForge Hacks，奖金 $0，地点：Pleasanton, CA，5 人已报名",
+   "answer": "FutureForge Hacks，地点：Pleasanton, CA，5 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -6359,7 +6359,7 @@
    "end": "2026-09-27T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -6367,7 +6367,7 @@
     "Machine Learning/AI",
     "DevOps"
    ],
-   "answer": "Test Flight: Glasswing Ventures AI Hackathon，奖金 $0，截止 2026-09-27，地点：Glasswing Ventures，4 人已报名",
+   "answer": "Test Flight: Glasswing Ventures AI Hackathon，截止 2026-09-27，地点：Glasswing Ventures，4 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -6414,7 +6414,7 @@
    "end": "2026-10-18T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -6422,7 +6422,7 @@
     "Machine Learning/AI",
     "Open Ended"
    ],
-   "answer": "Hack Like W@CC 2026，奖金 $0，截止 2026-10-18，地点：Georgia Tech – Klaus Atrium, Klaus 1116，4 人已报名",
+   "answer": "Hack Like W@CC 2026，截止 2026-10-18，地点：Georgia Tech – Klaus Atrium, Klaus 1116，4 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -6443,14 +6443,14 @@
    "end": "2027-03-07T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
     "Beginner Friendly",
     "Open Ended"
    ],
-   "answer": "Kent Hack Enough 2027，奖金 $0，截止 2027-03-07，地点：Kent State University - DI Hub，4 人已报名",
+   "answer": "Kent Hack Enough 2027，截止 2027-03-07，地点：Kent State University - DI Hub，4 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -6497,7 +6497,7 @@
    "end": "2026-09-20T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -6505,7 +6505,7 @@
     "Low/No Code",
     "Open Ended"
    ],
-   "answer": "CuseHacks 2026，奖金 $0，截止 2026-09-20，地点：Life Sciences Atrium，3 人已报名",
+   "answer": "CuseHacks 2026，截止 2026-09-20，地点：Life Sciences Atrium，3 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -6578,7 +6578,7 @@
    "end": "2026-10-25T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -6586,7 +6586,7 @@
     "Mobile",
     "Web"
    ],
-   "answer": "GeauxHack 2026，奖金 $0，截止 2026-10-25，地点：Patrick F. Taylor Hall，3 人已报名",
+   "answer": "GeauxHack 2026，截止 2026-10-25，地点：Patrick F. Taylor Hall，3 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -6605,7 +6605,7 @@
    "end": "2026-11-08T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -6613,7 +6613,7 @@
     "IoT",
     "Web"
    ],
-   "answer": "MakeUC 2026，奖金 $0，截止 2026-11-08，地点：1819 Innovation Hub，3 人已报名",
+   "answer": "MakeUC 2026，截止 2026-11-08，地点：1819 Innovation Hub，3 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -6717,7 +6717,7 @@
    "end": null,
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -6725,7 +6725,7 @@
     "Social Good",
     "Web"
    ],
-   "answer": "Gear Up Hacks 2026，奖金 $0，地点：Lincoln on Geer，2 人已报名",
+   "answer": "Gear Up Hacks 2026，地点：Lincoln on Geer，2 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -6745,7 +6745,7 @@
    "end": "2026-10-08T23:59:00+08:00",
    "mode": "online",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -6753,7 +6753,7 @@
     "Education",
     "Social Good"
    ],
-   "answer": "ImpactHack 2026，奖金 $0，截止 2026-10-08，线上可参加，2 人已报名",
+   "answer": "ImpactHack 2026，截止 2026-10-08，线上可参加，2 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -6773,7 +6773,7 @@
    "end": "2026-10-11T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -6781,7 +6781,7 @@
     "Machine Learning/AI",
     "Robotic Process Automation"
    ],
-   "answer": "CrownHacks，奖金 $0，截止 2026-10-11，地点：UNC Charlotte - Union，2 人已报名",
+   "answer": "CrownHacks，截止 2026-10-11，地点：UNC Charlotte - Union，2 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -6802,13 +6802,13 @@
    "end": "2026-10-13T23:59:00+08:00",
    "mode": "online",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
     "Beginner Friendly"
    ],
-   "answer": "WarriorHacks 2.0，奖金 $0，截止 2026-10-13，线上可参加，2 人已报名",
+   "answer": "WarriorHacks 2.0，截止 2026-10-13，线上可参加，2 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -6827,7 +6827,7 @@
    "end": "2026-10-18T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -6835,7 +6835,7 @@
     "Social Good",
     "Web"
    ],
-   "answer": "Seattle GiveCamp 2026，奖金 $0，截止 2026-10-18，地点：Microsoft Building 122，2 人已报名",
+   "answer": "Seattle GiveCamp 2026，截止 2026-10-18，地点：Microsoft Building 122，2 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -6856,14 +6856,14 @@
    "end": "2026-10-25T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
     "Machine Learning/AI",
     "Robotic Process Automation"
    ],
-   "answer": "Action Space，奖金 $0，截止 2026-10-25，地点：Fab Lab，2 人已报名",
+   "answer": "Action Space，截止 2026-10-25，地点：Fab Lab，2 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -6884,7 +6884,7 @@
    "end": "2026-11-08T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -6892,7 +6892,7 @@
     "IoT",
     "Web"
    ],
-   "answer": "Meow，奖金 $0，截止 2026-11-08，地点：1819 Innovation Hub，2 人已报名",
+   "answer": "Meow，截止 2026-11-08，地点：1819 Innovation Hub，2 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -6912,7 +6912,7 @@
    "end": "2026-12-06T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -6920,7 +6920,7 @@
     "IoT",
     "Open Ended"
    ],
-   "answer": "Revolution，奖金 $0，截止 2026-12-06，地点：Museo Del Acero Horno 3，2 人已报名",
+   "answer": "Revolution，截止 2026-12-06，地点：Museo Del Acero Horno 3，2 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -6939,7 +6939,7 @@
    "end": null,
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -6947,7 +6947,7 @@
     "Serverless",
     "Web"
    ],
-   "answer": "SVC Hackathon 2027，奖金 $0，地点： Gary Knutzen Cardinal Center，2 人已报名",
+   "answer": "SVC Hackathon 2027，地点： Gary Knutzen Cardinal Center，2 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -6966,14 +6966,14 @@
    "end": "2026-09-12T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
     "E-commerce/Retail",
     "Education"
    ],
-   "answer": "internal hackathon | Elevate Ecosystem，奖金 $0，截止 2026-09-12，地点：Bengaluru, India，1 人已报名",
+   "answer": "internal hackathon | Elevate Ecosystem，截止 2026-09-12，地点：Bengaluru, India，1 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -6993,13 +6993,13 @@
    "end": null,
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
     "Beginner Friendly"
    ],
-   "answer": "MAC-athon，奖金 $0，地点：Pittsburgh, PA, USA，1 人已报名",
+   "answer": "MAC-athon，地点：Pittsburgh, PA, USA，1 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -7048,7 +7048,7 @@
    "end": "2026-09-20T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -7056,7 +7056,7 @@
     "Open Ended",
     "Social Good"
    ],
-   "answer": "VTHacks 14，奖金 $0，截止 2026-09-20，地点：Blacksburg, VA，1 人已报名",
+   "answer": "VTHacks 14，截止 2026-09-20，地点：Blacksburg, VA，1 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -7075,7 +7075,7 @@
    "end": null,
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -7083,7 +7083,7 @@
     "Enterprise",
     "Machine Learning/AI"
    ],
-   "answer": "Business + AI Hackathon，奖金 $0，地点：Tech Flex, University Center Complex，1 人已报名",
+   "answer": "Business + AI Hackathon，地点：Tech Flex, University Center Complex，1 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -7133,13 +7133,13 @@
    "end": null,
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
     "Web"
    ],
-   "answer": "CCT IT CLUB X INOVEXHQ HACK DAYS，奖金 $0，地点：Chitwan College of Technology，1 人已报名",
+   "answer": "CCT IT CLUB X INOVEXHQ HACK DAYS，地点：Chitwan College of Technology，1 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -7183,7 +7183,7 @@
    "end": "2026-10-25T23:59:00+08:00",
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -7191,7 +7191,7 @@
     "Design",
     "Web"
    ],
-   "answer": "UGAHacks CADathon，奖金 $0，截止 2026-10-25，地点：UGA - Driftmier Engineering Center，1 人已报名",
+   "answer": "UGAHacks CADathon，截止 2026-10-25，地点：UGA - Driftmier Engineering Center，1 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -7211,7 +7211,7 @@
    "end": null,
    "mode": "offline",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -7219,7 +7219,7 @@
     "Quantum",
     "Social Good"
    ],
-   "answer": "REMOVE，奖金 $0，地点：Chicago, Illinois, USA，1 人已报名",
+   "answer": "REMOVE，地点：Chicago, Illinois, USA，1 人已报名",
    "tags": [
     "海外",
     "Devpost"
@@ -7240,7 +7240,7 @@
    "end": "2027-01-10T23:59:00+08:00",
    "mode": "online",
    "city": null,
-   "prize": "$0",
+   "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [
@@ -7248,7 +7248,7 @@
     "Machine Learning/AI",
     "Social Good"
    ],
-   "answer": "checkpoint 1 — games for good，奖金 $0，截止 2027-01-10，线上可参加",
+   "answer": "checkpoint 1 — games for good，截止 2027-01-10，线上可参加",
    "tags": [
     "海外",
     "Devpost"
@@ -7733,12 +7733,12 @@
    "start": "2026-10-26T19:36:34.000+08:00",
    "end": "2026-10-26T19:36:34.000+08:00",
    "mode": "offline",
-   "city": "offline",
+   "city": null,
    "prize": "₹22,000",
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [],
-   "answer": "Ideathon，奖金 ₹22,000，截止 2026-10-26，地点：offline",
+   "answer": "Ideathon，奖金 ₹22,000，截止 2026-10-26",
    "tags": [
     "海外",
     "Unstop"
@@ -7980,12 +7980,12 @@
    "start": "2026-09-25T02:30:00.000+08:00",
    "end": "2026-09-25T02:30:00.000+08:00",
    "mode": "offline",
-   "city": "offline",
+   "city": null,
    "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [],
-   "answer": "National Level Hackathon，截止 2026-09-25，地点：offline",
+   "answer": "National Level Hackathon，截止 2026-09-25",
    "tags": [
     "海外",
     "Unstop"
@@ -8022,12 +8022,12 @@
    "start": "2026-10-15T13:30:00.000+08:00",
    "end": "2026-10-15T13:30:00.000+08:00",
    "mode": "offline",
-   "city": "offline",
+   "city": null,
    "prize": "₹1,00,000",
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [],
-   "answer": "VJ Hackathon 2026，奖金 ₹1,00,000，截止 2026-10-15，地点：offline",
+   "answer": "VJ Hackathon 2026，奖金 ₹1,00,000，截止 2026-10-15",
    "tags": [
     "海外",
     "Unstop"
@@ -8043,12 +8043,12 @@
    "start": "2026-10-01T02:29:00.000+08:00",
    "end": "2026-10-01T02:29:00.000+08:00",
    "mode": "offline",
-   "city": "offline",
+   "city": null,
    "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [],
-   "answer": "Hack in Hills ’26，截止 2026-10-01，地点：offline",
+   "answer": "Hack in Hills ’26，截止 2026-10-01",
    "tags": [
     "海外",
     "Unstop"
@@ -8064,12 +8064,12 @@
    "start": "2026-09-30T18:30:00.000+08:00",
    "end": "2026-09-30T18:30:00.000+08:00",
    "mode": "offline",
-   "city": "offline",
+   "city": null,
    "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [],
-   "answer": "HerSpark Ideathon 2026，截止 2026-09-30，地点：offline",
+   "answer": "HerSpark Ideathon 2026，截止 2026-09-30",
    "tags": [
     "海外",
     "Unstop"
@@ -8150,12 +8150,12 @@
    "start": "2026-10-05T19:30:00.000+08:00",
    "end": "2026-10-05T19:30:00.000+08:00",
    "mode": "offline",
-   "city": "offline",
+   "city": null,
    "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [],
-   "answer": "QuantumXpo，截止 2026-10-05，地点：offline",
+   "answer": "QuantumXpo，截止 2026-10-05",
    "tags": [
     "海外",
     "Unstop"
@@ -8171,12 +8171,12 @@
    "start": "2026-10-09T11:30:00.000+08:00",
    "end": "2026-10-09T11:30:00.000+08:00",
    "mode": "offline",
-   "city": "offline",
+   "city": null,
    "prize": "₹20,000",
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [],
-   "answer": "HackNext'26 Series 2.0，奖金 ₹20,000，截止 2026-10-09，地点：offline",
+   "answer": "HackNext'26 Series 2.0，奖金 ₹20,000，截止 2026-10-09",
    "tags": [
     "海外",
     "Unstop"
@@ -25047,12 +25047,12 @@
    "start": "2026-09-22T02:30:00.000+08:00",
    "end": "2026-09-22T02:30:00.000+08:00",
    "mode": "offline",
-   "city": "offline",
+   "city": null,
    "prize": "₹12,000",
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [],
-   "answer": "Agenticthon 2026 – AI & Agentic Technology Hackathon，奖金 ₹12,000，截止 2026-09-22，地点：offline",
+   "answer": "Agenticthon 2026 – AI & Agentic Technology Hackathon，奖金 ₹12,000，截止 2026-09-22",
    "tags": [
     "海外",
     "Unstop"
@@ -25068,12 +25068,12 @@
    "start": "2026-09-25T02:29:00.000+08:00",
    "end": "2026-09-25T02:29:00.000+08:00",
    "mode": "offline",
-   "city": "offline",
+   "city": null,
    "prize": "₹1,00,000",
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [],
-   "answer": "Build for Billions，奖金 ₹1,00,000，截止 2026-09-25，地点：offline",
+   "answer": "Build for Billions，奖金 ₹1,00,000，截止 2026-09-25",
    "tags": [
     "海外",
     "Unstop"
@@ -25131,12 +25131,12 @@
    "start": "2026-09-14T02:30:00.000+08:00",
    "end": "2026-09-14T02:30:00.000+08:00",
    "mode": "offline",
-   "city": "offline",
+   "city": null,
    "prize": null,
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [],
-   "answer": "PARANOVA，截止 2026-09-14，地点：offline",
+   "answer": "PARANOVA，截止 2026-09-14",
    "tags": [
     "海外",
     "Unstop"
@@ -25152,12 +25152,12 @@
    "start": "2026-11-03T00:35:00.000+08:00",
    "end": "2026-11-03T00:35:00.000+08:00",
    "mode": "offline",
-   "city": "offline",
+   "city": null,
    "prize": "₹2,75,000",
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [],
-   "answer": "Navonmesh 26 - A National Level Hackathon (In Collaboration with Qualcomm)，奖金 ₹2,75,000，截止 2026-11-03，地点：offline",
+   "answer": "Navonmesh 26 - A National Level Hackathon (In Collaboration with Qualcomm)，奖金 ₹2,75,000，截止 2026-11-03",
    "tags": [
     "海外",
     "Unstop"
@@ -25249,12 +25249,12 @@
    "start": "2026-10-11T20:30:00.000+08:00",
    "end": "2026-10-11T20:30:00.000+08:00",
    "mode": "offline",
-   "city": "offline",
+   "city": null,
    "prize": "₹20,000",
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [],
-   "answer": "Kurukshetra CTF，奖金 ₹20,000，截止 2026-10-11，地点：offline",
+   "answer": "Kurukshetra CTF，奖金 ₹20,000，截止 2026-10-11",
    "tags": [
     "海外",
     "Unstop"
@@ -25291,12 +25291,12 @@
    "start": "2026-09-19T14:30:00.000+08:00",
    "end": "2026-09-19T14:30:00.000+08:00",
    "mode": "offline",
-   "city": "offline",
+   "city": null,
    "prize": "₹50,000",
    "lifecycle": "recruiting",
    "confidence": "high",
    "tracks": [],
-   "answer": "IGNITRRON'26 - Project J.A.R.V.I.S (24 HR HACKATHON )，奖金 ₹50,000，截止 2026-09-19，地点：offline",
+   "answer": "IGNITRRON'26 - Project J.A.R.V.I.S (24 HR HACKATHON )，奖金 ₹50,000，截止 2026-09-19",
    "tags": [
     "海外",
     "Unstop"
