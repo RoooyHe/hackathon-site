@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-09-13T11:18:40+08:00",
+ "updated_at": "2026-09-13T16:58:05+08:00",
  "total": 1068,
  "source": "https://atomgit.com/MIZONGClass/hackathon-com",
  "results": [
@@ -372,7 +372,7 @@
    "mode": "offline",
    "city": "深圳",
    "prize": "¥15,000",
-   "lifecycle": "ongoing",
+   "lifecycle": "ended",
    "confidence": "medium",
    "tracks": [
     "OPC 创作",
@@ -590,7 +590,7 @@
    "name": "Arbitrum Open House Singapore",
    "organizer": "Arbitrum",
    "url": "https://openhouse.arbitrum.io",
-   "deadline": "null",
+   "deadline": null,
    "start": "2026-09-14T00:00:00+08:00",
    "end": "2026-10-04T23:59:00+08:00",
    "mode": "online",
@@ -8346,9 +8346,13 @@
    "prize": "5000 USD",
    "lifecycle": "recruiting",
    "confidence": "high",
-   "tracks": "DeFi,",
+   "tracks": [
+    "DeFi,"
+   ],
    "answer": "Event Contracts Hackathon，5000 USD，2026-09-12T02:00:00+08:00，线上/线下（DoraHacks 官方 API）",
-   "tags": "DeF",
+   "tags": [
+    "DeF"
+   ],
    "domains": [
     "Web/开发者工具"
    ]
@@ -8370,9 +8374,13 @@
    "prize": "200000 USD",
    "lifecycle": "recruiting",
    "confidence": "high",
-   "tracks": "Al,Tr",
+   "tracks": [
+    "Al,Tr"
+   ],
    "answer": "WEEX AI Wars II: Rise of Intelligence，200000 USD，2026-10-12T23:59:00+08:00，线上/线下（DoraHacks 官方 API）",
-   "tags": "WEE",
+   "tags": [
+    "WEE"
+   ],
    "domains": [
     "AI/大模型",
     "Web/开发者工具"
@@ -8395,9 +8403,13 @@
    "prize": "5000 USD",
    "lifecycle": "recruiting",
    "confidence": "high",
-   "tracks": "Block",
+   "tracks": [
+    "Block"
+   ],
    "answer": "KeeperHub - The Agent Economy Hackathon，5000 USD，2026-09-18T18:00:00+08:00，线上/线下（DoraHacks 官方 API）",
-   "tags": "Kee",
+   "tags": [
+    "Kee"
+   ],
    "domains": [
     "Web/开发者工具"
    ]
@@ -8419,9 +8431,13 @@
    "prize": "0 USD",
    "lifecycle": "recruiting",
    "confidence": "high",
-   "tracks": "Web3,",
+   "tracks": [
+    "Web3,"
+   ],
    "answer": "From Vision to Impact: Building Web3 for Social Good — Collaborate. Innovate. Build for Good 2026，0 USD，2026-10-25T08:00:00+08:00，线上/线下（DoraHacks 官方 API）",
-   "tags": "Blo",
+   "tags": [
+    "Blo"
+   ],
    "domains": [
     "区块链/Web3",
     "社会公益",
@@ -8445,9 +8461,13 @@
    "prize": "6000 USD",
    "lifecycle": "recruiting",
    "confidence": "high",
-   "tracks": "AI Ag",
+   "tracks": [
+    "AI Ag"
+   ],
    "answer": "Beyond the Benchmark: The Binance Agentic AI Challenge，6000 USD，2026-11-13T22:59:00+08:00，线上/线下（DoraHacks 官方 API）",
-   "tags": "Ope",
+   "tags": [
+    "Ope"
+   ],
    "domains": [
     "AI/大模型"
    ]
@@ -8469,9 +8489,13 @@
    "prize": "1000 USD",
    "lifecycle": "recruiting",
    "confidence": "high",
-   "tracks": "Gamin",
+   "tracks": [
+    "Gamin"
+   ],
    "answer": "Chain Jam Vol. 1，1000 USD，2026-09-21T04:58:00+08:00，线上/线下（DoraHacks 官方 API）",
-   "tags": "Cha",
+   "tags": [
+    "Cha"
+   ],
    "domains": [
     "Web/开发者工具"
    ]
@@ -8493,9 +8517,13 @@
    "prize": "0 USD",
    "lifecycle": "recruiting",
    "confidence": "high",
-   "tracks": "API,C",
+   "tracks": [
+    "API,C"
+   ],
    "answer": "Build with CMC: API Hackathon，0 USD，2026-10-01T08:00:00+08:00，线上/线下（DoraHacks 官方 API）",
-   "tags": "Coi",
+   "tags": [
+    "Coi"
+   ],
    "domains": [
     "Web/开发者工具"
    ]
@@ -8517,9 +8545,13 @@
    "prize": "8000 USD",
    "lifecycle": "recruiting",
    "confidence": "high",
-   "tracks": "Ether",
+   "tracks": [
+    "Ether"
+   ],
    "answer": "Decentraland Friendzone Mobile Buildathon，8000 USD，2026-09-12T08:00:00+08:00，线上/线下（DoraHacks 官方 API）",
-   "tags": "God",
+   "tags": [
+    "God"
+   ],
    "domains": [
     "Web/开发者工具"
    ]
@@ -8541,9 +8573,13 @@
    "prize": "6000 USD",
    "lifecycle": "recruiting",
    "confidence": "high",
-   "tracks": "AI,AI",
+   "tracks": [
+    "AI,AI"
+   ],
    "answer": "Anna AI App Builder Program，6000 USD，2026-09-30T23:59:00+08:00，线上/线下（DoraHacks 官方 API）",
-   "tags": "Ann",
+   "tags": [
+    "Ann"
+   ],
    "domains": [
     "AI/大模型",
     "Web/开发者工具"
@@ -8566,9 +8602,13 @@
    "prize": "0 USD",
    "lifecycle": "recruiting",
    "confidence": "high",
-   "tracks": "Artif",
+   "tracks": [
+    "Artif"
+   ],
    "answer": "Evorozen Apex: NextGen AI Buildathon，0 USD，2026-09-21T14:45:00+08:00，线上/线下（DoraHacks 官方 API）",
-   "tags": "Evo",
+   "tags": [
+    "Evo"
+   ],
    "domains": [
     "AI/大模型",
     "Web/开发者工具"
@@ -23283,7 +23323,9 @@
    "prize": "1500 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Block",
+   "tracks": [
+    "Block"
+   ],
    "answer": "Ethereum Uruguay 2026 Hackathon，1500 USD，结束 2026-07-26T01:30:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -23307,7 +23349,9 @@
    "prize": "0 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Cloud",
+   "tracks": [
+    "Cloud"
+   ],
    "answer": "AWS Activate Program for Web3 Startups，0 USD，结束 2026-07-01T20:00:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -23331,7 +23375,9 @@
    "prize": "5000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "WayLe",
+   "tracks": [
+    "WayLe"
+   ],
    "answer": "Solana LATAM Hackathon | WayLearn，5000 USD，结束 2026-03-24T14:30:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -23355,7 +23401,9 @@
    "prize": "3000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "DeFi,",
+   "tracks": [
+    "DeFi,"
+   ],
    "answer": "Hack with YO: Designing Smart DeFi Savings，3000 USD，结束 2026-03-20T03:00:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -23379,7 +23427,9 @@
    "prize": "20000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "stack",
+   "tracks": [
+    "stack"
+   ],
    "answer": "BUIDL BATTLE #2 | The Bitcoin Builders Tournament，20000 USD，结束 2026-03-21T07:59:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -23403,7 +23453,9 @@
    "prize": "75000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Block",
+   "tracks": [
+    "Block"
+   ],
    "answer": "The Self-Driving Yield Engine Composable Yield Infrastructure for the Next Generation of DeFi，75000 USD，结束 2026-03-01T02:30:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -23427,7 +23479,9 @@
    "prize": "175000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "block",
+   "tracks": [
+    "block"
+   ],
    "answer": "Fortify Labs Web3 Startup Studio by TZ APAC | Application Round | Tezos，175000 USD，结束 2026-02-15T18:05:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -23452,7 +23506,9 @@
    "prize": "21500 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Bitco",
+   "tracks": [
+    "Bitco"
+   ],
    "answer": "RE{DEFINE} HACKATHON | Starknet，21500 USD，结束 2026-03-11T18:00:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -23476,7 +23532,9 @@
    "prize": "220000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Stabl",
+   "tracks": [
+    "Stabl"
+   ],
    "answer": "StableHacks: Building Institutional Stablecoin Infrastructure on Solana.，220000 USD，结束 2026-03-30T05:00:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -23500,7 +23558,9 @@
    "prize": "5000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Finte",
+   "tracks": [
+    "Finte"
+   ],
    "answer": "Verified Wallet Bug Bounty，5000 USD，结束 2026-01-15T07:00:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -23524,7 +23584,9 @@
    "prize": "2000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Stack",
+   "tracks": [
+    "Stack"
+   ],
    "answer": "Stacks Builders Competition: Embedded Wallet + sBTC on Turnkey，2000 USD，结束 2025-10-14T12:00:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -23549,7 +23611,9 @@
    "prize": "0 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Block",
+   "tracks": [
+    "Block"
+   ],
    "answer": "WristKey Global Halloween Hack-O-Thon part 2: Solana Alpha Wallet，0 USD，结束 2025-11-01T11:59:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -23573,7 +23637,9 @@
    "prize": "2300 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "AI,We",
+   "tracks": [
+    "AI,We"
+   ],
    "answer": "Vibe Code Web3Conf 2025 - Virtual Round，2300 USD，结束 2025-09-22T02:30:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -23596,7 +23662,9 @@
    "prize": "0 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Bitco",
+   "tracks": [
+    "Bitco"
+   ],
    "answer": "BITCOIN ZAMBIA BITCOIN HACKATHON，0 USD，结束 2025-10-26T05:00:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -23620,7 +23688,9 @@
    "prize": "1500 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Block",
+   "tracks": [
+    "Block"
+   ],
    "answer": "TON x 42 Berlin: Build the Future of Web3，1500 USD，结束 2025-11-07T00:20:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -23644,7 +23714,9 @@
    "prize": "1500 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "block",
+   "tracks": [
+    "block"
+   ],
    "answer": "Kwala Hacker House: Next-Generation Web3 Gaming & NFT Innovation，1500 USD，结束 2025-11-07T14:30:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -23669,7 +23741,9 @@
    "prize": "15000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Somni",
+   "tracks": [
+    "Somni"
+   ],
    "answer": "Somnia DeFi Mini Hackathon，15000 USD，结束 2025-09-19T23:30:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -23693,7 +23767,9 @@
    "prize": "15000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Block",
+   "tracks": [
+    "Block"
+   ],
    "answer": "Ethereum Mexico 2025，15000 USD，结束 2025-11-02T22:00:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -23717,7 +23793,9 @@
    "prize": "10000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Bitco",
+   "tracks": [
+    "Bitco"
+   ],
    "answer": "Nostr Wallet Connect Hackathon Grant，10000 USD，结束 2025-07-08T06:34:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -23741,7 +23819,9 @@
    "prize": "30000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Solan",
+   "tracks": [
+    "Solan"
+   ],
    "answer": "OKX Solana Accelerate Hackathon，30000 USD，结束 2025-05-27T23:00:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -23765,7 +23845,9 @@
    "prize": "3000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Block",
+   "tracks": [
+    "Block"
+   ],
    "answer": "From Campus to Code: Internet Computer TS Certification + Hackathon for Future Web3 Leaders，3000 USD，结束 2025-05-27T14:59:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -23790,7 +23872,9 @@
    "prize": "585 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Block",
+   "tracks": [
+    "Block"
+   ],
    "answer": "Web3 BUIDL-a-thon，585 USD，结束 2025-04-06T17:30:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -23814,7 +23898,9 @@
    "prize": "1250000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Block",
+   "tracks": [
+    "Block"
+   ],
    "answer": "Crypto Dapp Grant Program，1250000 USD，结束 2025-12-31T01:00:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -23838,7 +23924,9 @@
    "prize": "0 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Polka",
+   "tracks": [
+    "Polka"
+   ],
    "answer": "Ink!ubator 2.0 Hackathon: ink! Smart Contracts，0 USD，结束 2025-09-13T14:00:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -23861,7 +23949,9 @@
    "prize": "50000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Block",
+   "tracks": [
+    "Block"
+   ],
    "answer": "With Vitalik Buterin: Quantifying Contributions of Open Source Projects to the Ethereum Universe，50000 USD，结束 2025-05-07T08:00:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -23885,7 +23975,9 @@
    "prize": "6000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Secur",
+   "tracks": [
+    "Secur"
+   ],
    "answer": "Venn Network: Wallet Security Hackathon，6000 USD，结束 2025-04-09T17:21:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -23910,7 +24002,9 @@
    "prize": "90000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Block",
+   "tracks": [
+    "Block"
+   ],
    "answer": "BUIDL BATTLE | The Bitcoin Builders Tournament，90000 USD，结束 2025-03-18T00:00:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -23934,7 +24028,9 @@
    "prize": "0 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "NFTs,",
+   "tracks": [
+    "NFTs,"
+   ],
    "answer": "The Gated NFTs World Cup，0 USD，结束 2025-08-16T11:12:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -23957,7 +24053,9 @@
    "prize": "7000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Crypt",
+   "tracks": [
+    "Crypt"
+   ],
    "answer": "Token Recommendation on Base，7000 USD，结束 2025-02-13T10:15:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -23981,7 +24079,9 @@
    "prize": "7000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Crypt",
+   "tracks": [
+    "Crypt"
+   ],
    "answer": "Wallet Risk Scoring on Base，7000 USD，结束 2025-02-06T10:11:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24005,7 +24105,9 @@
    "prize": "100 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Crypt",
+   "tracks": [
+    "Crypt"
+   ],
    "answer": "Scribble DAO Writeathon，100 USD，结束 2025-01-06T02:30:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24029,7 +24131,9 @@
    "prize": "10000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Block",
+   "tracks": [
+    "Block"
+   ],
    "answer": "bitsCrunch Hackathon: Unlocking the Future with Web3 Data，10000 USD，结束 2025-02-02T02:30:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24053,7 +24157,9 @@
    "prize": "0 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Block",
+   "tracks": [
+    "Block"
+   ],
    "answer": "Winter Wallet Hackathon，0 USD，结束 2025-02-01T12:25:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24077,7 +24183,9 @@
    "prize": "10000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Block",
+   "tracks": [
+    "Block"
+   ],
    "answer": "Web3Conf India'24- IRL Hacker House，10000 USD，结束 2024-12-11T14:40:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24100,7 +24208,9 @@
    "prize": "500000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Bitco",
+   "tracks": [
+    "Bitco"
+   ],
    "answer": "Bitcoin Ordinals India Hackathon，500000 USD，结束 2024-12-09T19:30:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24124,7 +24234,9 @@
    "prize": "25000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Bitco",
+   "tracks": [
+    "Bitco"
+   ],
    "answer": "Bitcoin Virtual Hackaton Stacks & Internet Computer，25000 USD，结束 2024-10-21T12:59:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24148,7 +24260,9 @@
    "prize": "2000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "DePIN",
+   "tracks": [
+    "DePIN"
+   ],
    "answer": "Solana Radar Indonesia Hackathon 2024，2000 USD，结束 2024-10-12T19:00:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24172,7 +24286,9 @@
    "prize": "17000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Block",
+   "tracks": [
+    "Block"
+   ],
    "answer": "Solana Consumer Hack 18，17000 USD，结束 2024-09-29T14:00:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24196,7 +24312,9 @@
    "prize": "130000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "block",
+   "tracks": [
+    "block"
+   ],
    "answer": "Privacy4Web3 Hackathon: 2nd edition，130000 USD，结束 2024-11-04T07:00:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24219,7 +24337,9 @@
    "prize": "17000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Block",
+   "tracks": [
+    "Block"
+   ],
    "answer": "Solana Consumer Hack 15，17000 USD，结束 2024-08-16T14:00:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24243,7 +24363,9 @@
    "prize": "30000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Block",
+   "tracks": [
+    "Block"
+   ],
    "answer": "Bitget x Solana Hackathon，30000 USD，结束 2024-09-07T07:59:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24267,7 +24389,9 @@
    "prize": "50000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Block",
+   "tracks": [
+    "Block"
+   ],
    "answer": "Reactive Hackathon - Hacking the Next Generation of Smart Contracts，50000 USD，结束 2024-11-04T22:00:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24290,7 +24414,9 @@
    "prize": "10000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Block",
+   "tracks": [
+    "Block"
+   ],
    "answer": "Be part of the first web3 hackathon with MPESA, Polygon, Privado ID and Impact Plus!，10000 USD，结束 2024-09-08T16:00:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24315,7 +24441,9 @@
    "prize": "2500 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Block",
+   "tracks": [
+    "Block"
+   ],
    "answer": "FPTU Solana Bootcamp 2024，2500 USD，结束 2024-07-30T00:00:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24339,7 +24467,9 @@
    "prize": "17000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Block",
+   "tracks": [
+    "Block"
+   ],
    "answer": "Solana Consumer Hack 16，17000 USD，结束 2024-07-07T18:00:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24363,7 +24493,9 @@
    "prize": "6000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Block",
+   "tracks": [
+    "Block"
+   ],
    "answer": "SeeDAO Summer Hackathon，6000 USD，结束 2024-07-29T21:44:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24386,7 +24518,9 @@
    "prize": "10000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Web3C",
+   "tracks": [
+    "Web3C"
+   ],
    "answer": "Hack Web3Conf India '24，10000 USD，结束 2024-11-30T02:29:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24409,7 +24543,9 @@
    "prize": "5000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Block",
+   "tracks": [
+    "Block"
+   ],
    "answer": "ICP Ideathon: Accelerating WEB3 Stratup Ideas，5000 USD，结束 2024-05-13T08:00:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24433,7 +24569,9 @@
    "prize": "15000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "block",
+   "tracks": [
+    "block"
+   ],
    "answer": "[HCM] FPT Polytechnic's Build with Solana Internship Program - Season 2，15000 USD，结束 2024-04-26T12:00:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24457,7 +24595,9 @@
    "prize": "49500 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "zk,De",
+   "tracks": [
+    "zk,De"
+   ],
    "answer": "Hack AVS-Empower the EigenLayer Restaking Ecosystem，49500 USD，结束 2024-07-21T07:59:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24480,7 +24620,9 @@
    "prize": "18000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Block",
+   "tracks": [
+    "Block"
+   ],
    "answer": "Solana Consumer Hack 13，18000 USD，结束 2024-03-24T18:00:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24504,7 +24646,9 @@
    "prize": "0 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Web3.",
+   "tracks": [
+    "Web3."
+   ],
    "answer": "Technex Web3.0，0 USD，结束 2024-03-25T02:29:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24528,7 +24672,9 @@
    "prize": "50000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Block",
+   "tracks": [
+    "Block"
+   ],
    "answer": "SpiderHack by Botanix: the first EVM Hackathon on Bitcoin，50000 USD，结束 2024-04-01T05:59:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24552,7 +24698,9 @@
    "prize": "15600 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Block",
+   "tracks": [
+    "Block"
+   ],
    "answer": "FPT Polytechnic's Build with Solana Internship Program - Season 1，15600 USD，结束 2023-12-25T10:49:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24576,7 +24724,9 @@
    "prize": "22000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Block",
+   "tracks": [
+    "Block"
+   ],
    "answer": "Winter Ideathon | Web3 Space，22000 USD，结束 2023-12-14T00:59:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24600,7 +24750,9 @@
    "prize": "30000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Gamin",
+   "tracks": [
+    "Gamin"
+   ],
    "answer": "Solana Speedrun 2，30000 USD，结束 2023-12-18T07:59:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24624,7 +24776,9 @@
    "prize": "10000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Block",
+   "tracks": [
+    "Block"
+   ],
    "answer": "PREDA Scale-out Smart Contracts Hackathon，10000 USD，结束 2024-01-26T23:59:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24647,7 +24801,9 @@
    "prize": "2000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Block",
+   "tracks": [
+    "Block"
+   ],
    "answer": "Sui x Web3lab Mini Hackathon，2000 USD，结束 2023-11-19T01:00:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24671,7 +24827,9 @@
    "prize": "48750 $CODEX",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Regen",
+   "tracks": [
+    "Regen"
+   ],
    "answer": "Hack Refi COP28 Web3 ReFi Hackathon，48750 $CODEX，结束 2023-11-20T18:25:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24695,7 +24853,9 @@
    "prize": "130000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Block",
+   "tracks": [
+    "Block"
+   ],
    "answer": "Exzo Network DeFi Superdrive Hackathon，130000 USD，结束 2023-12-01T02:00:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24743,7 +24903,9 @@
    "prize": "80000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Block",
+   "tracks": [
+    "Block"
+   ],
    "answer": "ABGA & KLAYTN & ISKRA & CESS Web3 Gaming Hackathon 2023，80000 USD，结束 2023-08-20T12:00:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24768,7 +24930,9 @@
    "prize": "2000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Block",
+   "tracks": [
+    "Block"
+   ],
    "answer": "Solana Weekend Hacks，2000 USD，结束 2023-06-26T01:00:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24792,7 +24956,9 @@
    "prize": "2000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "block",
+   "tracks": [
+    "block"
+   ],
    "answer": "Solana Consumer Hack 01，2000 USD，结束 2023-05-21T19:00:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24816,7 +24982,9 @@
    "prize": "30000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "web3,",
+   "tracks": [
+    "web3,"
+   ],
    "answer": "0x, AWS, Family, Polygon | Decreasing Frictions in DeFi，30000 USD，结束 2023-07-03T14:59:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24840,7 +25008,9 @@
    "prize": "5000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Block",
+   "tracks": [
+    "Block"
+   ],
    "answer": "Store it on Web3，5000 USD，结束 2023-07-04T20:00:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24864,7 +25034,9 @@
    "prize": "10000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Block",
+   "tracks": [
+    "Block"
+   ],
    "answer": "Undefined Hacker House，10000 USD，结束 2023-05-28T12:00:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24887,7 +25059,9 @@
    "prize": "20000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Block",
+   "tracks": [
+    "Block"
+   ],
    "answer": "NFT NYC GAMES JAM，20000 USD，结束 2023-04-19T12:00:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24911,7 +25085,9 @@
    "prize": "50000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Block",
+   "tracks": [
+    "Block"
+   ],
    "answer": "Blockbooster Web3.0 Hackathon @HKU April 7–9, 2023，50000 USD，结束 2023-04-09T21:00:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24935,7 +25111,9 @@
    "prize": "50000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "Web3 ",
+   "tracks": [
+    "Web3 "
+   ],
    "answer": "Connected 2023: A Web3 Social Hackathon，50000 USD，结束 2023-02-21T12:00:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",
@@ -24959,7 +25137,9 @@
    "prize": "1000 USD",
    "lifecycle": "ended",
    "confidence": "high",
-   "tracks": "DAO",
+   "tracks": [
+    "DAO"
+   ],
    "answer": "Moloch DAO Hackathon，1000 USD，结束 2022-12-13T23:00:00+08:00，线上（DoraHacks 官方 API）",
    "tags": [
     "海外",

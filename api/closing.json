@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-09-13T11:18:40+08:00",
+ "updated_at": "2026-09-13T16:58:05+08:00",
  "total": 1068,
  "source": "https://atomgit.com/MIZONGClass/hackathon-com",
  "window_days": 14,
@@ -1973,6 +1973,27 @@
    "tags": [
     "海外",
     "Devfolio"
+   ],
+   "domains": []
+  },
+  {
+   "id": "hk-20260910-092",
+   "name": "HackRonyX 2.0",
+   "organizer": "Unstop",
+   "url": "https://unstop.com/hackathons/hackronyx-20-st-vincent-pallotti-college-of-engineering-and-technology-svpcet-nagpur-1741857",
+   "deadline": "2026-09-27T15:30:00.000+08:00",
+   "start": "2026-09-27T15:30:00.000+08:00",
+   "end": "2026-09-27T15:30:00.000+08:00",
+   "mode": "offline",
+   "city": null,
+   "prize": "₹1,00,000",
+   "lifecycle": "recruiting",
+   "confidence": "high",
+   "tracks": [],
+   "answer": "HackRonyX 2.0，奖金 ₹1,00,000，截止 2026-09-27",
+   "tags": [
+    "海外",
+    "Unstop"
    ],
    "domains": []
   }
