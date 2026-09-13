@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-09-13T10:41:26+08:00",
+ "updated_at": "2026-09-13T11:18:40+08:00",
  "total": 1068,
  "source": "https://atomgit.com/MIZONGClass/hackathon-com",
  "results": [
@@ -37,26 +37,29 @@
   {
    "id": "hk-20260910-002",
    "name": "2026 OAIC 智能体软件工厂国际黑客松和大奖赛",
-   "organizer": "开放智能体联盟（OAIC）、GOSIM",
+   "organizer": "开放智能体产业联盟（OAIC）主办、启悟社区（教育部支持）认证",
    "url": "https://create.gosim.org/factory26/",
-   "deadline": "2026-09-30T23:59:00+08:00",
+   "deadline": "2026-09-07T23:59:00+08:00",
    "start": "2026-09-07T00:00:00+08:00",
    "end": "2026-10-17T23:59:00+08:00",
    "mode": "online",
    "city": "深圳（颁奖）",
-   "prize": "$5,500",
-   "lifecycle": "recruiting",
+   "prize": "$24,000",
+   "lifecycle": "ongoing",
    "confidence": "high",
    "tracks": [
     "AI Agent",
     "Harness Engineering"
    ],
-   "answer": "OAIC 智能体软件工厂黑客松，总奖金$5500，初赛9月30日截止，线上参加，决赛10月1-7日，10月17日深圳颁奖",
+   "answer": "OAIC 智能体软件工厂黑客松，总奖金池$24,000（20个现金奖项），报名已截止，研习营9月7-20日、初赛9月21日-30日、决赛线上，10月17日深圳 GOSIM 大会现场颁奖",
    "tags": [
     "AI",
     "Agent",
     "开源",
-    "国际"
+    "国际",
+    "OAIC",
+    "GOSIM",
+    "Harness"
    ],
    "domains": [
     "AI/大模型"
