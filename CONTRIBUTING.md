@@ -58,6 +58,8 @@
 
 ## 工具共建
 
+不知道怎么上传？看 [contrib/README.md](contrib/README.md)：可以 Fork + PR，也可以把 zip/仓库链接发给维护者代传。
+
 欢迎分享现成工具，也欢迎认领一个新工具。先开 `tool-proposal` Issue，写清：
 
 - 谁用

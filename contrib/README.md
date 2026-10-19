@@ -1,0 +1,63 @@
+# 工具 / 工作台贡献区
+
+这里放社区贡献的黑客松相关工具、模板、脚本、工作台。
+
+## 不需要主仓写权限
+
+主仓 `main` 只允许维护者合并。普通贡献者有两种方式：
+
+### 方式 A：Fork + Pull Request（推荐，保留你的提交记录）
+
+1. 打开 <https://atomgit.com/MIZONGClass/hackathon-site>
+2. 点右上角 **Fork**，派生到你自己的账号
+3. 在你的 fork 里新建目录：
+
+   ```text
+   contrib/<工具名>/
+   ```
+
+4. 上传代码、README、截图、License
+5. 回到主仓，点 **Pull Request**：
+   - 源：你的 fork 分支
+   - 目标：`MIZONGClass/hackathon-site:main`
+6. 在 PR 里写清：谁用、解决什么问题、怎么跑、License
+
+### 方式 B：把 zip / 仓库链接发给维护者
+
+如果不想走 Git：
+
+- 把 zip、README、截图、仓库链接发维护者
+- 维护者建 `contrib/<工具名>/`，提交里写 `Co-authored-by: 你的名字`
+- 合并后把你加进 `CONTRIBUTORS.md`
+
+## 一个工具需要带什么
+
+```text
+contrib/<工具名>/
+  README.md       为什么做、谁用、怎么跑、截图
+  LICENSE         许可（MIT / Apache-2.0 / 其他）
+  src/            源码
+  demo/           可选：截图或演示链接
+```
+
+README 最少写清：
+
+1. 解决哪一个具体动作
+2. 怎么安装 / 运行
+3. 数据从哪来（必须走公开 API）
+4. 不做什么（隐私、爬虫、绕过官方报名）
+5. 谁维护
+
+## 不能提交
+
+- Token、Cookie、私钥、部署凭据
+- 参赛者/教师/学生的个人信息
+- 未授权的第三方数据或图片
+- 把未核验赛事写成事实
+
+## 评审
+
+- 一个 PR 只加一个工具
+- 维护者检查：可运行、License、隐私、是否依赖公开 API
+- 通过后合并，贡献者进 `CONTRIBUTORS.md`
+- 工具出问题，原作者优先修；长期不维护的，维护者可标记 `unmaintained`
