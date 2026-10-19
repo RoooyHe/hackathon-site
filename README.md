@@ -43,6 +43,7 @@
 - **路线图**：[docs/roadmap.md](docs/roadmap.md)
 - **维护者手册**：[docs/maintainer-playbook.md](docs/maintainer-playbook.md)
 - **一页纸 / 合作速览**：[docs/project-one-pager.md](docs/project-one-pager.md)
+- **品牌素材 / 头像**：[docs/brand-assets.md](docs/brand-assets.md)
 
 ## 当前状态
 
