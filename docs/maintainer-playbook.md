@@ -6,6 +6,7 @@
 - 维护者：负责审核、合并、署名
 - 主仓 `main`：只允许维护者合并
 - 不开放直接写权限；等盘子大了再邀请 co-maintainer
+- `main` 已于 2026-10-19 开启分支保护：owner 可 push/merge；developers / committers / maintainers 均不可。以后邀请 co-maintainer 时，再把对应角色加进 `merger`
 
 ## 贡献者怎么提交
 
