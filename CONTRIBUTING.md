@@ -37,6 +37,10 @@
 - 功能 / 许愿：`.github/ISSUE_TEMPLATE/feature.yml`
 - 工具共建：`.github/ISSUE_TEMPLATE/tool-proposal.yml`
 
+## 当前维护模式
+
+贡献者只负责提交，合并由维护者做；主仓 `main` 不开放直接写。审核节奏和检查清单见 [docs/maintainer-playbook.md](docs/maintainer-playbook.md)。
+
 ## 提 PR（AtomGit 底层是 GitCode）
 
 - 仓库：`https://atomgit.com/MIZONGClass/hackathon-site`

@@ -54,10 +54,10 @@
 ## 仓库结构
 
 ```text
-index.html / about.html / contribute.html / transparency.html / showcase.html
-api/                  公开 JSON API（search / closing / cards / verification）
-docs/                 部署、数据标准、API、架构、路线图
+site/                 静态站点源码与公开 JSON API
+docs/                 部署、数据标准、API、路线图
 .github/              Issue / PR 模板
+api/                  构建后的公开数据（部署时生成或同步）
 ```
 
 > 本仓库是**公开共建仓**：只放站点源码、公开文档和公开数据。
@@ -80,7 +80,7 @@ curl https://黑客松.com/api/verification.json
 
 ```bash
 # 只改静态页面 / API 展示时
-python3 -m http.server 8080
+python3 -m http.server 8080 -d site
 # 打开 http://localhost:8080
 ```
 
@@ -107,6 +107,7 @@ python3 -m http.server 8080
 - [CONTRIBUTING.md](CONTRIBUTING.md)
 - [Issues](https://atomgit.com/MIZONGClass/hackathon-site/issues)
 - [docs/roadmap.md](docs/roadmap.md)
+- [docs/maintainer-playbook.md](docs/maintainer-playbook.md)（维护者审核/合并）
 
 ## License
 
