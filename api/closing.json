@@ -1,164 +1,10 @@
 {
- "updated_at": "2026-10-19T16:42:26+08:00",
- "total": 867,
+ "updated_at": "2026-10-19T23:37:14+08:00",
+ "total": 868,
  "source": "https://atomgit.com/hackathon-com/hackathon-site",
  "verification": "publish_ready only",
  "window_days": 14,
  "results": [
-  {
-   "id": "hk-20261009-2055",
-   "name": "Build with AI: ABC (Anybody Can Code)",
-   "organizer": "Unstop",
-   "url": "https://unstop.com/hackathons/build-with-ai-abc-anybody-can-code-tech-yuva-1765191",
-   "deadline": "2026-10-19T18:00:00+08:00",
-   "deadline_kind": "registration",
-   "start": "2026-10-03T02:30:00+08:00",
-   "end": "2026-10-19T18:00:00+08:00",
-   "mode": "offline",
-   "city": "Gurgaon",
-   "country": "overseas",
-   "prize": "₹25,000",
-   "lifecycle": "ongoing",
-   "lifecycle_declared": "ongoing",
-   "confidence": "high",
-   "verification": {
-    "publish_ready": true,
-    "status": "verified_complete",
-    "verified_at": "2026-10-18",
-    "fields": {
-     "identity.official_url": {
-      "status": "verified",
-      "reason": "https://unstop.com/hackathons/build-with-ai-abc-anybody-can-code-tech-yuva-1765191"
-     },
-     "identity.source_url": {
-      "status": "verified",
-      "reason": "https://unstop.com/hackathons/build-with-ai-abc-anybody-can-code-tech-yuva-1765191"
-     },
-     "identity.verified_at": {
-      "status": "verified",
-      "reason": "2026-10-18 平台 API 核对"
-     },
-     "time.registration_deadline": {
-      "status": "verified",
-      "reason": "2026-10-19T18:00:00+08:00"
-     },
-     "time.start": {
-      "status": "verified",
-      "reason": "2026-10-03T02:30:00+08:00"
-     },
-     "time.end": {
-      "status": "verified",
-      "reason": "2026-10-19T18:00:00+08:00"
-     },
-     "location.mode": {
-      "status": "verified",
-      "reason": "offline"
-     },
-     "location.city": {
-      "status": "verified",
-      "reason": "Gurgaon"
-     },
-     "location.venue": {
-      "status": "verified",
-      "reason": "Thoughtworks Technologies Sector 59 Gurugram"
-     },
-     "stakes.prize_pool": {
-      "status": "verified",
-      "reason": "₹25,000"
-     },
-     "contact.register_url": {
-      "status": "verified",
-      "reason": "https://unstop.com/hackathons/build-with-ai-abc-anybody-can-code-tech-yuva-1765191"
-     }
-    },
-    "missing_fields": []
-   },
-   "publish_ready": true,
-   "tracks": [
-    "AI"
-   ],
-   "answer": "Build with AI: ABC (Anybody Can Code)，截止 2026-10-21",
-   "tags": [
-    "AI"
-   ],
-   "domains": [
-    "AI/大模型"
-   ]
-  },
-  {
-   "id": "hk-20260928-1927",
-   "name": "Build 2026 x ByteAsk (YC F26): Open-Source Challenge | $30,000 in Rewards",
-   "organizer": "Hackyard",
-   "url": "https://unstop.com/hackathons/build-2026-x-byteask-yc-f26-open-source-challenge-hackyard-1762455",
-   "deadline": "2026-10-19T19:55:31+08:00",
-   "deadline_kind": "registration",
-   "start": "2026-09-28T02:30:00+08:00",
-   "end": "2026-10-24T02:29:00+08:00",
-   "mode": "online",
-   "city": null,
-   "country": null,
-   "prize": "₹20,000 Cash Prizes + Fellowship Interviews (₹30 K/mo Stipend) + $20 Pro for All",
-   "lifecycle": "ongoing",
-   "lifecycle_declared": "ongoing",
-   "confidence": "high",
-   "verification": {
-    "publish_ready": true,
-    "status": "verified_complete",
-    "verified_at": "2026-10-18",
-    "fields": {
-     "identity.official_url": {
-      "status": "verified",
-      "reason": "https://unstop.com/hackathons/build-2026-x-byteask-yc-f26-open-source-challenge-hackyard-1762455"
-     },
-     "identity.source_url": {
-      "status": "verified",
-      "reason": "https://unstop.com/hackathons/build-2026-x-byteask-yc-f26-open-source-challenge-hackyard-1762455"
-     },
-     "identity.verified_at": {
-      "status": "verified",
-      "reason": "2026-10-18 平台 API 核对"
-     },
-     "time.registration_deadline": {
-      "status": "verified",
-      "reason": "2026-10-19T19:55:31+08:00"
-     },
-     "time.start": {
-      "status": "verified",
-      "reason": "2026-09-28T02:30:00+08:00"
-     },
-     "time.end": {
-      "status": "verified",
-      "reason": "2026-10-24T02:29:00+08:00"
-     },
-     "location.mode": {
-      "status": "verified",
-      "reason": "online"
-     },
-     "location.city": {
-      "status": "confirmed_absent",
-      "reason": "unstop region/venue_form=online，线上活动无地理城市"
-     },
-     "location.venue": {
-      "status": "confirmed_absent",
-      "reason": "unstop region/venue_form=online，线上活动无地理场地"
-     },
-     "stakes.prize_pool": {
-      "status": "verified",
-      "reason": "₹20,000 Cash Prizes + Fellowship Interviews (₹30 K/mo Stipend) + $20 Pro for All"
-     },
-     "contact.register_url": {
-      "status": "verified",
-      "reason": "https://unstop.com/hackathons/build-2026-x-byteask-yc-f26-open-source-challenge-hackyard-1762455"
-     }
-    },
-    "missing_fields": []
-   },
-   "publish_ready": true,
-   "tracks": [],
-   "answer": "Build 2026 x ByteAsk (YC F26): Open-Source Challenge | $30,000 in Rewards，奖金 ₹20,000，截止 2026-10-24，线上可参加",
-   "tags": [],
-   "domains": []
-  },
   {
    "id": "hk-20261009-2048",
    "name": "Indiathon – Powered by E-Cell IIIT Bhubaneswar , Co-powered by LearnApart",
@@ -167,7 +13,7 @@
    "deadline": "2026-10-20T02:28:00+08:00",
    "deadline_kind": "registration",
    "start": "2026-10-04T02:30:00+08:00",
-   "end": "2026-11-04T16:07:00+08:00",
+   "end": "2026-11-02T16:07:00+08:00",
    "mode": "online",
    "city": null,
    "country": null,
@@ -2450,7 +2296,7 @@
    "deadline": "2026-10-22T02:30:00+08:00",
    "deadline_kind": "registration",
    "start": "2026-10-08T14:30:00+08:00",
-   "end": "2026-12-02T22:31:00+08:00",
+   "end": "2026-11-03T13:30:00+08:00",
    "mode": "offline",
    "city": "Ghaziabad",
    "country": "overseas",
@@ -3333,7 +3179,10 @@
     "教育",
     "智能体",
     "黑客松",
-    "成都"
+    "成都",
+    "AI",
+    "AI Agent",
+    "Education"
    ],
    "domains": [
     "AI/大模型",
@@ -4291,86 +4140,6 @@
    "domains": []
   },
   {
-   "id": "hk-20261017-2536",
-   "name": "AI Product Hackathon",
-   "organizer": "Product Space",
-   "url": "https://unstop.com/hackathons/ai-product-hackathon-product-space-1771427",
-   "deadline": "2026-10-25T13:30:00+08:00",
-   "deadline_kind": "registration",
-   "start": "2026-10-17T02:30:00+08:00",
-   "end": "2026-10-26T02:29:00+08:00",
-   "mode": "online",
-   "city": null,
-   "country": null,
-   "prize": "INR 90,000",
-   "lifecycle": "ongoing",
-   "lifecycle_declared": "ongoing",
-   "confidence": "high",
-   "verification": {
-    "publish_ready": true,
-    "status": "verified_complete",
-    "verified_at": "2026-10-18",
-    "fields": {
-     "identity.official_url": {
-      "status": "verified",
-      "reason": "https://unstop.com/hackathons/ai-product-hackathon-product-space-1771427"
-     },
-     "identity.source_url": {
-      "status": "verified",
-      "reason": "https://unstop.com/hackathons/ai-product-hackathon-product-space-1771427"
-     },
-     "identity.verified_at": {
-      "status": "verified",
-      "reason": "2026-10-18 平台 API 核对"
-     },
-     "time.registration_deadline": {
-      "status": "verified",
-      "reason": "2026-10-25T13:30:00+08:00"
-     },
-     "time.start": {
-      "status": "verified",
-      "reason": "2026-10-17T02:30:00+08:00"
-     },
-     "time.end": {
-      "status": "verified",
-      "reason": "2026-10-26T02:29:00+08:00"
-     },
-     "location.mode": {
-      "status": "verified",
-      "reason": "online"
-     },
-     "location.city": {
-      "status": "confirmed_absent",
-      "reason": "unstop region/venue_form=online，线上活动无地理城市"
-     },
-     "location.venue": {
-      "status": "confirmed_absent",
-      "reason": "unstop region/venue_form=online，线上活动无地理场地"
-     },
-     "stakes.prize_pool": {
-      "status": "verified",
-      "reason": "INR 90,000"
-     },
-     "contact.register_url": {
-      "status": "verified",
-      "reason": "https://unstop.com/hackathons/ai-product-hackathon-product-space-1771427"
-     }
-    },
-    "missing_fields": []
-   },
-   "publish_ready": true,
-   "tracks": [
-    "AI"
-   ],
-   "answer": "AI Product Hackathon，奖金 ₹90,000，截止 2026-10-26，线上可参加",
-   "tags": [
-    "AI"
-   ],
-   "domains": [
-    "AI/大模型"
-   ]
-  },
-  {
    "id": "hk-20261009-2125",
    "name": "D3COY",
    "organizer": "Shri Vile Parle Kelavani Mandal's Dwarkadas J. Sanghvi College of Engineering (DJSCE), Mumbai",
@@ -4850,80 +4619,6 @@
    "publish_ready": true,
    "tracks": [],
    "answer": "Glitched，奖金 ₹4,100，截止 2026-10-30",
-   "tags": [],
-   "domains": []
-  },
-  {
-   "id": "hk-20261009-2063",
-   "name": "Escape Room",
-   "organizer": "Fr. Conceicao Rodrigues College of Engineering (FRCRCE), Bandra",
-   "url": "https://unstop.com/hackathons/escape-room-crescendo-codestorm-1766724",
-   "deadline": "2026-10-26T02:30:00+08:00",
-   "deadline_kind": "registration",
-   "start": "2026-10-08T02:30:00+08:00",
-   "end": "2026-10-30T18:30:00+08:00",
-   "mode": "offline",
-   "city": "Mumbai",
-   "country": "overseas",
-   "prize": "INR 6,000",
-   "lifecycle": "ongoing",
-   "lifecycle_declared": "ongoing",
-   "confidence": "high",
-   "verification": {
-    "publish_ready": true,
-    "status": "verified_complete",
-    "verified_at": "2026-10-18",
-    "fields": {
-     "identity.official_url": {
-      "status": "verified",
-      "reason": "https://unstop.com/hackathons/escape-room-crescendo-codestorm-1766724"
-     },
-     "identity.source_url": {
-      "status": "verified",
-      "reason": "https://unstop.com/hackathons/escape-room-crescendo-codestorm-1766724"
-     },
-     "identity.verified_at": {
-      "status": "verified",
-      "reason": "2026-10-18 平台 API 核对"
-     },
-     "time.registration_deadline": {
-      "status": "verified",
-      "reason": "2026-10-26T02:30:00+08:00"
-     },
-     "time.start": {
-      "status": "verified",
-      "reason": "2026-10-08T02:30:00+08:00"
-     },
-     "time.end": {
-      "status": "verified",
-      "reason": "2026-10-30T18:30:00+08:00"
-     },
-     "location.mode": {
-      "status": "verified",
-      "reason": "offline"
-     },
-     "location.city": {
-      "status": "verified",
-      "reason": "Mumbai"
-     },
-     "location.venue": {
-      "status": "verified",
-      "reason": "Fr. Conceicao Rodrigues College of Engineering ,Fr. Agnel Ashram, Bandstand Promenade, W, Bandra West, Mumbai, Maharashtra 400050"
-     },
-     "stakes.prize_pool": {
-      "status": "verified",
-      "reason": "INR 6,000"
-     },
-     "contact.register_url": {
-      "status": "verified",
-      "reason": "https://unstop.com/hackathons/escape-room-crescendo-codestorm-1766724"
-     }
-    },
-    "missing_fields": []
-   },
-   "publish_ready": true,
-   "tracks": [],
-   "answer": "Escape Room，奖金 ₹6,000，截止 2026-10-30",
    "tags": [],
    "domains": []
   },
@@ -8411,6 +8106,89 @@
    ],
    "domains": [
     "Web/开发者工具"
+   ]
+  },
+  {
+   "id": "hk-20261016-2513",
+   "name": "Neural Storm",
+   "organizer": "Jawaharlal Nehru Technological University (JNTUH), Hyderabad",
+   "url": "https://unstop.com/hackathons/neural-storm-jawaharlal-nehru-technological-university-jntuh-hyderabad-1769404",
+   "deadline": "2026-11-02T22:30:00+08:00",
+   "deadline_kind": "registration",
+   "start": "2026-10-15T16:00:00+08:00",
+   "end": "2026-11-04T22:30:00+08:00",
+   "mode": "online",
+   "city": null,
+   "country": null,
+   "prize": "Prizes worth ₹20,000",
+   "lifecycle": "ongoing",
+   "lifecycle_declared": "ongoing",
+   "confidence": "high",
+   "verification": {
+    "publish_ready": true,
+    "status": "verified_complete",
+    "verified_at": "2026-10-18",
+    "fields": {
+     "identity.official_url": {
+      "status": "verified",
+      "reason": "https://unstop.com/hackathons/neural-storm-jawaharlal-nehru-technological-university-jntuh-hyderabad-1769404"
+     },
+     "identity.source_url": {
+      "status": "verified",
+      "reason": "https://unstop.com/hackathons/neural-storm-jawaharlal-nehru-technological-university-jntuh-hyderabad-1769404"
+     },
+     "identity.verified_at": {
+      "status": "verified",
+      "reason": "2026-10-18 平台 API 核对"
+     },
+     "time.registration_deadline": {
+      "status": "verified",
+      "reason": "2026-11-02T22:30:00+08:00"
+     },
+     "time.start": {
+      "status": "verified",
+      "reason": "2026-10-15T16:00:00+08:00"
+     },
+     "time.end": {
+      "status": "verified",
+      "reason": "2026-11-04T22:30:00+08:00"
+     },
+     "location.mode": {
+      "status": "verified",
+      "reason": "online"
+     },
+     "location.city": {
+      "status": "confirmed_absent",
+      "reason": "unstop region/venue_form=online，线上活动无地理城市"
+     },
+     "location.venue": {
+      "status": "confirmed_absent",
+      "reason": "unstop region/venue_form=online，线上活动无地理场地"
+     },
+     "stakes.prize_pool": {
+      "status": "verified",
+      "reason": "Prizes worth ₹20,000"
+     },
+     "contact.register_url": {
+      "status": "verified",
+      "reason": "https://unstop.com/hackathons/neural-storm-jawaharlal-nehru-technological-university-jntuh-hyderabad-1769404"
+     }
+    },
+    "missing_fields": []
+   },
+   "publish_ready": true,
+   "tracks": [
+    "AI",
+    "Health"
+   ],
+   "answer": "Neural Storm，奖金 ₹20,000，截止 2026-11-04，线上可参加",
+   "tags": [
+    "AI",
+    "Health"
+   ],
+   "domains": [
+    "AI/大模型",
+    "健康/医疗"
    ]
   }
  ]

@@ -275,6 +275,7 @@
 <script>
 let DATA = { results: [] };
 let CLOSING = { results: [] };
+let CARDS = null;
 let tab = 'all';
 let track = 'any';
 let month = 'any';
@@ -561,6 +562,7 @@ async function boot() {
   try {
     const [a, b] = await Promise.all([fetch('api/search.json'), fetch('api/closing.json')]);
     DATA = await a.json(); CLOSING = await b.json();
+    try { const c = await fetch('api/cards.json'); if (c.ok) CARDS = await c.json(); } catch (e) {}
   } catch (e) {
     // file:// 或网络失败时回退到 script 预载数据（发布时生成，双击打开也能看）
     if (window.HKD_DATA) { DATA = window.HKD_DATA.search; CLOSING = window.HKD_DATA.closing; }
@@ -574,10 +576,18 @@ async function boot() {
     //   再填 hero 分布数——放在 try/catch 之后，确保 DATA/CLOSING 一定已赋值
     normRows(DATA.results); normRows((CLOSING && CLOSING.results) || []);
     fillHero();
+    const libTotal = (CARDS && CARDS.events && CARDS.events.mainlib) || DATA.total;
+    const nowMs = Date.now();
+    const openNow = DATA.results.filter(r => {
+      if (r.lifecycle === 'ended') return false;
+      const d = r.deadline ? new Date(r.deadline).getTime() : 0;
+      return d && d >= nowMs;
+    }).length;
     document.getElementById('stats').innerHTML =
-      `<div class="stat"><b>${DATA.total}</b><span>收录赛事</span></div>` +
+      `<div class="stat"><b>${libTotal}</b><span>库内记录</span></div>` +
+      `<div class="stat"><b>${DATA.total}</b><span>已核验公开</span></div>` +
       `<div class="stat"><b class="hot">${CLOSING.results.length}</b><span>14 天内截止</span></div>` +
-      `<div class="stat"><b class="ok">${DATA.results.filter(r => r.lifecycle === 'recruiting').length}</b><span>正在报名</span></div>` +
+      `<div class="stat"><b class="ok">${openNow}</b><span>还能报名</span></div>` +
       `<div class="stat"><b style="font-size:1rem;line-height:2.4">${(DATA.updated_at||'').slice(0,10)}</b><span>数据每小时自动更新</span></div>`;
     // pipeline timeline: real numbers from this publish cycle
     const up = (DATA.updated_at || '').replace('T', ' ').slice(0, 16) || '——';
