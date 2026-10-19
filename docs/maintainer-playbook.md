@@ -37,7 +37,7 @@
 现在改为读 GitCode API v5 的**真实 open 列表**：
 
 ```bash
-cd <实例根目录>
+cd D:\MASE\黑客松.com
 python3 tools\maintainer_review.py --apply            # 轻量：只读列表
 python3 tools\maintainer_review.py --details --apply  # 加读每个 PR 的文件列表
 ```
@@ -61,6 +61,12 @@ python3 tools\maintainer_review.py --details --apply  # 加读每个 PR 的文�
 - 内容含本机绝对路径（`E:\...`、`C:\Users\...`），不适合公开数据仓；未发现 token/私钥
 - 结论：**关闭，不合并**；建议单独建仓，或改成 `contrib/<tool>/README.md + LICENSE + 外链` 的小 PR
 - 关闭后 API 复核：0 open Issue、0 open MR，队列 `clear`
+
+#### 2026-10-19 · PR #2（合并路径验证）
+
+- 改动：`docs/maintainer-playbook.md` 一行，把硬编码 `D:\MASE\黑客松.com` 改为 `<实例根目录>`
+- 路径：分支 push → API 创建 PR #2 → API 合并（`merged=true`，sha `072399f`）→ 回读主分支内容 → 删除源分支
+- 结论：`main` 已开启保护，owner 仍能走完“分支 → PR → 合并 → 回读 → 清理”；不是只验证上传
 
 ## 合并检查清单
 
