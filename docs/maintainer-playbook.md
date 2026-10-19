@@ -37,7 +37,7 @@
 现在改为读 GitCode API v5 的**真实 open 列表**：
 
 ```bash
-cd D:\MASE\黑客松.com
+cd <实例根目录>
 python3 tools\maintainer_review.py --apply            # 轻量：只读列表
 python3 tools\maintainer_review.py --details --apply  # 加读每个 PR 的文件列表
 ```
