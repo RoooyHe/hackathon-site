@@ -1,7 +1,21 @@
 {
- "updated_at": "2026-09-13T16:58:05+08:00",
+ "updated_at": "2026-10-19T09:26:25+08:00",
  "source": "知识库/S4-资产/投入台账.csv",
  "items": [
+  {
+   "date": "2026-09-13",
+   "category": "服务器",
+   "item": "阿里云轻量应用服务器(备案载体)",
+   "amount": 120.0,
+   "status": "已支付"
+  },
+  {
+   "date": "2026-09-07",
+   "category": "商标",
+   "item": "黑客松+hackathonclass商标注册申请",
+   "amount": 1400.0,
+   "status": "已支付"
+  },
   {
    "date": "2026-09-09",
    "category": "域名",
@@ -22,7 +36,14 @@
    "item": "AIHACKATHON商标注册申请",
    "amount": 2100.0,
    "status": "已提交注册"
+  },
+  {
+   "date": "2026-09-16",
+   "category": "算力",
+   "item": "豆包加强套餐(连续包年)",
+   "amount": 2048.0,
+   "status": "已支付"
   }
  ],
- "total": 3498.0
+ "total": 7066.0
 }

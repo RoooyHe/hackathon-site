@@ -1,0 +1,42 @@
+name: 工具共建
+description: 想做一个工作台/工具，或把现成工具接进来
+title: "[工具] "
+labels: ["tool"]
+body:
+  - type: input
+    id: tool
+    attributes:
+      label: 工具名称
+    validations:
+      required: true
+  - type: textarea
+    id: user
+    attributes:
+      label: 谁用
+      description: 选手 / 主办方 / 评委 / 开发者 / 其他
+    validations:
+      required: true
+  - type: textarea
+    id: job
+    attributes:
+      label: 最小版本只解决哪一个动作
+      description: 一个动作，不要一次做平台
+    validations:
+      required: true
+  - type: textarea
+    id: data
+    attributes:
+      label: 数据从哪来
+      description: 必须走公开 API，不复制内部事实库
+  - type: input
+    id: repo
+    attributes:
+      label: 现成工具链接 / 仓库
+  - type: input
+    id: maintainer
+    attributes:
+      label: 谁维护
+  - type: textarea
+    id: boundary
+    attributes:
+      label: 隐私 / 许可 / 不做清单

@@ -1,0 +1,40 @@
+name: 赛事源
+description: 推荐一个黑客松 / AI 赛事，附第一源链接
+title: "[赛事源] "
+labels: ["event-source"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: 赛事名称
+    validations:
+      required: true
+  - type: input
+    id: official_url
+    attributes:
+      label: 第一源链接
+      description: 主办方官网 / 官方账号 / 平台官方活动页
+    validations:
+      required: true
+  - type: input
+    id: organizer
+    attributes:
+      label: 主办方
+  - type: input
+    id: deadline
+    attributes:
+      label: 报名截止 / 提交截止
+      description: 请注明是报名还是提交
+  - type: input
+    id: start
+    attributes:
+      label: 开始时间
+  - type: input
+    id: location
+    attributes:
+      label: 城市 / 线上
+  - type: textarea
+    id: notes
+    attributes:
+      label: 补充信息
+      description: 奖金、赛道、赛程、注意事项；没有就留空

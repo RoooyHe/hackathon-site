@@ -1,0 +1,38 @@
+name: 数据纠错
+description: 某条赛事信息不准确，附来源
+title: "[纠错] "
+labels: ["data"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: 条目链接 / ID
+    validations:
+      required: true
+  - type: input
+    id: field
+    attributes:
+      label: 哪个字段
+      description: 名称 / 主办方 / 截止 / 开始 / 城市 / 形式 / 奖金 / 链接
+    validations:
+      required: true
+  - type: input
+    id: wrong
+    attributes:
+      label: 现在写的是什么
+  - type: input
+    id: correct
+    attributes:
+      label: 正确值
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: 官方来源链接
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: 补充说明

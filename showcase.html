@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>黑客松.com · 项目展示 | 全球 AI 黑客松与赛事情报平台</title>
+<meta name="description" content="黑客松.com —— 全球 AI 黑客松与科技赛事的自动化情报平台。1228 场赛事、每日自动更新、多源交叉核验，为投资人、主办方、开发者与政府提供赛事全景。">
+<style>
+  :root{
+    --bg:#0a0d0c; --bg2:#101413; --card:#161b1a; --card2:#1c2321;
+    --ink:#eef4f2; --dim:#9fb0ab; --faint:#5f6f6a;
+    --accent:#b62f12; --accent2:#c75f72; --good:#3f9e6b; --gold:#d9a441;
+    --line:rgba(255,255,255,.09);
+    --mono:'SFMono-Regular',Consolas,'Liberation Mono',Menlo,monospace;
+    --sans:-apple-system,BlinkMacSystemFont,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.65;-webkit-font-smoothing:antialiased}
+  a{color:inherit;text-decoration:none}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+  .kicker{font-family:var(--mono);font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent2);margin-bottom:14px}
+  section{padding:72px 0;border-top:1px solid var(--line)}
+  h2{font-size:34px;line-height:1.2;font-weight:700;letter-spacing:-.01em;margin-bottom:12px}
+  h3{font-size:19px;font-weight:600;margin-bottom:8px}
+  .lead{font-size:18px;color:var(--dim);max-width:760px}
+  .muted{color:var(--dim)}
+  .mono{font-family:var(--mono)}
+  /* NAV */
+  nav{position:sticky;top:0;z-index:50;background:rgba(10,13,12,.82);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;justify-content:space-between;height:58px}
+  .logo{font-weight:700;font-size:16px;letter-spacing:-.01em}
+  .logo b{color:var(--accent)}
+  nav .links{display:flex;gap:26px;font-size:14px;color:var(--dim)}
+  nav .links a:hover{color:var(--ink)}
+  @media(max-width:720px){nav .links{display:none}}
+  /* HERO */
+  .hero{padding:96px 0 80px;position:relative;overflow:hidden}
+  .hero::before{content:"";position:absolute;inset:0;background:
+    radial-gradient(600px 300px at 82% -10%,rgba(182,47,18,.22),transparent 60%),
+    radial-gradient(500px 260px at 8% 8%,rgba(199,95,114,.16),transparent 60%);pointer-events:none}
+  .hero .wrap{position:relative}
+  .hero h1{font-size:52px;line-height:1.08;font-weight:800;letter-spacing:-.02em;margin:18px 0 20px;max-width:820px}
+  .hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+  .hero p.sub{font-size:19px;color:var(--dim);max-width:680px;margin-bottom:34px}
+  .cta{display:flex;gap:14px;flex-wrap:wrap}
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:13px 22px;border-radius:10px;font-size:15px;font-weight:600;border:1px solid var(--line);transition:.18s}
+  .btn.pri{background:var(--accent);border-color:var(--accent);color:#fff}
+  .btn.pri:hover{filter:brightness(1.12)}
+  .btn.gho:hover{border-color:var(--dim);color:var(--ink)}
+  .hero .meta{margin-top:44px;display:flex;gap:34px;flex-wrap:wrap;font-size:13px;color:var(--faint)}
+  .hero .meta b{display:block;font-size:22px;color:var(--ink);font-weight:700;font-family:var(--mono)}
+  @media(max-width:720px){.hero h1{font-size:36px}}
+  /* STAT GRID */
+  .grid{display:grid;gap:16px}
+  .g4{grid-template-columns:repeat(4,1fr)}
+  .g3{grid-template-columns:repeat(3,1fr)}
+  .g2{grid-template-columns:repeat(2,1fr)}
+  @media(max-width:820px){.g4{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:1fr}.g2{grid-template-columns:1fr}}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+  .stat .n{font-family:var(--mono);font-size:34px;font-weight:700;letter-spacing:-.02em}
+  .stat .n .u{font-size:16px;color:var(--faint);margin-left:2px}
+  .stat .l{font-size:13.5px;color:var(--dim);margin-top:6px}
+  /* CARDS */
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .card h3{display:flex;align-items:center;gap:10px}
+  .ico{width:34px;height:34px;border-radius:9px;display:inline-flex;align-items:center;justify-content:center;font-size:17px;background:rgba(182,47,18,.14);border:1px solid rgba(182,47,18,.3);flex:none}
+  ul.clean{list-style:none}
+  ul.clean li{padding:9px 0;border-bottom:1px solid var(--line);font-size:14.5px;color:var(--dim);display:flex;gap:10px}
+  ul.clean li:last-child{border-bottom:none}
+  ul.clean li::before{content:"▸";color:var(--accent);flex:none}
+  /* BAR CHART */
+  .bar{margin-top:8px}
+  .bar .row{display:flex;align-items:center;gap:12px;margin:9px 0;font-size:13px}
+  .bar .row .lab{width:120px;color:var(--dim);flex:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .bar .row .track{flex:1;height:10px;background:rgba(255,255,255,.05);border-radius:6px;overflow:hidden}
+  .bar .row .fill{height:100%;border-radius:6px;background:linear-gradient(90deg,var(--accent),var(--accent2))}
+  .bar .row .val{width:52px;text-align:right;font-family:var(--mono);color:var(--ink);flex:none}
+  /* TAGS */
+  .tags{display:flex;flex-wrap:wrap;gap:9px;margin-top:6px}
+  .tag{font-size:13px;padding:7px 13px;border-radius:999px;background:var(--card2);border:1px solid var(--line);color:var(--dim)}
+  .tag b{color:var(--ink);font-family:var(--mono);font-weight:600}
+  /* DUAL TRACK */
+  .track{border-radius:14px;padding:26px;border:1px solid var(--line)}
+  .track.a{background:linear-gradient(160deg,rgba(63,158,107,.1),var(--card));border-color:rgba(63,158,107,.3)}
+  .track.b{background:linear-gradient(160deg,rgba(217,164,65,.1),var(--card));border-color:rgba(217,164,65,.3)}
+  .track .tag2{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;padding:4px 10px;border-radius:6px;display:inline-block;margin-bottom:12px}
+  .track.a .tag2{background:rgba(63,158,107,.18);color:var(--good)}
+  .track.b .tag2{background:rgba(217,164,65,.18);color:var(--gold)}
+  /* PRINCIPLE */
+  .principle{background:linear-gradient(160deg,rgba(182,47,18,.1),var(--card));border:1px solid rgba(182,47,18,.28);border-radius:16px;padding:34px}
+  .principle p{font-size:18px;max-width:820px}
+  /* FOOTER */
+  footer{border-top:1px solid var(--line);padding:40px 0;color:var(--faint);font-size:13px}
+  footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px}
+  .foot-links{display:flex;gap:20px}
+  .foot-links a:hover{color:var(--dim)}
+  .src{font-size:12px;color:var(--faint);margin-top:22px;font-family:var(--mono)}
+</style>
+</head>
+<body>
+<nav>
+  <div class="wrap">
+    <div class="logo">黑客松<b>.com</b></div>
+    <div class="links">
+      <a href="#vision">愿景</a>
+      <a href="#market">市场</a>
+      <a href="#product">产品</a>
+      <a href="#data">数据</a>
+      <a href="#traction">进展</a>
+      <a href="#model">模式</a>
+      <a href="index.html">进入数据平台 →</a>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="wrap">
+    <div class="kicker">全球 AI 黑客松 · 赛事情报平台</div>
+    <h1>让每一场 AI 黑客松<br>都被<em>看见、被核验、被聚合</em></h1>
+    <p class="sub">黑客松.com 用自动化管线持续抓取、交叉核验全球 AI 黑客松与科技赛事，把它们变成一套可检索、可追踪、可信用的结构化数据资产——服务投资人、主办方、开发者、政府与媒体。</p>
+    <div class="cta">
+      <a class="btn pri" href="index.html">进入数据平台 →</a>
+      <a class="btn gho" href="api/search.json">开发者 API</a>
+      <a class="btn gho" href="transparency.html">透明运营说明</a>
+    </div>
+    <div class="meta">
+      <div><b>1228</b>已收录赛事</div>
+      <div><b>每日</b>自动化更新</div>
+      <div><b>多源</b>交叉核验</div>
+      <div><b>全开源</b>透明运营</div>
+    </div>
+  </div>
+</div>
+
+<!-- VISION -->
+<section id="vision">
+  <div class="wrap">
+    <div class="kicker">愿景 · Vision</div>
+    <h2>AI 时代的赛事发现层</h2>
+    <p class="lead">大模型把开发者推向每一场 AI 黑客松——但赛事信息散落在公众号、官网、海报和社群里，报名窗口短、格式不统一、可信度参差。黑客松.com 做这件事的基础设施：让全球赛事信息第一次以结构化、可核验、持续更新的方式存在。</p>
+    <div class="grid g3" style="margin-top:32px">
+      <div class="card">
+        <h3><span class="ico">🎯</span>一句话定位</h3>
+        <p class="muted" style="font-size:14.5px">全球 AI 黑客松与科技赛事的情报数据库——像 Crunchbase 之于创业公司，我们之于 AI 赛事。</p>
+      </div>
+      <div class="card">
+        <h3><span class="ico">⚡</span>为什么是现在</h3>
+        <p class="muted" style="font-size:14.5px">AI 让"人人可参赛"成为现实：参赛门槛从组建团队降到一个会调 API 的人。赛事供给爆炸，而"发现+信任"层还是空白。</p>
+      </div>
+      <div class="card">
+        <h3><span class="ico">🏛</span>长期形态</h3>
+        <p class="muted" style="font-size:14.5px">全国赛事聚合门户：从温江起步，把政府、主办机构、开发者三方接进同一套数据底座。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARKET -->
+<section id="market">
+  <div class="wrap">
+    <div class="kicker">市场 · Market</div>
+    <h2>一个被验证的供给，一个被忽视的缺口</h2>
+    <div class="grid g2" style="margin-top:32px">
+      <div class="card">
+        <h3>需求侧：谁在找赛事</h3>
+        <ul class="clean">
+          <li><strong>开发者/学生</strong>：找有奖金、有背书、能进简历的 AI 赛事</li>
+          <li><strong>投资机构</strong>：赛事是高纯度早期开发者信号池</li>
+          <li><strong>政府/园区</strong>：办赛需要对标数据与影响力叙事</li>
+          <li><strong>云厂商/模型厂商</strong>：赛事是开发者获取的第一触点</li>
+          <li><strong>媒体</strong>：赛事报道缺统一的事实源</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>供给侧：数据有多碎</h3>
+        <ul class="clean">
+          <li>赛事信息分散在公众号、海报 PDF、社群、海外平台</li>
+          <li>报名窗口短（常见 2-4 周），错过即失效</li>
+          <li>同一赛事多处转载，事实互相矛盾，无权威源</li>
+          <li>人工整理不可持续——这正是自动化管线的价值</li>
+        </ul>
+      </div>
+    </div>
+    <div class="principle" style="margin-top:24px">
+      <p><strong>核心判断：</strong>AI 赛事是开发者经济的"新品类"，它需要自己的数据基础设施。我们不做赛事，我们做赛事的"事实层"——这个位置先占先得。</p>
+    </div>
+    <div class="src">市场判断为团队一手调研结论，非引用数据；引用数字均来自下方"数据资产"节，可逐条核验。</div>
+  </div>
+</section>
+
+<!-- PRODUCT -->
+<section id="product">
+  <div class="wrap">
+    <div class="kicker">产品 · Product</div>
+    <h2>一套管线，四类交付</h2>
+    <p class="lead">每天凌晨，自动化管线抓取多个数据源 → 清洗归一 → 多源交叉核验 → 发布。人只做判定，机器负责重复劳动。</p>
+    <div class="grid g4" style="margin-top:32px">
+      <div class="card">
+        <h3><span class="ico">🌐</span>网站</h3>
+        <p class="muted" style="font-size:14px">赛事浏览、截止倒计时、状态追踪（报名中/进行中/已结束）。当前 <a class="mono" style="color:var(--accent2)" href="index.html">黑客松.com</a></p>
+      </div>
+      <div class="card">
+        <h3><span class="ico">🔌</span>API</h3>
+        <p class="muted" style="font-size:14px">公开 JSON 端点：search.json（全量）/ closing.json（临期提醒）。任何应用可直接消费。</p>
+      </div>
+      <div class="card">
+        <h3><span class="ico">🧩</span>技能包</h3>
+        <p class="muted" style="font-size:14px">面向 AI Agent 的 skill package（OpenAPI + manifest），让 AI 助手直接回答"最近有什么 AI 黑客松"。</p>
+      </div>
+      <div class="card">
+        <h3><span class="ico">🔭</span>情报订阅</h3>
+        <p class="muted" style="font-size:14px">临期/新增/变动推送（构建中）：报名截止前主动提醒，把"数据"变成"服务"。</p>
+      </div>
+    </div>
+    <div class="card" style="margin-top:20px">
+      <h3><span class="ico">🤖</span>自动化管线（工程透明）</h3>
+      <ul class="clean">
+        <li>每日定时无人值守运行：抓取 → 校验 → 发布 → 部署 → 自检探针，全程日志可查</li>
+        <li>发布前多重门禁：JSON 结构校验、撞号检测、URL 重复检测、事实漂移探针（7 项自检全绿才放行）</li>
+        <li>事实层与展示层分离：每条数据带置信度与核验时间，错误可追溯、可回滚</li>
+        <li>零外部依赖的自检体系：任何环节漂移，次日即被发现并告警</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+<!-- DATA -->
+<section id="data">
+  <div class="wrap">
+    <div class="kicker">数据资产 · Data</div>
+    <h2>数字，全部可核验</h2>
+    <p class="lead">以下所有数字来自主库快照（2026-09-16），每一条都能通过公开 API 或站点页面逐条核对。我们不放无法证实的数字。</p>
+    <div class="grid g4" style="margin-top:32px">
+      <div class="stat"><div class="n">1228</div><div class="l">已收录赛事（全量库）</div></div>
+      <div class="stat"><div class="n">485</div><div class="l">当前活跃（报名中 478 + 进行中 7）</div></div>
+      <div class="stat"><div class="n">1191<span class="u">条</span></div><div class="l">高置信度记录（多源核验）</div></div>
+      <div class="stat"><div class="n">1218</div><div class="l">2026 年内核验通过的记录</div></div>
+    </div>
+    <div class="grid g2" style="margin-top:24px">
+      <div class="card">
+        <h3>主办方类型分布</h3>
+        <div class="bar">
+          <div class="row"><span class="lab">国际平台</span><span class="track"><span class="fill" style="width:100%"></span></span><span class="val">963</span></div>
+          <div class="row"><span class="lab">待归类</span><span class="track"><span class="fill" style="width:16%"></span></span><span class="val">158</span></div>
+          <div class="row"><span class="lab">企业</span><span class="track"><span class="fill" style="width:4%"></span></span><span class="val">39</span></div>
+          <div class="row"><span class="lab">高校</span><span class="track"><span class="fill" style="width:3%"></span></span><span class="val">32</span></div>
+          <div class="row"><span class="lab">社区</span><span class="track"><span class="fill" style="width:2%"></span></span><span class="val">19</span></div>
+          <div class="row"><span class="lab">协会/政府/园区</span><span class="track"><span class="fill" style="width:1.5%"></span></span><span class="val">17</span></div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>数据质量承诺</h3>
+        <div class="tags">
+          <span class="tag">高置信 <b>1191</b> / 中 <b>25</b> / 低 <b>12</b></span>
+          <span class="tag">官方链接 <b>1221</b></span>
+          <span class="tag">截止字段 <b>320</b></span>
+        </div>
+        <ul class="clean" style="margin-top:14px">
+          <li>每条记录带置信度标签，低质数据显式标出而非悄悄删除</li>
+          <li>1221 条带官方原始链接，任何一条都可点击溯源</li>
+          <li>只增不删：所有变更留痕，删除=审计事件</li>
+          <li>事实漂移探针每日自检，文档与数据不一致即告警</li>
+        </ul>
+      </div>
+    </div>
+    <div class="card" style="margin-top:20px">
+      <h3>覆盖地域（按城市 Top 10）</h3>
+      <div class="tags">
+        <span class="tag">Paris <b>35</b></span>
+        <span class="tag">Online <b>11</b></span>
+        <span class="tag">深圳 <b>8</b></span>
+        <span class="tag">San Francisco <b>4</b></span>
+        <span class="tag">中国-台北 <b>3</b></span>
+        <span class="tag">新加坡 <b>3</b></span>
+        <span class="tag">Ghaziabad <b>3</b></span>
+        <span class="tag">杭州 <b>2</b></span>
+        <span class="tag">苏州 <b>2</b></span>
+        <span class="tag">Greater Noida <b>2</b></span>
+      </div>
+      <p class="muted" style="font-size:13px;margin-top:14px">注：城市字段明确覆盖 162/1228，完整地域分布是数据侧正在补齐的下一块（158 条待归类中含大量地域信息待提取）。我们宁可标注"未完成"，也不虚报覆盖。</p>
+    </div>
+    <div class="src">快照时间：2026-09-16 · 来源：主库 hackathons.json · 公开核验入口：api/search.json</div>
+  </div>
+</section>
+
+<!-- TRACTION -->
+<section id="traction">
+  <div class="wrap">
+    <div class="kicker">进展 · Traction</div>
+    <h2>已经在跑的事实，不是规划</h2>
+    <div class="grid g2" style="margin-top:32px">
+      <div class="card">
+        <h3>平台侧</h3>
+        <ul class="clean">
+          <li>主站上线并每日自动更新（无人值守管线，全程日志可查）</li>
+          <li>独立域名 + 搜索引擎收录进行中（GSC 已提交）</li>
+          <li>公开 API + AI Agent 技能包已交付第三方使用</li>
+          <li>运营过程全透明：透明页记录每次数据变更与修正</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>赛事侧（团队自身参赛）</h3>
+        <ul class="clean">
+          <li><strong>2026「息壤杯」全国人工智能 OPC 创新大赛：晋级复赛</strong>（江苏省政府指导、中国电信主办）</li>
+          <li>复赛线上答辩 + 材料评审进行中（截止 2026-10-10）</li>
+          <li>与开放原子开源基金会生态（AtomGit 平台）完成前期对接</li>
+        </ul>
+      </div>
+    </div>
+    <div class="grid g3" style="margin-top:20px">
+      <div class="stat"><div class="n">7<span class="u">/7</span></div><div class="l">每日自检探针全绿（当前）</div></div>
+      <div class="stat"><div class="n">24<span class="u">h</span></div><div class="l">数据新鲜度（每日凌晨更新）</div></div>
+      <div class="stat"><div class="n">0<span class="u">次</span></div><div class="l">主库数据丢失事件（只增不删 + 备份）</div></div>
+    </div>
+    <div class="src">每条均可现场演示核验：进入数据平台 → 任选一条赛事 → 点击官方链接 → 对照本站记录。</div>
+  </div>
+</section>
+
+<!-- MODEL -->
+<section id="model">
+  <div class="wrap">
+    <div class="kicker">业务模型 · Dual-Track</div>
+    <h2>双轨现实：先跑通，再放大</h2>
+    <div class="grid g2" style="margin-top:32px">
+      <div class="track a">
+        <span class="tag2">Track A · 自负盈亏</span>
+        <h3>让平台自己养活自己</h3>
+        <ul class="clean">
+          <li>当前成本结构极轻：域名 + 托管月费级，核心投入为工程时间</li>
+          <li>变现路径（按启动顺序）：情报订阅 → 主办方数据服务 → 开发者会员</li>
+          <li>原则：任何动作先问"是否改善现金流或成本"，否则不做</li>
+        </ul>
+      </div>
+      <div class="track b">
+        <span class="tag2">Track B · 融资就绪</span>
+        <h3>把引擎的转速讲给资本听</h3>
+        <ul class="clean">
+          <li>资产叙事：独家数据层 + 全自动管线 + 国家级基金会生态对接</li>
+          <li>traction 证据：可核验数据规模、复赛晋级、透明运营记录</li>
+          <li>原则：融资加速一台已经在跑的引擎，不替代引擎</li>
+        </ul>
+      </div>
+    </div>
+    <div class="principle" style="margin-top:24px">
+      <p><strong>红线：</strong>不为融资叙事牺牲生存。所有对外数字以本页面为准——因为它们全部可以被现场核验。</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT / CTA -->
+<section>
+  <div class="wrap">
+    <div class="kicker">合作 · Contact</div>
+    <h2>数据、合作与参与</h2>
+    <div class="grid g3" style="margin-top:32px">
+      <div class="card">
+        <h3>我是投资人/机构</h3>
+        <p class="muted" style="font-size:14.5px">本页即数据资产概览，全部数字可现场核验。完整 BP 与运营审计记录可预约演示。</p>
+      </div>
+      <div class="card">
+        <h3>我是主办方/政府</h3>
+        <p class="muted" style="font-size:14.5px">你的赛事可以进入全国赛事聚合。数据接入规范见 API 文档，收录判据公开透明。</p>
+      </div>
+      <div class="card">
+        <h3>我是开发者/AI</h3>
+        <p class="muted" style="font-size:14.5px">公开 API 与技能包已就绪，把"最近有什么 AI 黑客松"接进你的产品。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>黑客松.com · 全球 AI 黑客松与赛事情报平台 · 数据每日更新，全开源透明运营</div>
+    <div class="foot-links">
+      <a href="index.html">数据平台</a>
+      <a href="about.html">关于</a>
+      <a href="transparency.html">透明运营</a>
+      <a href="api/search.json">API</a>
+    </div>
+  </div>
+</footer>
+
+<!-- 订阅表单（统计订阅部署 2026-09-16） -->
+<div style="max-width:520px;margin:40px auto;padding:26px;border:1px solid rgba(255,255,255,.1);border-radius:14px;background:#161b1a">
+  <h3 style="margin:0 0 8px;font-size:18px;color:#eef4f2">订阅「即将截止赛事」提醒</h3>
+  <p style="margin:0 0 16px;font-size:14px;color:#9fb0ab">每周自动推送即将截止的 AI 黑客松/赛事，邮箱不外泄、可随时退订。</p>
+  <form id="subform" style="display:flex;gap:10px">
+    <input type="email" id="subemail" placeholder="you@example.com" required
+      style="flex:1;padding:12px;border-radius:9px;border:1px solid rgba(255,255,255,.14);background:#0a0d0c;color:#eef4f2;font-size:14px">
+    <button type="submit"
+      style="padding:12px 20px;border:none;border-radius:9px;background:linear-gradient(90deg,#b62f12,#c75f72);color:#fff;font-size:14px;cursor:pointer">订阅</button>
+  </form>
+  <p id="submsg" style="margin:12px 0 0;font-size:13px;color:#3f9e6b;min-height:18px"></p>
+</div>
+<script>
+  (function () {
+    var f = document.getElementById('subform');
+    if (!f) return;
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var email = document.getElementById('subemail').value;
+      var msg = document.getElementById('submsg');
+      fetch('/api/subscribe', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: email })
+      }).then(function (r) { return r.json(); }).then(function (d) {
+        if (d.ok) { msg.style.color = '#3f9e6b'; msg.textContent = '已订阅 ✓（当前 ' + d.total + ' 人）'; f.reset(); }
+        else { msg.style.color = '#c75f72'; msg.textContent = '邮箱格式不对，请重试'; }
+      }).catch(function () { msg.style.color = '#c75f72'; msg.textContent = '网络错误，请稍后重试'; });
+    });
+  })();
+</script>
+</body>
+</html>

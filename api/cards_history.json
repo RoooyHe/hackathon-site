@@ -1,0 +1,902 @@
+[
+  {
+    "at": "2026-10-15T15:32:18.373Z",
+    "events_published": 2806,
+    "mainlib": 2860,
+    "cities": 330,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-15T15:37:38.702Z",
+    "events_published": 2806,
+    "mainlib": 2860,
+    "cities": 330,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-15T16:46:34.116Z",
+    "events_published": 2806,
+    "mainlib": 2860,
+    "cities": 330,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-15T16:47:29.534Z",
+    "events_published": 2806,
+    "mainlib": 2860,
+    "cities": 330,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-15T18:59:04.139Z",
+    "events_published": 2822,
+    "mainlib": 2876,
+    "cities": 330,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-15T18:59:51.094Z",
+    "events_published": 2822,
+    "mainlib": 2876,
+    "cities": 330,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-15T20:47:38.782Z",
+    "events_published": 2822,
+    "mainlib": 2876,
+    "cities": 330,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-15T20:48:04.936Z",
+    "events_published": 2822,
+    "mainlib": 2876,
+    "cities": 330,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-15T22:46:46.772Z",
+    "events_published": 2823,
+    "mainlib": 2877,
+    "cities": 330,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-15T22:47:14.596Z",
+    "events_published": 2823,
+    "mainlib": 2877,
+    "cities": 330,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-15T23:31:59.529Z",
+    "events_published": 144,
+    "mainlib": 2877,
+    "cities": 330,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-15T23:37:24.287Z",
+    "events_published": 144,
+    "mainlib": 2877,
+    "cities": 330,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-16T00:48:13.676Z",
+    "events_published": 144,
+    "mainlib": 2882,
+    "cities": 332,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-16T00:49:05.454Z",
+    "events_published": 144,
+    "mainlib": 2882,
+    "cities": 332,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-16T02:47:39.234Z",
+    "events_published": 144,
+    "mainlib": 2884,
+    "cities": 332,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-16T02:48:18.558Z",
+    "events_published": 144,
+    "mainlib": 2884,
+    "cities": 332,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-16T04:47:44.223Z",
+    "events_published": 144,
+    "mainlib": 2884,
+    "cities": 332,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-16T04:48:25.600Z",
+    "events_published": 144,
+    "mainlib": 2884,
+    "cities": 332,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-16T08:11:07.949Z",
+    "events_published": 0,
+    "mainlib": 2884,
+    "cities": 332,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-16T08:19:22.160Z",
+    "events_published": 0,
+    "mainlib": 2884,
+    "cities": 332,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-16T08:23:43.706Z",
+    "events_published": 0,
+    "mainlib": 2884,
+    "cities": 332,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-16T09:31:44.111Z",
+    "events_published": 7,
+    "mainlib": 2884,
+    "cities": 332,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-16T17:01:05.886Z",
+    "events_published": 7,
+    "mainlib": 2912,
+    "cities": 333,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-16T17:05:23.700Z",
+    "events_published": 7,
+    "mainlib": 2912,
+    "cities": 333,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-16T18:47:38.246Z",
+    "events_published": 7,
+    "mainlib": 2913,
+    "cities": 333,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-16T18:48:53.943Z",
+    "events_published": 7,
+    "mainlib": 2913,
+    "cities": 333,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-16T20:47:29.001Z",
+    "events_published": 7,
+    "mainlib": 2914,
+    "cities": 334,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-16T20:48:16.295Z",
+    "events_published": 7,
+    "mainlib": 2914,
+    "cities": 334,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-16T22:47:27.112Z",
+    "events_published": 7,
+    "mainlib": 2914,
+    "cities": 334,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-16T22:48:03.344Z",
+    "events_published": 7,
+    "mainlib": 2914,
+    "cities": 334,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-17T00:47:03.339Z",
+    "events_published": 7,
+    "mainlib": 2917,
+    "cities": 334,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-17T00:47:35.757Z",
+    "events_published": 7,
+    "mainlib": 2917,
+    "cities": 334,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-17T14:47:37.791Z",
+    "events_published": 7,
+    "mainlib": 2937,
+    "cities": 336,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-17T14:49:37.357Z",
+    "events_published": 7,
+    "mainlib": 2937,
+    "cities": 336,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-17T16:23:21.569Z",
+    "events_published": 7,
+    "mainlib": 2937,
+    "cities": 336,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-17T16:47:56.771Z",
+    "events_published": 12,
+    "mainlib": 2940,
+    "cities": 338,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-17T16:48:31.776Z",
+    "events_published": 12,
+    "mainlib": 2940,
+    "cities": 338,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-17T16:54:55.043Z",
+    "events_published": 12,
+    "mainlib": 2940,
+    "cities": 338,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-17T18:47:06.492Z",
+    "events_published": 12,
+    "mainlib": 2940,
+    "cities": 338,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-17T18:47:36.209Z",
+    "events_published": 12,
+    "mainlib": 2940,
+    "cities": 338,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-17T20:49:18.357Z",
+    "events_published": 12,
+    "mainlib": 2961,
+    "cities": 340,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-17T20:49:46.672Z",
+    "events_published": 12,
+    "mainlib": 2961,
+    "cities": 340,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-17T22:30:09.762Z",
+    "events_published": 13,
+    "mainlib": 2961,
+    "cities": 340,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-17T22:47:02.912Z",
+    "events_published": 13,
+    "mainlib": 2961,
+    "cities": 340,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-17T22:47:53.407Z",
+    "events_published": 13,
+    "mainlib": 2961,
+    "cities": 340,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T00:47:11.136Z",
+    "events_published": 13,
+    "mainlib": 2968,
+    "cities": 345,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T00:48:16.498Z",
+    "events_published": 13,
+    "mainlib": 2968,
+    "cities": 345,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T01:16:52.401Z",
+    "events_published": 420,
+    "mainlib": 2968,
+    "cities": 410,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T01:18:02.636Z",
+    "events_published": 420,
+    "mainlib": 2968,
+    "cities": 410,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T01:20:08.660Z",
+    "events_published": 420,
+    "mainlib": 2968,
+    "cities": 410,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T01:22:19.421Z",
+    "events_published": 422,
+    "mainlib": 2968,
+    "cities": 411,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T03:11:12.294Z",
+    "events_published": 811,
+    "mainlib": 2968,
+    "cities": 411,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T04:00:30.806Z",
+    "events_published": 821,
+    "mainlib": 2968,
+    "cities": 413,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T06:50:03.078Z",
+    "events_published": 869,
+    "mainlib": 2968,
+    "cities": 421,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T09:17:42.285Z",
+    "events_published": 869,
+    "mainlib": 2968,
+    "cities": 421,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T09:18:23.566Z",
+    "events_published": 869,
+    "mainlib": 2968,
+    "cities": 421,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T09:19:58.097Z",
+    "events_published": 869,
+    "mainlib": 2968,
+    "cities": 421,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T09:26:46.391Z",
+    "events_published": 869,
+    "mainlib": 2968,
+    "cities": 421,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T09:36:06.479Z",
+    "events_published": 866,
+    "mainlib": 2968,
+    "cities": 421,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T11:41:53.328Z",
+    "events_published": 866,
+    "mainlib": 2974,
+    "cities": 421,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T11:43:01.950Z",
+    "events_published": 866,
+    "mainlib": 2974,
+    "cities": 421,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T11:51:17.449Z",
+    "events_published": 866,
+    "mainlib": 2974,
+    "cities": 422,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T12:07:40.537Z",
+    "events_published": 866,
+    "mainlib": 2974,
+    "cities": 422,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T12:08:19.540Z",
+    "events_published": 866,
+    "mainlib": 2974,
+    "cities": 422,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T12:10:07.335Z",
+    "events_published": 866,
+    "mainlib": 2974,
+    "cities": 422,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T12:49:31.733Z",
+    "events_published": 866,
+    "mainlib": 2974,
+    "cities": 422,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T13:03:48.127Z",
+    "events_published": 866,
+    "mainlib": 2974,
+    "cities": 422,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T15:37:43.367Z",
+    "events_published": 866,
+    "mainlib": 2976,
+    "cities": 422,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T15:54:07.497Z",
+    "events_published": 866,
+    "mainlib": 2976,
+    "cities": 422,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T15:55:29.231Z",
+    "events_published": 866,
+    "mainlib": 2976,
+    "cities": 422,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T15:57:46.552Z",
+    "events_published": 866,
+    "mainlib": 2976,
+    "cities": 422,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T16:11:26.703Z",
+    "events_published": 866,
+    "mainlib": 2976,
+    "cities": 422,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T16:37:28.547Z",
+    "events_published": 866,
+    "mainlib": 2976,
+    "cities": 422,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T16:49:39.911Z",
+    "events_published": 866,
+    "mainlib": 2976,
+    "cities": 422,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T17:37:00.152Z",
+    "events_published": 866,
+    "mainlib": 2976,
+    "cities": 422,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T17:49:43.794Z",
+    "events_published": 866,
+    "mainlib": 2976,
+    "cities": 422,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T18:36:18.765Z",
+    "events_published": 866,
+    "mainlib": 2976,
+    "cities": 422,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T18:48:11.349Z",
+    "events_published": 866,
+    "mainlib": 2976,
+    "cities": 422,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T19:36:22.769Z",
+    "events_published": 866,
+    "mainlib": 2976,
+    "cities": 422,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T19:48:12.606Z",
+    "events_published": 866,
+    "mainlib": 2976,
+    "cities": 422,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T20:36:22.718Z",
+    "events_published": 866,
+    "mainlib": 2976,
+    "cities": 422,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T20:48:16.649Z",
+    "events_published": 866,
+    "mainlib": 2976,
+    "cities": 422,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T21:36:43.517Z",
+    "events_published": 866,
+    "mainlib": 2976,
+    "cities": 422,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T21:49:40.223Z",
+    "events_published": 866,
+    "mainlib": 2976,
+    "cities": 422,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T22:36:15.837Z",
+    "events_published": 866,
+    "mainlib": 2976,
+    "cities": 422,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T22:48:10.576Z",
+    "events_published": 866,
+    "mainlib": 2976,
+    "cities": 422,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T23:36:33.362Z",
+    "events_published": 866,
+    "mainlib": 2976,
+    "cities": 422,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-18T23:48:55.222Z",
+    "events_published": 866,
+    "mainlib": 2976,
+    "cities": 422,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-19T00:48:54.206Z",
+    "events_published": 866,
+    "mainlib": 2988,
+    "cities": 423,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-19T01:26:38.372Z",
+    "events_published": 866,
+    "mainlib": 2988,
+    "cities": 423,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  }
+]

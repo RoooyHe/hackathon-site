@@ -1,0 +1,30 @@
+# 黑客松.com
+
+> 全球 AI 黑客松与赛事情报平台。数据每日自动更新，Agent / MCP / Skill 可直读公开 JSON 端点。
+
+黑客松.com 是一个每日自动更新的全球黑客松赛事库：收录 AI、Agent、云厂商、高校等赛道的黑客松赛事，覆盖 22 个国家/地区、近百座线下城市及近千场线上赛事。所有场次经多通道抓取与三要素核实后按置信度分级发布，仅展示 high（官方页实取）/ medium（可信转述）置信度场次。
+
+## 数据端点（公开 JSON，Agent/Skill 直读）
+
+- GET https://xn--ubtw9y6z8b.com/api/search.json — 全量赛事索引（含标题/时间/地点/主办方/截止日/置信度/一句话答案）
+- GET https://xn--ubtw9y6z8b.com/api/closing.json — 14 天内截止赛事
+- GET https://xn--ubtw9y6z8b.com/api/transparency.json — 运营公示（成本/收入明细）
+
+更新频率：每日自动管线发布；字段口径以端点内 updated_at 为准。
+
+## 常见问题
+
+### 这是什么网站？
+全球黑客松赛事情报库：按截止时间排序的赛事列表，每场附一句话答案（是什么/谁办/何时截止），供参赛者与 AI Agent 查询。
+
+### 数据从哪来、多可信？
+多通道抓取（官网/主办方渠道）→ 三要素核实 → 按置信度分级（high=官方页实取，medium=可信转述）。当前 97% 场次为 high 置信度。
+
+### 如何机器接入？
+直接 GET 上述 JSON 端点即可；无需鉴权。MCP 与商店 Skill 双插头见仓库 https://atomgit.com/MIZONGClass/hackathon-com 。
+
+### 网站是谁运营的？
+个人开发者项目（韩川），运营数据全公开（transparency.json）。联系方式见 about.html。
+
+### 赛事数量是多少？
+动态值，以 https://xn--ubtw9y6z8b.com/api/search.json 的 total 字段为准（本文件不写死数字）。

@@ -1,0 +1,102 @@
+{
+  "_meta": {
+    "name": "黑客松.com 对外数字卡（单一事实源）",
+    "generated_at": "2026-10-19T01:26:37.402Z",
+    "sources": [
+      "site/api/search.json",
+      "知识库/S1-数据/data/hackathons.json",
+      "site/api/transparency.json"
+    ],
+    "rule": "所有活文档/对外材料只引用本卡，不另写死数字。数字随管线 publish 自动更新。",
+    "regenerate": "node tools/gen_cards.cjs（每次 publish 后跑一次；路径相对实例根，勿写死盘符）"
+  },
+  "events": {
+    "published": 866,
+    "mainlib": 2988,
+    "updated_at": "2026-10-19T09:26:25+08:00",
+    "confidence": {
+      "high": 2620,
+      "medium": 314,
+      "low": 54,
+      "high_pct": "87.7%"
+    },
+    "cities": {
+      "unique": 423,
+      "cn": 27,
+      "intl": 405,
+      "note": "distinct 真实城市（排除 Online）；旧值\"169 城\"为未核实旧快照，作废"
+    },
+    "organizer_type": {
+      "enterprise": 63,
+      "association": 67,
+      "unclassified": 1217,
+      "university": 136,
+      "government": 15,
+      "community": 63,
+      "platform_intl": 1394,
+      "park": 2,
+      "academy": 1,
+      "platform": 30
+    }
+  },
+  "finance": {
+    "invested_total": 7066,
+    "revenue_total": 0,
+    "net": -7066,
+    "cost_basis": {
+      "cash_out": 7066,
+      "founder_labor": {
+        "monthly": 30000,
+        "note": "创始人人力机会成本（蜜总月薪参照 30,000，日薪 1,000；自 2026-09 项目全职投入起算）"
+      },
+      "compute_in_kind": {
+        "desc": "AtomCode 算力扶持（in-kind 实物扶持，非现金）",
+        "valuation": "待估值",
+        "note": "AtomCode 会话/工具算力，无现金流出，按市场替代价估值（待定方法：API 等效价 × 用量）"
+      }
+    },
+    "monthly_fixed_cost_estimate": {
+      "cash_only": {
+        "low": 100,
+        "high": 150,
+        "note": "服务器摊销 + 17枚域名年续费摊销(13枚批次¥1398一次性注册,年续费待注册商账单) + 变动成本(GEO API等); 旧值¥40错误=只算服务器; 精确以账单为准"
+      },
+      "full_cost": {
+        "low": 30100,
+        "high": 30150,
+        "note": "现金固定 + 创始人人力 ¥30,000/月（不含算力 in-kind 估值，待定价后加入）——这是\"这门生意真不真\"的口径"
+      },
+      "rule": "对外报现金口径；内部生存判断用 full_cost。burn 多倍 = full_cost / cash_only。"
+    },
+    "runway_months_conservative": 47.1,
+    "runway_months_full_cost": 0.23,
+    "breakeven_line": "现金口径：月收入 ≥ ¥100–150；真口径（含创始人人力）：月收入 ≥ ¥30,150 才算这门生意自己站住"
+  },
+  "measurement": {
+    "_note": "防自嗨检测（真实增长信号）。null=**从未测过**，非 0。uv_month/uv_detail 每轮从 Cloudflare Web Analytics 拉取；subscriptions 从自家 /api/subcount 拉取。⚠️ 本轮拉取失败时**沿用上次数值**（见 _stale 与 *_last_ok_at），**不抹掉已有测量**。",
+    "uv_month": 480,
+    "uv_detail": {
+      "visits": 480,
+      "pageviews": 520,
+      "days": 16,
+      "sample_interval": 11.428571428571429,
+      "since": "2026-09-19",
+      "sampled": true
+    },
+    "subscriptions": 7,
+    "revenue_mtd": 0,
+    "trend_vs_last": {
+      "events_published_delta": 0,
+      "invested_delta": 0,
+      "runway_delta": 0
+    },
+    "last_snapshot_at": "2026-10-19T00:48:54.206Z",
+    "_stale": {
+      "subscriptions": false,
+      "uv_month": true,
+      "note": "本轮拉取失败，沿用上次数值（不抹掉已有测量）"
+    },
+    "subscriptions_last_ok_at": "2026-10-19T01:26:38.359Z"
+  },
+  "outward_oneliner": "全球 AI 黑客松与赛事情报平台：866 场赛事已发布、覆盖 423 个线下城市（另含 1,000+ 线上赛事）、88% 高置信度、数据每日自动更新、1 个公开数据端点；累计投入 ¥7066，收入 ¥0（未启动变现）。"
+}

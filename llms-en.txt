@@ -1,0 +1,30 @@
+# 黑客松.com (Hackathon.com Chinese domain)
+
+> Global AI hackathon & competition intelligence platform. Data refreshed daily by an automated pipeline; public JSON endpoints are open for agents — no auth required.
+
+黑客松.com is a Chinese-language intelligence layer for global hackathons: a curated, continuously updated database of AI, agent, cloud-vendor, university and community hackathons, covering 22 countries/regions, nearly 100 offline cities and close to 1,000 online events. Every listing is multi-source verified and confidence-graded; only high (verified from official pages) and medium (credible secondary sources) confidence events are published.
+
+## Public data endpoints (JSON, agent-readable)
+
+- GET https://xn--ubtw9y6z8b.com/api/search.json — full event index (name / organizer / dates / city / mode / prize / lifecycle / confidence / one-line answer)
+- GET https://xn--ubtw9y6z8b.com/api/closing.json — events closing within 14 days
+- GET https://xn--ubtw9y6z8b.com/api/transparency.json — public operating ledger (costs & revenue)
+
+Update cadence: automated pipeline publishes daily; trust the `updated_at` field inside each endpoint.
+
+## FAQ
+
+### What is this site?
+A Chinese-language hackathon intelligence database: events sorted by deadline, each with a one-line answer (what / who runs it / when it closes), built for human participants and AI agents alike.
+
+### How reliable is the data?
+Multi-channel scraping → three-point verification → confidence grading (high = taken from official pages, medium = credible secondary source). ~97% of listings are high confidence.
+
+### How do agents integrate?
+Just GET the JSON endpoints above — no auth, no key. MCP server and store Skills are available; see the open-source repo at https://atomgit.com/MIZONGClass/hackathon-com .
+
+### Who runs it?
+An independent developer project (Han Chuan, veteran founder). Full operating costs and revenue are published openly in transparency.json.
+
+### How many events are listed?
+A live number — always read `total` from https://xn--ubtw9y6z8b.com/api/search.json (never a hardcoded figure).

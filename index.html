@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
 <meta charset="UTF-8">
@@ -6,6 +6,14 @@
 <title>黑客松.com · 全球 AI 黑客松赛事库</title>
 <meta name="description" content="每日自动更新的全球黑客松赛事库：AI、Agent、云厂商、高校赛，按截止时间排序，附一句话答案。Agent/MCP/Skill 直读数据接口开放。">
 <script type="application/ld+json" id="event-jsonld"></script>
+<script>
+// night mode：先于渲染应用主题（localStorage > 系统偏好），避免闪烁
+(function(){
+  var t = localStorage.getItem('hkd-theme');
+  if (!t) t = (window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+  document.documentElement.setAttribute('data-theme', t);
+})();
+</script>
 <script src="api/data.js"></script>
 <style>
   /* ---- design tokens（Ploy 式浅色）：改这里即可全局换肤 ---- */
@@ -19,6 +27,26 @@
     --shadow:0 12px 32px rgba(20,20,20,.10);
     --mono:"Cascadia Code","SF Mono",Consolas,monospace;
   }
+  /* ---- night mode：data-theme 覆盖层，只动颜色 token ---- */
+  html[data-theme="dark"] {
+    --bg:#12130f; --card:#1c1e18; --card2:#191b15; --line:#33362c; --line2:#43473a;
+    --tx:#e8e6dc; --dim:#a5a396; --faint:#6d6c60;
+    --acc:#f05fb4; --acc2:#e8e6dc; --ok:#3fce8a; --warn:#e0b84f; --hot:#f05fb4;
+    --lime:#d3fa7e; --yellow:#fbf56e; --blue:#8ea0e8;
+    --shadow:0 12px 32px rgba(0,0,0,.45);
+  }
+  html[data-theme="dark"] body {
+    background-image:radial-gradient(720px 380px at 85% -6%, rgba(240,95,180,.10), transparent 60%),
+                     radial-gradient(640px 340px at 6% -4%, rgba(142,160,232,.12), transparent 60%);
+  }
+  .theme-toggle {
+    position:fixed; top:14px; right:14px; z-index:99;
+    border:1px solid var(--line2); border-radius:999px;
+    background:var(--card); color:var(--tx);
+    width:38px; height:38px; font-size:17px; cursor:pointer;
+    box-shadow:var(--shadow); line-height:1;
+  }
+  .theme-toggle:hover { border-color:var(--acc); }
   * { box-sizing:border-box; margin:0; padding:0; }
   html { scroll-behavior:smooth; }
   body { background:var(--bg); color:var(--tx); font-family:"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif; line-height:1.65;
@@ -35,6 +63,27 @@
   .hero p.lead { font-size:1.02rem; color:var(--dim); margin:0 0 var(--sp-5); max-width:640px; }
   .hero p.lead b { color:var(--tx); font-weight:600; }
   .stats { display:flex; gap:var(--sp-3); flex-wrap:wrap; }
+  /* ---- 合作伙伴位（AtomCode · 2026-09-25 立）---- */
+  /* 价值置换：我方给曝光（首屏可见），对方给算力/工具链——比只发提案更实在 */
+  .promo {
+    display:flex; align-items:center; gap:var(--sp-3); flex-wrap:wrap;
+    margin:var(--sp-3) 0 var(--sp-4);
+    padding:var(--sp-3) var(--sp-4);
+    background:linear-gradient(90deg, rgba(200,247,92,.20), rgba(185,200,232,.16));
+    border:1px solid var(--line2); border-radius:var(--r-m);
+  }
+  .promo .tag {
+    font-size:.72rem; font-weight:700; letter-spacing:.4px;
+    background:var(--tx); color:var(--bg); border-radius:999px; padding:3px 9px; white-space:nowrap;
+  }
+  .promo .txt { font-size:.92rem; color:var(--dim); flex:1 1 240px; }
+  .promo .txt b { color:var(--tx); font-weight:700; }
+  .promo a.cta {
+    font-size:.86rem; font-weight:700; white-space:nowrap;
+    color:var(--tx); border:1px solid var(--line2); border-radius:999px;
+    padding:6px 14px; text-decoration:none; background:var(--card);
+  }
+  .promo a.cta:hover { border-color:var(--tx); }
   .stat { background:var(--card); border:1px solid var(--line); border-radius:var(--r-m);
     padding:var(--sp-3) var(--sp-4); min-width:150px; transition:border-color .18s, transform .18s, box-shadow .18s; }
   .stat:hover { border-color:var(--line2); transform:translateY(-2px); box-shadow:var(--shadow); }
@@ -53,9 +102,15 @@
   .filters input:focus, .filters select:focus { outline:none; border-color:var(--tx); box-shadow:0 0 0 3px rgba(20,20,20,.08); }
   .filters input { flex:1; min-width:230px; }
   .chips { display:flex; gap:var(--sp-2); flex-wrap:wrap; margin:0 0 var(--sp-4); }
+  /* 筛选控件宽度由 JS fitSelects() 按「当前选中项文字」实测设置（2026-09-25 蜜总要求），
+     否则浏览器按最长选项撑宽 → 显示「cn 中国」的按钮却和「全部国家/地区」一样宽 */
+  .filters select { width:auto; }
   .chip { padding:5px 13px; border-radius:999px; border:1px solid var(--line2); background:transparent; color:var(--dim); cursor:pointer; font-size:.82rem; transition:all .15s; }
   .chip:hover { color:var(--tx); border-color:var(--tx); }
   .chip.active { background:var(--acc2); border-color:var(--acc2); color:#fff; }
+  #months { flex-direction:column; align-items:flex-start; }
+  .month-row { display:flex; gap:var(--sp-2); flex-wrap:wrap; align-items:center; }
+  .month-label { font-size:.72rem; color:var(--dim); min-width:3.4em; }
 
   /* ---- 卡片：白卡 + 柔影 ---- */
   .card { position:relative; background:var(--card); border:1px solid var(--line); border-radius:var(--r-m);
@@ -78,20 +133,6 @@
   .count-live { color:var(--dim); font-size:.85rem; }
   .count-live b { color:var(--hot); font-variant-numeric:tabular-nums; }
 
-  /* ---- 日历 ---- */
-  .cal { display:none; background:var(--card); border:1px solid var(--line); border-radius:var(--r-m); padding:var(--sp-4); margin-bottom:var(--sp-4); }
-  .cal-head { display:flex; align-items:center; justify-content:space-between; margin-bottom:var(--sp-3); }
-  .cal-head button { background:var(--card); border:1px solid var(--line2); color:var(--tx); border-radius:999px; padding:4px 14px; cursor:pointer; font-size:.95rem; transition:border-color .15s; }
-  .cal-head button:hover { border-color:var(--tx); }
-  .cal-grid { display:grid; grid-template-columns:repeat(7,1fr); gap:4px; }
-  .cal-wd { color:var(--dim); font-size:.75rem; text-align:center; padding:var(--sp-1) 0; }
-  .cal-cell { min-height:76px; border:1px solid var(--line); border-radius:var(--r-s); padding:4px; font-size:.78rem; background:var(--card2); }
-  .cal-cell.dim { opacity:.35; }
-  .cal-cell .dn { color:var(--dim); }
-  .cal-cell .ev { display:block; color:#4f46e5; text-decoration:none; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; margin-top:3px; border-radius:4px; padding:0 3px; }
-  .cal-cell .ev:hover { background:rgba(79,70,229,.10); }
-  .cal-cell .ev.dl { color:var(--hot); }
-
   /* ---- 管线时间轴 ---- */
   .pipe { margin-top:var(--sp-7); }
   .pipe h2, .pipe p.lead { margin-bottom:var(--sp-2); }
@@ -111,21 +152,32 @@
 </style>
 </head>
 <body>
+<button class="theme-toggle" id="themeToggle" title="切换夜间/日间模式" aria-label="切换夜间/日间模式">🌙</button>
 <div class="wrap">
   <section class="hero">
     <h1>黑客松<span class="dot">.com</span></h1>
-    <div class="giant">该报哪一个，<em>一眼看全</em>。</div>
-    <p class="lead">全球 <b>AI 黑客松赛事库</b>——不用翻十个网站，<b>截止倒计时、奖金、报名入口</b>都在这里。数据每 2 小时自动更新，Agent 可直读。</p>
+    <div class="giant">全球黑客松和 <em>AI 赛事库</em></div>
+    <p class="lead">中国 <b id="stCn">…</b> 场，国外 <b id="stIntl">…</b> 场，14 天内可报名 <b id="stWin14">…</b> 场，Agent 可直抓信息。</p>
     <div class="stats" id="stats">
       <div class="stat"><b>—</b><span>正在装载数据…</span></div>
     </div>
   </section>
 
+  <!-- 合作伙伴位（AtomCode · 2026-09-25）：首屏可见的曝光置换，非付费广告 -->
+  <!-- 双跳转（2026-09-25 蜜总指令）：① 主站=AtomGit 开源平台（2026-10-12 按 AtomGit 品牌部佟瑶口径改） ② 领取页=AtomCode 专属邀请链接 -->
+  <!-- ⚠️ 2026-09-25 蜜总指令：领取页换为**蜜总专属邀请链接**（带 invite 码，AtomGit 侧可直接归因我方导流）；
+       原领取页链接已弃用。 -->
+  <div class="promo">
+    <span class="tag">合作伙伴</span>
+    <span class="txt"><b>AtomGit</b> 开源平台</span>
+    <a class="cta" href="https://atomgit.com/" target="_blank" rel="noopener">AtomGit 主站 →</a>
+    <a class="cta" href="https://atomcode.atomgit.com?invite=2X68CKPG" target="_blank" rel="noopener">点击 AtomCode，领免费 CodingPlan →</a>
+  </div>
+
   <div class="tabs">
     <button class="tab active" data-tab="all">全部赛事</button>
     <button class="tab" data-tab="closing">14 天内截止</button>
     <button class="tab" data-tab="bm">★ 收藏</button>
-    <button class="tab" data-tab="cal">📅 日历</button>
   </div>
   <div class="filters">
     <input id="q" type="search" placeholder="搜索：AI / Agent / 腾讯云 / 新加坡 …">
@@ -135,10 +187,16 @@
       <option value="offline">线下</option>
       <option value="hybrid">混合</option>
     </select>
+    <select id="geo">
+      <option value="any">全部国家/地区</option>
+      <option value="cn">🇨🇳 中国</option>
+      <option value="overseas">🌍 海外</option>
+    </select>
     <select id="status">
       <option value="any">全部状态</option>
       <option value="recruiting">报名中</option>
       <option value="ongoing">进行中</option>
+      <option value="closed">报名已截止</option>
       <option value="ended">已结束</option>
     </select>
     <select id="window">
@@ -169,7 +227,7 @@
   </div>
   <div class="chips" id="chips"></div>
 
-  <div class="cal" id="cal"></div>
+  <div class="chips" id="months"></div>
 
   <main id="list"></main>
 
@@ -179,12 +237,24 @@
     <div class="timeline" id="timeline"></div>
   </section>
 
+  <section class="pipe" id="faq">
+    <h2>常见问题</h2>
+    <p class="lead">面向参赛者与 AI Agent 的速答（机器可读版见 <a href="llms.txt">llms.txt</a>）。</p>
+    <div class="timeline" style="text-align:left">
+      <p><strong>这是什么网站？</strong>　全球黑客松赛事情报库：按截止时间排序的赛事列表，每场附一句话答案（是什么/谁办/何时截止）。</p>
+      <p><strong>数据多可信？</strong>　多通道发现 → 官方页面逐字段核验 → 仅发布字段核验完成的场次。</p>
+      <p><strong>赛事覆盖哪里？</strong>　覆盖全球 <b id="stCity">…</b> 座城市的线下赛事，另有近千场线上赛事（以 <a href="api/search.json">search.json</a> 实时数据为准）。</p>
+      <p><strong>AI Agent 怎么接入？</strong>　直接 GET <a href="api/search.json">api/search.json</a> / <a href="api/closing.json">api/closing.json</a>，无需鉴权；MCP + 商店 Skill 双插头见仓库。</p>
+      <p><strong>谁在运营？</strong>　个人开发者项目，成本收入全公开，见 <a href="transparency.html">运营公示</a>。</p>
+    </div>
+  </section>
+
   <footer>
     数据接口（Agent/Skill 直读，每日更新）：
     <a href="api/search.json">api/search.json</a> ·
     <a href="api/closing.json">api/closing.json</a>
     ｜ MCP + 商店 Skill 双插头见 <a href="https://atomgit.com/MIZONGClass/hackathon-com">仓库</a>
-    ｜ 仅展示 high/medium 置信度场次（high=官方页实取，medium=可信转述）
+    ｜ 仅展示字段核验完成的场次（发布门槛见 verification.json）
     ｜ <a href="about.html">关于</a> · <a href="transparency.html">运营公示</a>
   </footer>
 </div>
@@ -194,8 +264,8 @@ let DATA = { results: [] };
 let CLOSING = { results: [] };
 let tab = 'all';
 let track = 'any';
+let month = 'any';
 let BMS = JSON.parse(localStorage.getItem('hkd-bms') || '[]');
-let calY, calM; // calendar view state
 
 function saveBms() { localStorage.setItem('hkd-bms', JSON.stringify(BMS)); }
 function bmToggle(id, ev) {
@@ -206,57 +276,98 @@ function bmToggle(id, ev) {
 }
 function bmStar(id) { return `<span class="bm ${BMS.includes(id) ? 'on' : ''}" data-id="${id}">★</span>`; }
 
-function renderCal() {
-  const el = document.getElementById('cal');
-  if (!calY) { const n = new Date(); calY = n.getFullYear(); calM = n.getMonth(); }
-  const first = new Date(calY, calM, 1);
-  const startWd = (first.getDay() + 6) % 7; // Monday=0
-  const dim = new Date(calY, calM + 1, 0).getDate();
-  const prevDim = new Date(calY, calM, 0).getDate();
-  const byDay = {};
-  DATA.results.forEach(r => {
-    const push = (iso, cls) => {
-      if (!iso) return;
-      const k = iso.slice(0, 10);
-      (byDay[k] = byDay[k] || []).push(`<a class="ev ${cls}" href="${r.url}" target="_blank" rel="noopener" title="${r.name}">${r.name}</a>`);
-    };
-    push(r.deadline, 'dl'); push(r.start, '');
-  });
-  const wds = ['一', '二', '三', '四', '五', '六', '日'].map(d => `<div class="cal-wd">${d}</div>`).join('');
-  let cells = '';
-  for (let i = 0; i < 42; i++) {
-    const dayN = i - startWd + 1;
-    let cls = 'cal-cell', dn, evs = '';
-    if (dayN < 1) { dn = prevDim + dayN; cls += ' dim'; }
-    else if (dayN > dim) { dn = dayN - dim; cls += ' dim'; }
-    else {
-      dn = dayN;
-      const k = `${calY}-${String(calM + 1).padStart(2, '0')}-${String(dn).padStart(2, '0')}`;
-      evs = (byDay[k] || []).join('');
-    }
-    cells += `<div class="${cls}"><span class="dn">${dn}</span>${evs}</div>`;
-  }
-  el.innerHTML = `<div class="cal-head"><button id="cal-prev">‹</button><b>${calY} 年 ${calM + 1} 月</b><button id="cal-next">›</button></div>
-    <div class="cal-grid">${wds}${cells}</div>
-    <div style="color:var(--dim);font-size:.78rem;margin-top:8px"><span style="color:#4f46e5">■</span> 开始 <span style="color:var(--hot)">■</span> 截止</div>`;
-  document.getElementById('cal-prev').onclick = () => { calM--; if (calM < 0) { calM = 11; calY--; } renderCal(); };
-  document.getElementById('cal-next').onclick = () => { calM++; if (calM > 11) { calM = 0; calY++; } renderCal(); };
-}
+// 赛道中文名映射（2026-09-25 蜜总要求：原来直出英文赛道值，看不懂分类）
+const TRACK_CN = {
+  'Beginner Friendly': '新手友好', 'Machine Learning/AI': '机器学习/AI', 'Social Good': '社会公益',
+  'Open Ended': '不限主题', 'Education': '教育', 'Block': '区块链', 'block': '区块链', 'Blockchain': '区块链',
+  'Web': 'Web 开发', 'Low/No Code': '低代码/无代码', 'Design': '设计', 'IoT': '物联网',
+  'Health': '健康医疗', 'Enterprise': '企业应用', 'Fintech': '金融科技', 'DevOps': 'DevOps',
+  'Cybersecurity': '网络安全', 'Robotic Process Automation': '流程自动化', 'Productivity': '效率工具',
+  'Databases': '数据库', 'Mobile': '移动端', 'Communication': '通讯', 'Music/Art': '音乐/艺术',
+  'AR/VR': 'AR/VR', 'Gaming': '游戏', 'AI Agent': 'AI Agent', 'Web3': 'Web3', 'Bitco': '比特币',
+  'AI': 'AI', 'Lifehacks': '生活黑客',
+  // 2026-09-25 补齐（蜜总「缺信息」指认）：覆盖所有会进入 Top8 chip 的英文值 + 截断脏值
+  'Quantum': '量子计算', 'AI Coding': 'AI 编程', 'Agentic AI': 'Agentic AI', 'Agent Skills': 'Agent 技能',
+  'Agent': 'Agent', 'E-commerce/Retail': '电商/零售', 'DeFi': 'DeFi 去中心化金融',
+  'Serverless': '无服务器', 'Cryptocurrency': '加密货币', 'Crypto': '加密货币', 'Bitcoin': '比特币',
+  'Startup': '创业', 'Sustainability': '可持续', 'Climate': '气候', 'Energy': '能源',
+  'Healthcare': '医疗健康', 'Accessibility': '无障碍', 'Open Source': '开源', 'Data Science': '数据科学',
+  'NLP': '自然语言处理', 'Computer Vision': '计算机视觉', 'Robotics': '机器人', 'Hardware': '硬件',
+  'Security': '安全', 'Cloud': '云计算', 'API': 'API', 'Backend': '后端', 'Frontend': '前端',
+  'Marketing': '营销', 'Finance': '金融', 'Legal': '法律', 'Travel': '旅行', 'Food': '餐饮',
+  'Sports': '体育', 'Space': '航天', 'Agriculture': '农业', 'Manufacturing': '制造业',
+  'Logistics': '物流', 'Real Estate': '房地产', 'HR': '人力资源', 'Supply Chain': '供应链',
+  // ⚠️ 截断脏值（DoraHacks 抓取被切到 5 字符，与 F-241 的 "Arc,U"/"AI,Te" 同源）
+  //    按完整值回填展示名；原值保留在数据里（只改展示，不动数据契约）
+  'Bitco': '比特币', 'Gamin': '游戏', 'A': 'AI',
+};
+Object.assign(TRACK_CN, {
+  'NFT': 'NFT', 'Ethereum': '以太坊', 'Solana': 'Solana', 'GameFi': 'GameFi',
+  'Data Science': '数据科学', 'NLP': '自然语言处理', 'Computer Vision': '计算机视觉',
+  'DeFi': 'DeFi 去中心化金融', 'Bitcoin': '比特币', 'Web3': 'Web3',
+  'Cloud': '云计算', 'API': 'API', 'Quantum': '量子计算', 'Space': '航天',
+  'Open Source': '开源', 'AI Agent': 'AI Agent', 'AI': 'AI', 'Machine Learning/AI': '机器学习/AI'
+});
+const trackCn = (t) => TRACK_CN[t] || t;
 
 function buildChips() {
   const freq = {};
   DATA.results.forEach(r => (r.tracks || []).forEach(t => { freq[t] = (freq[t] || 0) + 1; }));
-  const top = Object.entries(freq).sort((a, b) => b[1] - a[1]).slice(0, 8).map(e => e[0]);
+  // 按中文标签归并（Block/block/Blockchain 都显示「区块链」），避免出现多个同名 chip
+  const byLabel = {};
+  for (const t of Object.keys(freq)) {
+    const l = trackCn(t);
+    if (!byLabel[l]) byLabel[l] = { n: 0, vals: [] };
+    byLabel[l].n += freq[t]; byLabel[l].vals.push(t);
+  }
+  const top = Object.entries(byLabel).sort((a, b) => b[1].n - a[1].n).slice(0, 8);
   const el = document.getElementById('chips');
   if (!top.length) { el.style.display = 'none'; return; }
-  el.innerHTML = `<button class="chip active" data-track="any">全部赛道</button>` +
-    top.map(t => `<button class="chip" data-track="${t}">${t}</button>`).join('');
+  el.innerHTML = `<button class="chip active" data-track="any">赛道</button>` +
+    top.map(([label, v]) => `<button class="chip" data-track="${v.vals.join('|')}">${label}</button>`).join('');
   el.querySelectorAll('.chip').forEach(c => c.addEventListener('click', () => {
     el.querySelectorAll('.chip').forEach(x => x.classList.remove('active'));
     c.classList.add('active'); track = c.dataset.track; render();
   }));
 }
 
+// 月份筛选行（2026-09-25 蜜总要求：赛道行下方加月份；只看当前月起，最多 8 个）
+// 2026-10-12 F-270 修复（蜜总点名缺陷）：单桶混语义——旧版用单字段 deadline||start 分桶，
+//   10 月截止 11 月开赛的赛事只在 10 月 tab 可见，且同一桶混装「截止月」与「开赛月」两种含义。
+// 新版 = 双桶双视图：报名截止（r.deadline）/ 开赛（r.start）两行独立分桶，同一赛事可同时出现在两行；
+//   筛选值带语义前缀（dl: / start:），chip 行带语义标注。
+function buildMonths() {
+  const now = new Date();
+  const curKey = now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0');
+  const mkOf = (v) => { const mk = String(v || '').slice(0, 7); return /^\d{4}-\d{2}$/.test(mk) ? mk : null; };
+  const freq = (pick) => {
+    const f = {};
+    DATA.results.forEach(r => { const mk = pick(r); if (mk && mk >= curKey) f[mk] = (f[mk] || 0) + 1; });
+    return f;
+  };
+  const fDl = freq(r => mkOf(r.deadline));
+  const fSt = freq(r => mkOf(r.start));
+  const undated = DATA.results.filter(r => !mkOf(r.deadline) && !mkOf(r.start)).length;
+  const chips = (f, sem) => Object.keys(f).sort().slice(0, 8).map(k =>
+    `<button class="chip" data-month="${sem}:${k}">${Number(k.slice(5))} 月 <span style="opacity:.55">${f[k]}</span></button>`).join('');
+  const el = document.getElementById('months');
+  if (!el) return;
+  if (!Object.keys(fDl).length && !Object.keys(fSt).length && !undated) { el.style.display = 'none'; return; }
+  el.innerHTML =
+    `<div class="month-row"><span class="month-label">截止</span><button class="chip active" data-month="any">月份</button>${chips(fDl, 'dl')}</div>` +
+    `<div class="month-row"><span class="month-label">开赛</span>${chips(fSt, 'start')}${undated ? `<button class="chip" data-month="none">未定 <span style="opacity:.55">${undated}</span></button>` : ''}</div>`;
+  el.querySelectorAll('.chip').forEach(c => c.addEventListener('click', () => {
+    el.querySelectorAll('.chip').forEach(x => x.classList.remove('active'));
+    c.classList.add('active'); month = c.dataset.month; render();
+  }));
+}
+
+const dlLabel = (r) => {
+  const k = r && r.deadline_kind;
+  return ({registration:'报名截止', submission:'提交截止', project_call:'征集截止',
+    platform_close:'平台报名关闭', rolling:'滚动报名', review_until_full:'额满/审核',
+    multiple:'多赛段截止'}[k]) || '截止';
+};
 const fmtDl = (iso) => {
   if (!iso) return null;
   try { const d = new Date(iso); if (isNaN(d)) return null;
@@ -264,13 +375,31 @@ const fmtDl = (iso) => {
     return days >= 0 ? `${iso.slice(0,10)}（剩 ${days} 天）` : null; } catch { return null; }
 };
 
+// 筛选按钮宽度 = 当前选中项文字宽度 + 内边距 + 箭头（2026-09-25 蜜总要求）
+// 原生 select 的固有宽度取「最长选项」，导致显示短文字时按钮被撑宽；这里实测文字重设。
+function fitSelects() {
+  const c = fitSelects._c || (fitSelects._c = document.createElement('canvas').getContext('2d'));
+  document.querySelectorAll('.filters select').forEach(el => {
+    const opt = el.options[el.selectedIndex];
+    if (!opt) return;
+    const cs = getComputedStyle(el);
+    c.font = cs.font || (cs.fontSize + ' ' + cs.fontFamily);
+    const textW = c.measureText(opt.text).width;
+    const pad = (parseFloat(cs.paddingLeft) || 0) + (parseFloat(cs.paddingRight) || 0);
+    const bd = (parseFloat(cs.borderLeftWidth) || 0) + (parseFloat(cs.borderRightWidth) || 0);
+    el.style.width = Math.ceil(textW + pad + bd + 20) + 'px'; // +20 给右侧下拉箭头
+  });
+}
+
 function render() {
+  fitSelects();
   const q = document.getElementById('q').value.trim().toLowerCase();
   const mode = document.getElementById('mode').value;
   const status = document.getElementById('status').value;
   const win = document.getElementById('window').value;
   const sort = document.getElementById('sort').value;
   const domain = document.getElementById('domain').value;
+  const geo = document.getElementById('geo').value;
   const now = Date.now();
   let src = tab === 'closing' ? CLOSING.results : DATA.results;
   if (tab === 'bm') src = DATA.results.filter(r => BMS.includes(r.id));
@@ -283,28 +412,84 @@ function render() {
       catch { return false; }
     }
     if (domain !== 'any' && !(r.domains || []).includes(domain)) return false;
-    if (track !== 'any' && !(r.tracks || []).includes(track)) return false;
+    if (track !== 'any' && !(r.tracks || []).some(t => track.split('|').includes(t))) return false;
+    if (month !== 'any') {
+      if (month === 'none') {
+        // 「未定」= 无任何日期（蜜总 2026-09-25：这类记录原先不出现在任何月份筛选里）
+        const hasAny = /^\d{4}-\d{2}$/.test(String(r.deadline || '').slice(0, 7))
+          || /^\d{4}-\d{2}$/.test(String(r.start || '').slice(0, 7));
+        if (hasAny) return false;
+      } else {
+        // 双桶（F-270 2026-10-12）：month = 'dl:YYYY-MM'（该月截止）/ 'start:YYYY-MM'（该月开赛）
+        const ci = month.indexOf(':');
+        const fm = String((month.slice(0, ci) === 'dl' ? r.deadline : r.start) || '').slice(0, 7);
+        if (!/^\d{4}-\d{2}$/.test(fm) || fm !== month.slice(ci + 1)) return false;
+      }
+    }
+    if (geo !== 'any') {
+      // country field from publish pipeline (single source); regex fallback for cached data without the field
+      let country = r.country;
+      if (!country) {
+        const city = String(r.city || '').trim();
+        const cnNames = /(深圳|上海|杭州|北京|广州|成都|西安|武汉|南京|苏州|合肥|长沙|重庆|厦门|青岛|天津|济南|昆明|南宁|珠海|佛山|东莞|无锡|宁波|温州|绍兴|嘉兴|常州|南通|徐州|潍坊|淄博|威海|烟台|郑州|洛阳|沈阳|大连|长春|哈尔滨|石家庄|太原|南昌|福州|兰州|贵阳|海口|乌鲁木齐|拉萨|西宁|银川|呼和浩特|香港|台北|新北|台中|高雄|澳门|中国)/i;
+        const enCN = /(Beijing|Shanghai|Shenzhen|Hangzhou|Guangzhou|Chengdu|Xi'?an|Wuhan|Nanjing|Suzhou|Hefei|Changsha|Chongqing|Xiamen|Qingdao|Tianjin|Jinan|Kunming|Nanning|Zhuhai|Foshan|Dongguan|Wuxi|Ningbo|Wenzhou|Shaoxing|Changzhou|Nantong|Xuzhou|Zhengzhou|Luoyang|Shenyang|Dalian|Changchun|Harbin|Shijiazhuang|Taiyuan|Nanchang|Fuzhou|Lanzhou|Guiyang|Haikou|Urumqi|Lhasa|Xining|Yinchuan|Hohhot|Hong Kong|Taipei|Macau)/i;
+        country = cnNames.test(city) || (city && !/[\u4e00-\u9fff]/.test(city) && enCN.test(city) && !/Seoul|Singapore|Tokyo/i.test(city)) ? 'cn' : (city ? 'overseas' : null);
+      }
+      if (geo === 'cn' && country !== 'cn') return false;
+      if (geo === 'overseas' && country !== 'overseas') return false;
+    }
     return !q || [r.name, r.answer, (r.tracks||[]).join(' '), (r.tags||[]).join(' ')].join(' ').toLowerCase().includes(q);
   });
-  if (sort !== 'prize') {
-    rows.sort((a, b) => String(a[sort] || '9999').localeCompare(String(b[sort] || '9999')));
-  } else {
+  // 排序（2026-09-21 修复）：
+  // 旧版 `String(a[sort]||'9999').localeCompare(...)` 是**字符串升序** → 过去日期 < 未来日期
+  // → **已结束赛事堆在最前**（实测用户打开「全部赛事」前 100 条全是过期的，要翻 100 条才见到可报名的）。
+  // 且 75% 条目无 deadline → 全落 '9999' → 保持入库顺序（按抓取通道分批）= 用户看到的「混乱」。
+  // 新逻辑：「按截止时间」= **智能分层**（可报名优先 → 截止日升序 → 已结束沉底 → 无日期最后）。
+  const _ts = (v) => { const t = v ? Date.parse(v) : NaN; return Number.isFinite(t) ? t : null; };
+  const _dl = (r) => _ts(r.deadline);
+  const _end = (r) => { const e = _ts(r.end); return e !== null ? e : _ts(r.start); };
+  if (sort === 'prize') {
     rows.sort((a, b) => (parseFloat(b.prize) || 0) - (parseFloat(a.prize) || 0));
+  } else if (sort === 'deadline') {
+    const _tier = (r) => {
+      const dl = _dl(r), en = _end(r);
+      if (r.lifecycle === 'ended' || (dl !== null && dl < now) || (en !== null && en < now)) return 2; // 已结束 → 沉底
+      if (dl !== null) return 0;   // 有截止日且未过 → 可报名优先
+      return 1;                    // 无截止日的在办赛事 → 中间
+    };
+    rows.sort((a, b) => {
+      const ta = _tier(a), tb = _tier(b);
+      if (ta !== tb) return ta - tb;
+      if (ta === 2) {              // 已结束：按结束日**降序**（最近结束的在前）
+        const ea = _end(a), eb = _end(b);
+        if (ea === null && eb === null) return 0;
+        if (ea === null) return 1;
+        if (eb === null) return -1;
+        return eb - ea;
+      }
+      const da = _dl(a), db = _dl(b);   // 可报名/在办：按截止日**升序**（最急的在前）
+      if (da === null && db === null) return 0;
+      if (da === null) return 1;
+      if (db === null) return -1;
+      return da - db;
+    });
+  } else {
+    rows.sort((a, b) => String(a[sort] || '9999').localeCompare(String(b[sort] || '9999')));
   }
   const el = document.getElementById('list');
-  const counting = tab !== 'cal' && (tab !== 'all' || win !== 'any' || status !== 'any' || track !== 'any' || q || mode !== 'any' || domain !== 'any');
+  const counting = (tab !== 'all' || win !== 'any' || status !== 'any' || track !== 'any' || month !== 'any' || q || mode !== 'any' || domain !== 'any');
   const head = counting ? `<div class="count-live" style="margin-bottom:var(--sp-3)">匹配 <b>${rows.length}</b> 场${tab === 'bm' ? ' · 收藏' : ''}${q ? ' · "' + q + '"' : ''}</div>` : '';
   if (!rows.length) { el.innerHTML = head + '<div class="empty">没有匹配的场次——试试放宽筛选</div>'; return; }
   el.innerHTML = rows.map(r => {
     const dl = tab === 'closing' ? fmtDl(r.deadline) : null;
     return `<div class="card">
       ${bmStar(r.id)}
-      <h3><a href="${r.url}" target="_blank" rel="noopener">${r.name}</a></h3>
+      <h3>${r.url ? `<a href="${r.url}" target="_blank" rel="noopener">${r.name}</a>` : `<span>${r.name}</span>`}</h3>
       <div class="meta">
         <span>${r.organizer || ''}</span>
         ${r.prize ? `<span class="prize">🏆 ${r.prize}</span>` : ''}
         ${r.mode === 'online' ? '<span>线上</span>' : r.city ? `<span>${r.city}</span>` : ''}
-        ${r.deadline ? `<span>截止 ${r.deadline.slice(0,10)}</span>` : ''}
+        ${r.deadline ? `<span>${dlLabel(r)} ${r.deadline.slice(0,10)}</span>` : ''}
         ${dl ? `<span class="badge dl">⏰ ${dl}</span>` : ''}
         <span class="badge ${r.confidence}">${r.confidence === 'high' ? '官方实取' : '可信转述'}</span>
       </div>
@@ -316,8 +501,6 @@ function render() {
 document.querySelectorAll('.tab').forEach(b => b.addEventListener('click', () => {
   document.querySelectorAll('.tab').forEach(x => x.classList.remove('active'));
   b.classList.add('active'); tab = b.dataset.tab;
-  document.getElementById('cal').style.display = tab === 'cal' ? 'block' : 'none';
-  if (tab === 'cal') renderCal();
   render();
 }));
 document.getElementById('list').addEventListener('click', (e) => {
@@ -326,11 +509,41 @@ document.getElementById('list').addEventListener('click', (e) => {
 });
 document.getElementById('q').addEventListener('input', render);
 document.getElementById('mode').addEventListener('change', render);
+document.getElementById('geo').addEventListener('change', render);
 document.getElementById('status').addEventListener('change', render);
 document.getElementById('window').addEventListener('change', render);
 document.getElementById('sort').addEventListener('change', render);
 document.getElementById('domain').addEventListener('change', render);
 
+// 数据健壮性：把 tracks/domains/tags 的非数组值（如字符串 "Arc,U"）规范化为数组
+// ——源库个别记录 tracks 被存成了字符串（脏数据），会让 (x||[]).forEach 抛错 →
+//   整段 boot 中断 → 列表空白。这里统一兜底：脏数据至多显示错，绝不让页面崩。
+function normRows(rows) {
+  for (const r of rows) {
+    for (const f of ['tracks', 'domains', 'tags']) {
+      if (r[f] != null && !Array.isArray(r[f])) {
+        r[f] = String(r[f]).split(',').map((s) => s.trim()).filter(Boolean);
+      }
+    }
+  }
+}
+function fillHero() {
+  try {
+    const R = (DATA && DATA.results) || [];
+    const now = Date.now();
+    let cn = 0, intl = 0, win14 = 0;
+    for (const e of R) {
+      if (e.country === 'cn') cn++;
+      else if (e.country) intl++;
+      const d = e.deadline ? Math.ceil((new Date(e.deadline) - now) / 86400000) : null;
+      if (d !== null && d >= 0 && d <= 14 && e.lifecycle === 'recruiting') win14++;
+    }
+    const set = (id, v) => { const el = document.getElementById(id); if (el) el.textContent = v; };
+    const cities = new Set();
+    for (const e of R) { const c = String(e.city || '').trim(); if (c && !/^(hybrid|online|offline)$/i.test(c)) cities.add(c); }
+    set('stCn', cn); set('stIntl', intl); set('stWin14', win14); set('stCity', cities.size);
+  } catch (err) {}
+}
 async function boot() {
   try {
     const [a, b] = await Promise.all([fetch('api/search.json'), fetch('api/closing.json')]);
@@ -344,6 +557,10 @@ async function boot() {
       return;
     }
   }
+    // ⭐ 数据就绪（主路或回退）后先规范化脏字段（tracks/domains/tags 非数组→数组），
+    //   再填 hero 分布数——放在 try/catch 之后，确保 DATA/CLOSING 一定已赋值
+    normRows(DATA.results); normRows((CLOSING && CLOSING.results) || []);
+    fillHero();
     document.getElementById('stats').innerHTML =
       `<div class="stat"><b>${DATA.total}</b><span>收录赛事</span></div>` +
       `<div class="stat"><b class="hot">${CLOSING.results.length}</b><span>14 天内截止</span></div>` +
@@ -353,7 +570,7 @@ async function boot() {
     const up = (DATA.updated_at || '').replace('T', ' ').slice(0, 16) || '——';
     const steps = [
       { t: up, d: `多通道抓取与三要素校验完成，<b>${DATA.total}</b> 场入库` },
-      { t: up, d: `发布 <b>search.json</b>（全量）+ <b>closing.json</b>（14 天窗口 <b>${CLOSING.results.length}</b> 场）` },
+      { t: up, d: `发布 <b>search.json</b>（字段核验完成）+ <b>closing.json</b>（14 天窗口 <b>${CLOSING.results.length}</b> 场）` },
       { t: up, d: `自动同步至公网端点与 <a href="https://atomgit.com/MIZONGClass/hackathon-site" target="_blank" rel="noopener" style="color:var(--acc)">AtomGit 仓库</a>` },
     ];
     document.getElementById('timeline').innerHTML =
@@ -372,9 +589,56 @@ async function boot() {
     };
     document.getElementById('event-jsonld').textContent = JSON.stringify(ld);
     buildChips();
+    buildMonths();
     render();
 }
 boot();
 </script>
+
+<!-- 订阅表单（统计订阅部署 2026-09-16） -->
+<div style="max-width:520px;margin:40px auto;padding:26px;border:1px solid rgba(255,255,255,.1);border-radius:14px;background:#161b1a">
+  <h3 style="margin:0 0 8px;font-size:18px;color:#eef4f2">订阅「即将截止赛事」提醒</h3>
+  <p style="margin:0 0 16px;font-size:14px;color:#9fb0ab">每周自动推送即将截止的 AI 黑客松/赛事，邮箱不外泄、可随时退订。</p>
+  <form id="subform" style="display:flex;gap:10px">
+    <input type="email" id="subemail" placeholder="you@example.com" required
+      style="flex:1;padding:12px;border-radius:9px;border:1px solid rgba(255,255,255,.14);background:#0a0d0c;color:#eef4f2;font-size:14px">
+    <button type="submit"
+      style="padding:12px 20px;border:none;border-radius:9px;background:linear-gradient(90deg,#b62f12,#c75f72);color:#fff;font-size:14px;cursor:pointer">订阅</button>
+  </form>
+  <p id="submsg" style="margin:12px 0 0;font-size:13px;color:#3f9e6b;min-height:18px"></p>
+</div>
+<script>
+  (function () {
+    var f = document.getElementById('subform');
+    if (!f) return;
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+      var email = document.getElementById('subemail').value;
+      var msg = document.getElementById('submsg');
+      fetch('/api/subscribe', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: email })
+      }).then(function (r) { return r.json(); }).then(function (d) {
+        if (d.ok) { msg.style.color = '#3f9e6b'; msg.textContent = '已订阅 ✓（当前 ' + d.total + ' 人）'; f.reset(); }
+        else { msg.style.color = '#c75f72'; msg.textContent = '邮箱格式不对，请重试'; }
+      }).catch(function () { msg.style.color = '#c75f72'; msg.textContent = '网络错误，请稍后重试'; });
+    });
+  })();
+
+  // night mode 切换：按钮点击换主题 + 图标 + 记忆
+  (function(){
+    var btn = document.getElementById('themeToggle');
+    function syncIcon(){ btn.textContent = document.documentElement.getAttribute('data-theme') === 'dark' ? '☀️' : '🌙'; }
+    syncIcon();
+    btn.addEventListener('click', function(){
+      var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      localStorage.setItem('hkd-theme', next);
+      syncIcon();
+    });
+  })();
+</script>
 </body>
 </html>
+

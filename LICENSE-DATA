@@ -1,0 +1,24 @@
+# 公开数据许可
+
+本仓库中的公开赛事数据（`api/search.json`、`api/closing.json`、`api/cards.json`、
+`api/verification.json` 等由项目生成并公开的数据文件）采用
+**Creative Commons Attribution 4.0 International（CC BY 4.0）** 许可。
+
+你可以复制、分发、修改和商业使用这些数据，但需要：
+
+1. 注明来源为“黑客松.com”，并附链接 <https://黑客松.com>；
+2. 保留原始数据中的来源链接和核验字段；
+3. 不把未核验数据包装成“已核验”；
+4. 不删除或伪造来源、许可和免责声明。
+
+许可全文：<https://creativecommons.org/licenses/by/4.0/>
+
+## 不包含
+
+- 抓取器、内部事实库、未核验数据、订阅信息、个人资料
+- 第三方页面原文、图片、商标；这些权利归原权利人
+- 代码：代码按根目录 `LICENSE` 的 MIT 许可
+
+## 免责声明
+
+数据按“现状”提供，不保证完整、实时或适合特定用途。赛事最终安排以主办方官方公告为准。
