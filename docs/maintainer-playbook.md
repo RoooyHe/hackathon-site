@@ -29,6 +29,38 @@
 知识库/S1-数据/ledger/contribution-review.json
 ```
 
+### 审核队列怎么读（2026-10-19 修正）
+
+旧版从仓库 HTML 正则抓 `open_issues_count` / `open_merge_requests_count`。这两个数是**仓库元数据缓存**，实测页面写 5 issues / 6 MR，GitCode API 实际只有 0 issues / 1 MR——拿它当审核依据会凭空多出 10 个待办。
+
+现在改为读 GitCode API v5 的**真实 open 列表**：
+
+```bash
+cd D:\MASE\黑客松.com
+python3 tools\maintainer_review.py --apply            # 轻量：只读列表
+python3 tools\maintainer_review.py --details --apply  # 加读每个 PR 的文件列表
+```
+
+`--details` 会额外标：
+
+- `unrelated_scope`：改动顶层目录不在 `data/ site/ tools/ docs/ contrib/` 内（例如整包 `workspace/`）
+- `large_change`：新增 + 删除 ≥ 2000 行
+- `no_description`：PR 模板没填实质内容
+- `no_first_response_48h`：48 小时无人回复
+- `stale_7d`：7 天没动
+
+响应时限：新 Issue/PR **48 小时内首次回应**；7 天未动标 stale。
+
+### 审核记录
+
+#### 2026-10-19 · PR #1
+
+- 152 个文件、+21,575 行，全部在 `workspace/`；个人 AI 工作台方案、源码和内部计划
+- flags：`unrelated_scope`、`large_change`、`no_description`
+- 内容含本机绝对路径（`E:\...`、`C:\Users\...`），不适合公开数据仓；未发现 token/私钥
+- 结论：**关闭，不合并**；建议单独建仓，或改成 `contrib/<tool>/README.md + LICENSE + 外链` 的小 PR
+- 关闭后 API 复核：0 open Issue、0 open MR，队列 `clear`
+
 ## 合并检查清单
 
 - [ ] 不是重复提交

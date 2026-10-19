@@ -39,7 +39,7 @@
 
 ## 当前维护模式
 
-贡献者只负责提交，合并由维护者做；主仓 `main` 不开放直接写。审核节奏和检查清单见 [docs/maintainer-playbook.md](docs/maintainer-playbook.md)。
+贡献者只负责提交，合并由维护者做；主仓 `main` 不开放直接写。新 Issue/PR **48 小时内首次回应**，7 天未动标 stale；审核节奏和检查清单见 [docs/maintainer-playbook.md](docs/maintainer-playbook.md)。
 
 ## 提 PR（AtomGit 底层是 GitCode）
 
