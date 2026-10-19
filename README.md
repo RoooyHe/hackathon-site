@@ -1,17 +1,48 @@
 # 黑客松.com
 
-> 一个开放共建的黑客松 / AI 赛事信息层：来源可追、字段可核、机器可读。
+> 全球黑客松 / AI 赛事的公开数据层：把分散在主办方官网、公众号和平台上的活动，整理成**可搜索、可核验、可被 Agent 直接调用**的结构化数据。
 
-- 网站：<https://黑客松.com>
-- 代码托管：<https://atomgit.com/MIZONGClass/hackathon-site>
-- 数据接口：<https://黑客松.com/api/search.json>
-- 当前对外发布数量：以 <https://黑客松.com/api/cards.json> 的 `events.published` 为准，本文不写死数字
+**给谁用**：参赛者按截止时间找赛；主办方让赛事被准确收录；开发者 / AI Agent 直接读 JSON。
 
-## 是什么
+**凭什么可信**：第一源分 T1 / T1P / T2，只发布 T1 / T1P；核心 7 字段逐项核验；找不到就留空，不猜；每日更新。
 
-黑客松.com 把分散在各平台、主办方官网和公众号里的黑客松 / AI 赛事，整理成可搜索、可核验、可被 AI 调用的结构化数据。
+**现在是什么状态**：Beta，持续补来源和覆盖。当前对外发布数量以 <https://黑客松.com/api/cards.json> 的 `events.published` 为准，本文不写死数字。
 
-我们不做报名中介，不赚信息差，不承诺获奖或名额。每条公开赛事都尽量链回第一信息源；找不到的字段留空，不猜。
+[网站](https://黑客松.com) · [开源仓库](https://atomgit.com/MIZONGClass/hackathon-site) · [数据接口](https://黑客松.com/api/search.json) · [参与共建](CONTRIBUTING.md)
+
+## 30 秒看懂
+
+| 问题 | 回答 |
+|---|---|
+| 这是什么 | 全球黑客松 / AI 赛事的结构化索引，不是报名中介 |
+| 给谁用 | 参赛者、主办方、开发者、AI Agent |
+| 数据从哪来 | 主办方官网 / 官方账号 / 平台官方活动页；聚合站只做线索 |
+| 为什么能信 | 每条公开赛事尽量链回第一源；字段有 `verified` / `confirmed_absent` / `pending` 状态 |
+| 怎么用 | 网页搜索，或直接 GET 公开 JSON；无需鉴权 |
+| 怎么共建 | 提 Issue、纠错、补来源；会 Git 可以 Fork + PR |
+
+## 我们不做
+
+- 不做报名中介，不赚信息差
+- 不承诺获奖、名额或内推
+- 不把聚合站 / 转载 / 猜测写成事实
+- 不为了数量放宽发布门槛
+
+## 评审 / 平台快速看
+
+- **代码托管**：<https://atomgit.com/MIZONGClass/hackathon-site>（AtomGit，底层 GitCode）
+- **许可证**：代码 MIT；公开数据 CC BY 4.0
+- **官网首页**：<https://黑客松.com>，首页和页脚均有本仓库链接
+- **公开数据**：
+  - <https://黑客松.com/api/search.json>
+  - <https://黑客松.com/api/cards.json>
+  - <https://黑客松.com/api/verification.json>
+- **数据口径**：[docs/data-schema.md](docs/data-schema.md)
+- **API 说明**：[docs/api.md](docs/api.md)
+- **架构与边界**：[docs/architecture.md](docs/architecture.md)
+- **路线图**：[docs/roadmap.md](docs/roadmap.md)
+- **维护者手册**：[docs/maintainer-playbook.md](docs/maintainer-playbook.md)
+- **一页纸 / 合作速览**：[docs/project-one-pager.md](docs/project-one-pager.md)
 
 ## 当前状态
 
@@ -19,7 +50,7 @@
 - 已有：赛事索引、字段核验、静态 JSON API、分享卡、MCP / Skill 方向
 - 正在补：更多来源、弱重复合并、低置信分类复核、覆盖率统计
 - 生产部署：Cloudflare Workers（当前）
-- AtomGit 侧：代码托管 + 数据管线 CI；Pages 静态部署尚未接入
+- AtomGit 侧：代码托管 + 公开文档；生产数据由私有管线核验后同步，Pages 静态部署尚未接入
 
 ## 数据原则
 
@@ -54,10 +85,11 @@
 ## 仓库结构
 
 ```text
-site/                 静态站点源码与公开 JSON API
-docs/                 部署、数据标准、API、路线图
+index.html / about.html / contribute.html / transparency.html   静态站点页面
+api/                  公开 JSON 数据（search / closing / cards / verification）
+docs/                 数据标准、API、部署、路线图、维护者手册
 .github/              Issue / PR 模板
-api/                  构建后的公开数据（部署时生成或同步）
+contrib/              社区工具索引
 ```
 
 > 本仓库是**公开共建仓**：只放站点源码、公开文档和公开数据。
