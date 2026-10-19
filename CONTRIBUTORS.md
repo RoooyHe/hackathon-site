@@ -4,7 +4,7 @@
 
 ## 维护者
 
-- 待补充
+- 蜜总（[@MIZONGClass](https://gitcode.com/MIZONGClass)）
 
 ## 贡献者
 
