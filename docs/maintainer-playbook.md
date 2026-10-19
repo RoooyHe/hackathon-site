@@ -32,7 +32,7 @@
 
 ### 审核队列怎么读（2026-10-19 修正）
 
-旧版从仓库 HTML 正则抓 `open_issues_count` / `open_merge_requests_count`。这两个数是**仓库元数据缓存**，实测页面写 5 issues / 6 MR，GitCode API 实际只有 0 issues / 1 MR——拿它当审核依据会凭空多出 10 个待办。
+旧版从仓库 HTML 正则抓 `open_issues_count` / `open_merge_requests_count`。这两个数是**仓库元数据缓存**，实测页面写 5 issues / 6 MR，GitCode API 当时实际只有 0 issues / 1 MR——拿它当审核依据会凭空多出 10 个待办。
 
 现在改为读 GitCode API v5 的**真实 open 列表**：
 
