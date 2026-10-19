@@ -1,8 +1,8 @@
 # 黑客松.com (Hackathon.com Chinese domain)
 
-> Global AI hackathon & competition intelligence platform. Data refreshed daily by an automated pipeline; public JSON endpoints are open for agents — no auth required.
+> Global AI hackathon & competition intelligence platform. Data refreshed daily by an automated pipeline; public JSON endpoints are open for agents — no auth required; MCP / Skill integrations are in progress.
 
-黑客松.com is a Chinese-language intelligence layer for global hackathons: a curated, continuously updated database of AI, agent, cloud-vendor, university and community hackathons, covering 22 countries/regions, nearly 100 offline cities and close to 1,000 online events. Every listing is multi-source verified and confidence-graded; only high (verified from official pages) and medium (credible secondary sources) confidence events are published.
+黑客松.com is a Chinese-language intelligence layer for global hackathons: a curated, continuously updated database of AI, agent, cloud-vendor, university and community hackathons, covering China and overseas, with online / offline / hybrid events. Every listing is multi-source verified and confidence-graded; only high (verified from official pages) and medium (credible secondary sources) confidence events are published.
 
 ## Public data endpoints (JSON, agent-readable)
 
@@ -18,10 +18,10 @@ Update cadence: automated pipeline publishes daily; trust the `updated_at` field
 A Chinese-language hackathon intelligence database: events sorted by deadline, each with a one-line answer (what / who runs it / when it closes), built for human participants and AI agents alike.
 
 ### How reliable is the data?
-Multi-channel scraping → three-point verification → confidence grading (high = taken from official pages, medium = credible secondary source). ~97% of listings are high confidence.
+Multi-channel scraping → three-point verification → confidence grading (high = taken from official pages, medium = credible secondary source). Most listings are high confidence; read the confidence field.
 
 ### How do agents integrate?
-Just GET the JSON endpoints above — no auth, no key. MCP server and store Skills are available; see the open-source repo at https://atomgit.com/MIZONGClass/hackathon-com .
+Just GET the JSON endpoints above — no auth, no key. MCP / Skill integrations are in progress; use the public JSON endpoints for now. Repo: https://atomgit.com/MIZONGClass/hackathon-site
 
 ### Who runs it?
 An independent developer project (Han Chuan, veteran founder). Full operating costs and revenue are published openly in transparency.json.

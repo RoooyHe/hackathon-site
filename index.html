@@ -62,6 +62,12 @@
   .hero .giant em { font-style:normal; background:linear-gradient(transparent 58%, var(--yellow) 58%); padding:0 4px; }
   .hero p.lead { font-size:1.02rem; color:var(--dim); margin:0 0 var(--sp-5); max-width:640px; }
   .hero p.lead b { color:var(--tx); font-weight:600; }
+  .hero p.lead strong { color:var(--tx); font-weight:700; }
+  .hero-links { display:flex; gap:8px; flex-wrap:wrap; margin:0 0 var(--sp-4); }
+  .hero-links a { font-size:.86rem; font-weight:600; color:var(--tx); text-decoration:none; border:1px solid var(--line2); background:var(--card); border-radius:999px; padding:6px 12px; }
+  .hero-links a:hover { border-color:var(--tx); }
+  .trust { display:flex; gap:6px; flex-wrap:wrap; margin:var(--sp-3) 0 0; }
+  .trust span { font-size:.74rem; color:var(--dim); border:1px solid var(--line); border-radius:999px; padding:3px 9px; background:var(--card2); }
   .stats { display:flex; gap:var(--sp-3); flex-wrap:wrap; }
   /* ---- 合作伙伴位（AtomCode · 2026-09-25 立）---- */
   /* 价值置换：我方给曝光（首屏可见），对方给算力/工具链——比只发提案更实在 */
@@ -157,10 +163,17 @@
   <section class="hero">
     <h1>黑客松<span class="dot">.com</span></h1>
     <div class="giant">全球黑客松和 <em>AI 赛事库</em></div>
-    <p class="lead">中国 <b id="stCn">…</b> 场，国外 <b id="stIntl">…</b> 场，14 天内可报名 <b id="stWin14">…</b> 场，Agent 可直抓信息。</p>
+    <p class="lead">把分散的赛事整理成<strong>可搜索、可核验、可被 Agent 直接调用</strong>的公开数据层。按截止时间排序，字段核验后发布。</p>
+    <div class="hero-links" aria-label="快速入口">
+      <a href="#events">查赛事 ↓</a>
+      <a href="api/search.json">数据接口</a>
+      <a href="https://atomgit.com/MIZONGClass/hackathon-site" target="_blank" rel="noopener">开源仓库</a>
+      <a href="contribute.html">参与共建</a>
+    </div>
     <div class="stats" id="stats">
       <div class="stat"><b>—</b><span>正在装载数据…</span></div>
     </div>
+    <p class="trust"><span>T1/T1P 第一源</span><span>核心 7 字段核验</span><span>每日更新</span><span>找不到就留空，不猜</span></p>
   </section>
 
   <!-- 合作伙伴位（AtomCode · 2026-09-25）：首屏可见的曝光置换，非付费广告 -->
@@ -168,13 +181,13 @@
   <!-- ⚠️ 2026-09-25 蜜总指令：领取页换为**蜜总专属邀请链接**（带 invite 码，AtomGit 侧可直接归因我方导流）；
        原领取页链接已弃用。 -->
   <div class="promo">
-    <span class="tag">合作伙伴</span>
-    <span class="txt"><b>AtomGit</b> 开源平台</span>
-    <a class="cta" href="https://atomgit.com/" target="_blank" rel="noopener">AtomGit 主站 →</a>
-    <a class="cta" href="https://atomcode.atomgit.com?invite=2X68CKPG" target="_blank" rel="noopener">点击 AtomCode，领免费 CodingPlan →</a>
+    <span class="tag">开源共建</span>
+    <span class="txt"><b>黑客松.com</b> 的代码、数据标准和公开端点都在 AtomGit / GitCode 开源</span>
+    <a class="cta" href="https://atomgit.com/MIZONGClass/hackathon-site" target="_blank" rel="noopener">开源仓库 →</a>
+    <a class="cta" href="https://atomcode.atomgit.com?invite=2X68CKPG" target="_blank" rel="noopener">领 AtomCode 算力 →</a>
   </div>
 
-  <div class="tabs">
+  <div class="tabs" id="events">
     <button class="tab active" data-tab="all">全部赛事</button>
     <button class="tab" data-tab="closing">14 天内截止</button>
     <button class="tab" data-tab="bm">★ 收藏</button>
@@ -233,7 +246,7 @@
 
   <section class="pipe">
     <h2>管线不会睡觉</h2>
-    <p class="lead">多通道抓取 → 三要素核实 → 自动发布，每 2 小时一轮。这是最近一轮的实际动作：</p>
+    <p class="lead">多通道抓取 → 三要素核实 → 自动发布，每小时一轮。这是最近一轮的实际动作：</p>
     <div class="timeline" id="timeline"></div>
   </section>
 
@@ -243,7 +256,7 @@
     <div class="timeline" style="text-align:left">
       <p><strong>这是什么网站？</strong>　全球黑客松赛事情报库：按截止时间排序的赛事列表，每场附一句话答案（是什么/谁办/何时截止）。</p>
       <p><strong>数据多可信？</strong>　多通道发现 → 官方页面逐字段核验 → 仅发布字段核验完成的场次。</p>
-      <p><strong>赛事覆盖哪里？</strong>　覆盖全球 <b id="stCity">…</b> 座城市的线下赛事，另有近千场线上赛事（以 <a href="api/search.json">search.json</a> 实时数据为准）。</p>
+      <p><strong>赛事覆盖哪里？</strong>　覆盖全球 <b id="stCity">…</b> 座城市的线下赛事，线上 / 线下 / 混合均有收录（以 <a href="api/search.json">search.json</a> 实时数据为准）。</p>
       <p><strong>AI Agent 怎么接入？</strong>　直接 GET <a href="api/search.json">api/search.json</a> / <a href="api/closing.json">api/closing.json</a>，无需鉴权；MCP + 商店 Skill 双插头见仓库。</p>
       <p><strong>谁在运营？</strong>　个人开发者项目，成本收入全公开，见 <a href="transparency.html">运营公示</a>。</p>
     </div>
@@ -253,7 +266,7 @@
     数据接口（Agent/Skill 直读，每日更新）：
     <a href="api/search.json">api/search.json</a> ·
     <a href="api/closing.json">api/closing.json</a>
-    ｜ MCP + 商店 Skill 双插头见 <a href="https://atomgit.com/MIZONGClass/hackathon-com">仓库</a>
+    ｜ 开源仓库与共建入口：<a href="https://atomgit.com/MIZONGClass/hackathon-site" target="_blank" rel="noopener">AtomGit @MIZONGClass</a>
     ｜ 仅展示字段核验完成的场次（发布门槛见 verification.json）
     ｜ <a href="about.html">关于</a> · <a href="transparency.html">运营公示</a>
   </footer>
@@ -553,7 +566,7 @@ async function boot() {
     if (window.HKD_DATA) { DATA = window.HKD_DATA.search; CLOSING = window.HKD_DATA.closing; }
     else {
       document.getElementById('list').innerHTML =
-        '<div class="empty">数据加载失败，请稍后重试（数据每 2 小时自动更新）</div>';
+        '<div class="empty">数据加载失败，请稍后重试（数据每小时自动更新）</div>';
       return;
     }
   }
@@ -565,7 +578,7 @@ async function boot() {
       `<div class="stat"><b>${DATA.total}</b><span>收录赛事</span></div>` +
       `<div class="stat"><b class="hot">${CLOSING.results.length}</b><span>14 天内截止</span></div>` +
       `<div class="stat"><b class="ok">${DATA.results.filter(r => r.lifecycle === 'recruiting').length}</b><span>正在报名</span></div>` +
-      `<div class="stat"><b style="font-size:1rem;line-height:2.4">${(DATA.updated_at||'').slice(0,10)}</b><span>数据更新于每日 2h 心跳</span></div>`;
+      `<div class="stat"><b style="font-size:1rem;line-height:2.4">${(DATA.updated_at||'').slice(0,10)}</b><span>数据每小时自动更新</span></div>`;
     // pipeline timeline: real numbers from this publish cycle
     const up = (DATA.updated_at || '').replace('T', ' ').slice(0, 16) || '——';
     const steps = [
