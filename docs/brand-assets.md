@@ -2,9 +2,9 @@
 
 ## 头像
 
-- 推荐：`assets/avatar-black.png`（黑底白字，缩到 32px 仍可读）
-- 备选：`assets/avatar-pink.png`（品牌粉，列表里更醒目）
-- 浅色版：`assets/avatar-cream.png`（适合浅色背景，但白色界面里对比弱）
+- 当前使用：`assets/avatar-cream.png`（网站同款米色 + 细黑边，横排「黑客松.com」）
+- 深色版：`assets/avatar-black.png`（深色界面/更小尺寸更清楚）
+- 品牌粉：`assets/avatar-pink.png`（活动、列表里更醒目）
 
 三张都是 1024×1024 PNG，按网站字标横排「黑客松.com」，四周留出圆形裁切安全区。
 
