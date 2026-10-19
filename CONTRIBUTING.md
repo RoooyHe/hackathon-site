@@ -37,7 +37,14 @@
 - 功能 / 许愿：`.github/ISSUE_TEMPLATE/feature.yml`
 - 工具共建：`.github/ISSUE_TEMPLATE/tool-proposal.yml`
 
-## 提 PR
+## 提 PR（AtomGit 底层是 GitCode）
+
+- 仓库：`https://atomgit.com/MIZONGClass/hackathon-site`
+- Fork：`https://gitcode.com/MIZONGClass/hackathon-site/fork`
+- 合并请求：`https://gitcode.com/MIZONGClass/hackathon-site/merge_requests/new?source_branch=<你的分支>`
+- 以上 Fork/PR 页面需要先登录 GitCode/AtomGit
+
+
 
 - 一个 PR 只解决一个问题
 - 不提交凭据、令牌、个人信息、内部事实库

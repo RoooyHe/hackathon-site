@@ -26,6 +26,10 @@
 | 发 zip / 链接 | 不想碰 Git 的人 | 填上面 7 行，维护者代传 |
 | Fork + PR | 会 Git / 用 Agent 的人 | 自己保留提交记录 |
 
+## 先登录
+
+AtomGit 的代码/PR 页面底层是 GitCode。Fork、上传、合并请求都需要先登录 GitCode/AtomGit；看到登录页不是 404，先登录再操作。
+
 ## 不需要主仓写权限
 
 主仓 `main` 只允许维护者合并。普通贡献者有两种方式：
@@ -41,7 +45,8 @@
    ```
 
 4. 上传代码、README、截图、License
-5. 回到主仓，点 **Pull Request**：
+5. 打开 GitCode 的合并请求页（需要登录 GitCode/AtomGit）：
+   `https://gitcode.com/MIZONGClass/hackathon-site/merge_requests/new?source_branch=contrib/<工具名>`
    - 源：你的 fork 分支
    - 目标：`MIZONGClass/hackathon-site:main`
 6. 在 PR 里写清：谁用、解决什么问题、怎么跑、License
