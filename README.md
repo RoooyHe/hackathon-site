@@ -10,6 +10,8 @@
 
 [网站](https://黑客松.com) · [开源仓库](https://atomgit.com/hackathon-com/hackathon-site) · [数据接口](https://黑客松.com/api/search.json) · [参与共建](CONTRIBUTING.md)
 
+![黑客松.com 首页](assets/screenshot-home.png)
+
 ## 30 秒看懂
 
 | 问题 | 回答 |
