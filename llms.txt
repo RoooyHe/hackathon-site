@@ -21,7 +21,7 @@
 多通道抓取（官网/主办方渠道）→ 三要素核实 → 按置信度分级（high=官方页实取，medium=可信转述）。公开场次带 confidence 字段，绝大多数为 high（官方页实取）。
 
 ### 如何机器接入？
-直接 GET 上述 JSON 端点即可；无需鉴权。MCP / Skill 接入在建设中；当前以公开 JSON 端点为准。仓库：https://atomgit.com/MIZONGClass/hackathon-site
+直接 GET 上述 JSON 端点即可；无需鉴权。MCP / Skill 接入在建设中；当前以公开 JSON 端点为准。仓库：https://atomgit.com/hackathon-com/hackathon-site
 
 ### 网站是谁运营的？
 个人开发者项目（韩川），运营数据全公开（transparency.json）。联系方式见 about.html。

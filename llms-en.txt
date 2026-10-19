@@ -21,7 +21,7 @@ A Chinese-language hackathon intelligence database: events sorted by deadline, e
 Multi-channel scraping → three-point verification → confidence grading (high = taken from official pages, medium = credible secondary source). Most listings are high confidence; read the confidence field.
 
 ### How do agents integrate?
-Just GET the JSON endpoints above — no auth, no key. MCP / Skill integrations are in progress; use the public JSON endpoints for now. Repo: https://atomgit.com/MIZONGClass/hackathon-site
+Just GET the JSON endpoints above — no auth, no key. MCP / Skill integrations are in progress; use the public JSON endpoints for now. Repo: https://atomgit.com/hackathon-com/hackathon-site
 
 ### Who runs it?
 An independent developer project (Han Chuan, veteran founder). Full operating costs and revenue are published openly in transparency.json.

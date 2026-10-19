@@ -8,7 +8,7 @@
 
 **现在是什么状态**：Beta，持续补来源和覆盖。当前对外发布数量以 <https://黑客松.com/api/cards.json> 的 `events.published` 为准，本文不写死数字。
 
-[网站](https://黑客松.com) · [开源仓库](https://atomgit.com/MIZONGClass/hackathon-site) · [数据接口](https://黑客松.com/api/search.json) · [参与共建](CONTRIBUTING.md)
+[网站](https://黑客松.com) · [开源仓库](https://atomgit.com/hackathon-com/hackathon-site) · [数据接口](https://黑客松.com/api/search.json) · [参与共建](CONTRIBUTING.md)
 
 ## 30 秒看懂
 
@@ -30,7 +30,7 @@
 
 ## 评审 / 平台快速看
 
-- **代码托管**：<https://atomgit.com/MIZONGClass/hackathon-site>（AtomGit，底层 GitCode）
+- **代码托管**：<https://atomgit.com/hackathon-com/hackathon-site>（AtomGit，底层 GitCode）
 - **许可证**：代码 MIT；公开数据 CC BY 4.0
 - **官网首页**：<https://黑客松.com>，首页和页脚均有本仓库链接
 - **公开数据**：
@@ -138,7 +138,7 @@ python3 -m http.server 8080 -d site
 入口：
 
 - [CONTRIBUTING.md](CONTRIBUTING.md)
-- [Issues](https://atomgit.com/MIZONGClass/hackathon-site/issues)
+- [Issues](https://atomgit.com/hackathon-com/hackathon-site/issues)
 - [docs/roadmap.md](docs/roadmap.md)
 - [docs/maintainer-playbook.md](docs/maintainer-playbook.md)（维护者审核/合并）
 

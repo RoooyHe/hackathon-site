@@ -94,7 +94,7 @@ git push origin contrib/<tool-slug>
 然后在 GitCode 开合并请求：
 
 ```text
-https://gitcode.com/MIZONGClass/hackathon-site/merge_requests/new?source_branch=contrib/<tool-slug>
+https://gitcode.com/hackathon-com/hackathon-site/merge_requests/new?source_branch=contrib/<tool-slug>
 ```
 
 ## 不做什么

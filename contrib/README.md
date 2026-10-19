@@ -36,7 +36,7 @@ AtomGit 的代码/PR 页面底层是 GitCode。Fork、上传、合并请求都�
 
 ### 方式 A：Fork + Pull Request（推荐，保留你的提交记录）
 
-1. 打开 <https://atomgit.com/MIZONGClass/hackathon-site>
+1. 打开 <https://atomgit.com/hackathon-com/hackathon-site>
 2. 点右上角 **Fork**，派生到你自己的账号
 3. 在你的 fork 里新建目录：
 
@@ -46,9 +46,9 @@ AtomGit 的代码/PR 页面底层是 GitCode。Fork、上传、合并请求都�
 
 4. 上传代码、README、截图、License
 5. 打开 GitCode 的合并请求页（需要登录 GitCode/AtomGit）：
-   `https://gitcode.com/MIZONGClass/hackathon-site/merge_requests/new?source_branch=contrib/<工具名>`
+   `https://gitcode.com/hackathon-com/hackathon-site/merge_requests/new?source_branch=contrib/<工具名>`
    - 源：你的 fork 分支
-   - 目标：`MIZONGClass/hackathon-site:main`
+   - 目标：`hackathon-com/hackathon-site:main`
 6. 在 PR 里写清：谁用、解决什么问题、怎么跑、License
 
 ### 方式 B：把 zip / 仓库链接发给维护者

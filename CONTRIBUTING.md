@@ -43,9 +43,9 @@
 
 ## 提 PR（AtomGit 底层是 GitCode）
 
-- 仓库：`https://atomgit.com/MIZONGClass/hackathon-site`
-- Fork：`https://gitcode.com/MIZONGClass/hackathon-site/fork`
-- 合并请求：`https://gitcode.com/MIZONGClass/hackathon-site/merge_requests/new?source_branch=<你的分支>`
+- 仓库：`https://atomgit.com/hackathon-com/hackathon-site`
+- Fork：`https://gitcode.com/hackathon-com/hackathon-site/fork`
+- 合并请求：`https://gitcode.com/hackathon-com/hackathon-site/merge_requests/new?source_branch=<你的分支>`
 - 以上 Fork/PR 页面需要先登录 GitCode/AtomGit
 
 

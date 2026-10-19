@@ -2,7 +2,7 @@
 
 ## 当前真实状态
 
-- 代码托管：AtomGit `MIZONGClass/hackathon-site`
+- 代码托管：AtomGit `hackathon-com/hackathon-site`
 - AtomGit CI：`.atomgit/workflows/hackathon-pipeline.yml`，每天跑一次数据管线
 - **AtomGit Pages：尚未接入**
 - 当前生产站点：Cloudflare Workers，见 [deploy-cloudflare.md](deploy-cloudflare.md)

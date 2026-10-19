@@ -7,7 +7,7 @@
 **黑客松.com 把全球黑客松 / AI 赛事整理成可搜索、可核验、可被 Agent 直接调用的公开数据层。**
 
 网站：<https://黑客松.com>  
-开源仓库：<https://atomgit.com/MIZONGClass/hackathon-site>
+开源仓库：<https://atomgit.com/hackathon-com/hackathon-site>
 
 ## 解决什么问题
 
@@ -55,7 +55,7 @@
 
 - 代码：MIT
 - 公开数据：CC BY 4.0
-- 仓库：<https://atomgit.com/MIZONGClass/hackathon-site>
+- 仓库：<https://atomgit.com/hackathon-com/hackathon-site>
 - 贡献：Issue / PR / 赛事源 / 纠错 / 工具；维护者审核后合并
 
 ## 适合怎么合作
@@ -67,5 +67,5 @@
 
 ## 联系
 
-优先在仓库开 Issue：<https://atomgit.com/MIZONGClass/hackathon-site/issues>  
+优先在仓库开 Issue：<https://atomgit.com/hackathon-com/hackathon-site/issues>  
 网站「关于」页：<https://黑客松.com/about.html>

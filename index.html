@@ -167,7 +167,7 @@
     <div class="hero-links" aria-label="快速入口">
       <a href="#events">查赛事 ↓</a>
       <a href="api/search.json">数据接口</a>
-      <a href="https://atomgit.com/MIZONGClass/hackathon-site" target="_blank" rel="noopener">开源仓库</a>
+      <a href="https://atomgit.com/hackathon-com/hackathon-site" target="_blank" rel="noopener">开源仓库</a>
       <a href="contribute.html">参与共建</a>
     </div>
     <div class="stats" id="stats">
@@ -183,7 +183,7 @@
   <div class="promo">
     <span class="tag">开源共建</span>
     <span class="txt"><b>黑客松.com</b> 的代码、数据标准和公开端点都在 AtomGit / GitCode 开源</span>
-    <a class="cta" href="https://atomgit.com/MIZONGClass/hackathon-site" target="_blank" rel="noopener">开源仓库 →</a>
+    <a class="cta" href="https://atomgit.com/hackathon-com/hackathon-site" target="_blank" rel="noopener">开源仓库 →</a>
     <a class="cta" href="https://atomcode.atomgit.com?invite=2X68CKPG" target="_blank" rel="noopener">领 AtomCode 算力 →</a>
   </div>
 
@@ -266,7 +266,7 @@
     数据接口（Agent/Skill 直读，每日更新）：
     <a href="api/search.json">api/search.json</a> ·
     <a href="api/closing.json">api/closing.json</a>
-    ｜ 开源仓库与共建入口：<a href="https://atomgit.com/MIZONGClass/hackathon-site" target="_blank" rel="noopener">AtomGit @MIZONGClass</a>
+    ｜ 开源仓库与共建入口：<a href="https://atomgit.com/hackathon-com/hackathon-site" target="_blank" rel="noopener">AtomGit @hackathon-com</a>
     ｜ 仅展示字段核验完成的场次（发布门槛见 verification.json）
     ｜ <a href="about.html">关于</a> · <a href="transparency.html">运营公示</a>
   </footer>
@@ -584,7 +584,7 @@ async function boot() {
     const steps = [
       { t: up, d: `多通道抓取与三要素校验完成，<b>${DATA.total}</b> 场入库` },
       { t: up, d: `发布 <b>search.json</b>（字段核验完成）+ <b>closing.json</b>（14 天窗口 <b>${CLOSING.results.length}</b> 场）` },
-      { t: up, d: `自动同步至公网端点与 <a href="https://atomgit.com/MIZONGClass/hackathon-site" target="_blank" rel="noopener" style="color:var(--acc)">AtomGit 仓库</a>` },
+      { t: up, d: `自动同步至公网端点与 <a href="https://atomgit.com/hackathon-com/hackathon-site" target="_blank" rel="noopener" style="color:var(--acc)">AtomGit 仓库</a>` },
     ];
     document.getElementById('timeline').innerHTML =
       steps.map(s => `<div class="tstep"><div class="t">${s.t}</div><div class="d">${s.d}</div></div>`).join('');

@@ -4,7 +4,7 @@
 
 ## 维护者
 
-- 蜜总（[@MIZONGClass](https://gitcode.com/MIZONGClass)）
+- 蜜总（[@hackathon-com](https://gitcode.com/hackathon-com)）
 
 ## 贡献者
 
