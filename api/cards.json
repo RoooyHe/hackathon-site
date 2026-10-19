@@ -1,7 +1,7 @@
 {
   "_meta": {
     "name": "黑客松.com 对外数字卡（单一事实源）",
-    "generated_at": "2026-10-19T01:26:37.402Z",
+    "generated_at": "2026-10-19T03:47:00.218Z",
     "sources": [
       "site/api/search.json",
       "知识库/S1-数据/data/hackathons.json",
@@ -11,24 +11,24 @@
     "regenerate": "node tools/gen_cards.cjs（每次 publish 后跑一次；路径相对实例根，勿写死盘符）"
   },
   "events": {
-    "published": 866,
-    "mainlib": 2988,
-    "updated_at": "2026-10-19T09:26:25+08:00",
+    "published": 867,
+    "mainlib": 2989,
+    "updated_at": "2026-10-19T11:46:48+08:00",
     "confidence": {
-      "high": 2620,
+      "high": 2621,
       "medium": 314,
       "low": 54,
       "high_pct": "87.7%"
     },
     "cities": {
       "unique": 423,
-      "cn": 27,
+      "cn": 28,
       "intl": 405,
       "note": "distinct 真实城市（排除 Online）；旧值\"169 城\"为未核实旧快照，作废"
     },
     "organizer_type": {
       "enterprise": 63,
-      "association": 67,
+      "association": 68,
       "unclassified": 1217,
       "university": 136,
       "government": 15,
@@ -90,13 +90,12 @@
       "invested_delta": 0,
       "runway_delta": 0
     },
-    "last_snapshot_at": "2026-10-19T00:48:54.206Z",
+    "last_snapshot_at": "2026-10-19T03:45:58.288Z",
     "_stale": {
-      "subscriptions": false,
+      "subscriptions": true,
       "uv_month": true,
       "note": "本轮拉取失败，沿用上次数值（不抹掉已有测量）"
-    },
-    "subscriptions_last_ok_at": "2026-10-19T01:26:38.359Z"
+    }
   },
-  "outward_oneliner": "全球 AI 黑客松与赛事情报平台：866 场赛事已发布、覆盖 423 个线下城市（另含 1,000+ 线上赛事）、88% 高置信度、数据每日自动更新、1 个公开数据端点；累计投入 ¥7066，收入 ¥0（未启动变现）。"
+  "outward_oneliner": "全球 AI 黑客松与赛事情报平台：867 场赛事已发布、覆盖 423 个线下城市（另含 1,000+ 线上赛事）、88% 高置信度、数据每日自动更新、1 个公开数据端点；累计投入 ¥7066，收入 ¥0（未启动变现）。"
 }

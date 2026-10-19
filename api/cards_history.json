@@ -1,25 +1,5 @@
 [
   {
-    "at": "2026-10-15T15:32:18.373Z",
-    "events_published": 2806,
-    "mainlib": 2860,
-    "cities": 330,
-    "invested": 7066,
-    "revenue": 0,
-    "runway": 47.1,
-    "subscriptions": 7
-  },
-  {
-    "at": "2026-10-15T15:37:38.702Z",
-    "events_published": 2806,
-    "mainlib": 2860,
-    "cities": 330,
-    "invested": 7066,
-    "revenue": 0,
-    "runway": 47.1,
-    "subscriptions": 7
-  },
-  {
     "at": "2026-10-15T16:46:34.116Z",
     "events_published": 2806,
     "mainlib": 2860,
@@ -893,6 +873,26 @@
     "at": "2026-10-19T01:26:38.372Z",
     "events_published": 866,
     "mainlib": 2988,
+    "cities": 423,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-19T03:45:58.288Z",
+    "events_published": 867,
+    "mainlib": 2989,
+    "cities": 423,
+    "invested": 7066,
+    "revenue": 0,
+    "runway": 47.1,
+    "subscriptions": 7
+  },
+  {
+    "at": "2026-10-19T03:47:00.852Z",
+    "events_published": 867,
+    "mainlib": 2989,
     "cities": 423,
     "invested": 7066,
     "revenue": 0,
