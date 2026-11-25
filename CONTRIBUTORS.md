@@ -8,7 +8,7 @@
 
 ## 贡献者
 
-- 欢迎第一个名字
+- **杨博**（Atom ID：[@happyhouse](https://atomgit.com/happyhouse) · GitHub：[@firecangshu](https://github.com/firecangshu)）—— [ai-events-scout](contrib/ai-events-scout/)（AI 赛事清单 · 清爽表）与 [cyber-geo-pro](contrib/cyber-geo-pro/)（赛博 GEO · 诊断 Pro）
 
 ## 怎么加入
 
